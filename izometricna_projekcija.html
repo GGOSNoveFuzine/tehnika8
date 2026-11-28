@@ -35,7 +35,7 @@ select{padding:6px 30px 6px 12px;max-width:100%;font-weight:630}#choice{display:
 .pane-head h2{margin:0;font-size:clamp(16px,1.15vw,24px);font-weight:650;letter-spacing:-.02em}.unit{color:var(--muted);font-size:clamp(13px,.92vw,17px);margin-left:auto}
 .pane-head button{background:transparent;border-color:transparent;color:#46646c}.surface{min-height:0;min-width:0;flex:1;position:relative}.surface>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none;user-select:none;-webkit-user-select:none}
 .pane-tools{flex-wrap:wrap;background:#f9fbfa;border-top:1px solid #dce6e5}.pane-tools select{font-size:.9rem}.readout{line-height:1.1;color:#153746;border-top:1px solid #e3ebe9;font-weight:575;letter-spacing:-.035em;font-size:var(--learn-size);font-variant-numeric:tabular-nums;padding-block:10px;overflow-wrap:anywhere}
-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-top:1px solid var(--line);padding:8px clamp(12px,1.7vw,32px);min-height:62px}
+
 #commands{display:flex;flex-wrap:wrap;align-items:center;gap:6px;justify-content:flex-end}#status{flex:1;min-width:0;line-height:1.26;font-size:clamp(14px,1.22vw,23px);color:#365461}#status.step{font-size:var(--learn-size);line-height:1.06;font-weight:590;letter-spacing:-.035em;color:var(--ink)}#status.error{color:#97324b}#status.good{color:#00675a}
 .swatch{width:21px;height:0;border-top:3px solid currentColor}.swatch.hidden{border-top-style:dashed}.swatch.construction{border-top-width:1px}.swatch.arc{height:10px;border:2px solid currentColor;border-bottom:0;border-radius:17px 17px 0 0}.icon-btn{padding:8px 12px}
 #mobileRef{display:none}#app.ref-open #panes{display:flex}#app.ref-open #reference{width:100%}#app.ref-open #work{display:none}
@@ -48,15 +48,15 @@ svg text{font-family:inherit;fill:var(--ink);user-select:none}.edge,.visible-edg
 svg .overlay{pointer-events:none}svg [data-cell],svg [data-choice],svg [data-map-axis],svg [data-vertex],svg [data-dim]{cursor:pointer}#refSvg.orbit{cursor:grab}#refSvg.orbit:active{cursor:grabbing}
 @media(max-width:1000px){.mast{gap:18px}.pane-tools button{padding-inline:8px}.subbar{padding-inline:9px}.pane-tools{gap:4px}.readout{padding-block:7px}}
 @media(max-width:760px){:root{--learn-size:clamp(23px,5.6vw,33px)}.mast{min-height:0;gap:3px;display:grid;grid-template-columns:1fr auto;padding:4px 10px 0}.brand{gap:7px}.brand h1{font-size:20px}.brand>svg{width:24px;height:27px}.mast nav{grid-row:2;grid-column:1/-1;justify-content:stretch}.mast nav button{flex:1;height:44px;min-height:44px}.utility{grid-row:1;grid-column:2}.utility button{width:38px;min-width:38px}
-.subbar{flex-wrap:wrap;gap:3px;padding:3px 6px}#modes{flex:1 1 100%;gap:1px;flex-wrap:nowrap}#modes button{flex:1;padding:4px;font-size:13px}#choice{width:100%}#choice select{width:100%;font-size:15px;min-height:44px}#panes{display:flex;padding:5px;gap:0}.pane{width:100%;border-radius:9px}#reference{display:none}#app.ref-open #reference{display:flex}#mobileRef{display:inline-flex}#workTitle{flex:1}.unit{font-size:13px}.pane-head{min-height:44px;padding:1px 7px;gap:5px}.pane-head button{padding:4px 7px}.pane-tools{padding:4px;gap:3px}.pane-tools button{font-size:12px;padding-inline:7px}.swatch{width:15px}footer{flex-wrap:wrap;gap:4px;padding:5px 7px}#status{flex:1 1 100%;font-size:13px}#commands{justify-content:flex-start;gap:4px}#commands button{padding-inline:9px;font-size:13px}.readout{font-size:var(--learn-size)}}
-@media(max-height:540px) and (min-width:761px){.mast,.mast nav button{height:44px;min-height:44px}.subbar,.pane-head,.pane-tools,footer{padding-block:2px;min-height:44px}#panes{padding:4px;gap:4px}}
+.subbar{flex-wrap:wrap;gap:3px;padding:3px 6px}#modes{flex:1 1 100%;gap:1px;flex-wrap:nowrap}#modes button{flex:1;padding:4px;font-size:13px}#choice{width:100%}#choice select{width:100%;font-size:15px;min-height:44px}#panes{display:flex;padding:5px;gap:0}.pane{width:100%;border-radius:9px}#reference{display:none}#app.ref-open #reference{display:flex}#mobileRef{display:inline-flex}#workTitle{flex:1}.unit{font-size:13px}.pane-head{min-height:44px;padding:1px 7px;gap:5px}.pane-head button{padding:4px 7px}.pane-tools{padding:4px;gap:3px}.pane-tools button{font-size:12px;padding-inline:7px}.swatch{width:15px}#status{flex:1 1 100%;font-size:13px}#commands{justify-content:flex-start;gap:4px}#commands button{padding-inline:9px;font-size:13px}.readout{font-size:var(--learn-size)}}
+@media(max-height:540px) and (min-width:761px){.mast,.mast nav button{height:44px;min-height:44px}.subbar,.pane-head,.pane-tools{padding-block:2px;min-height:44px}#panes{padding:4px;gap:4px}}
 @media(max-height:540px) and (max-width:760px){body{height:auto;min-height:100dvh}#panes{min-height:355px}}
 @media(prefers-reduced-motion:no-preference){.replay .current-line,.replay .point-current,.replay .replay-edge{animation:pulse .85s ease-out}@keyframes pulse{from{opacity:.12}to{opacity:1}}}
 
 
 #mainSvg .measured-label,#mainSvg .angle-label{font-size:var(--guide-label,25px)}
 #mainSvg .measured-label{fill:#265966}
-@media(min-width:761px){#app:is([data-mode=profile],[data-mode=orbit],[data-mode=copy]) #workUnit{font-size:var(--learn-size);line-height:1.06;font-weight:540;letter-spacing:-.035em}}
+
 @media(max-width:760px){
   body,#app{grid-template-columns:minmax(0,1fr)}
   .mast{grid-template-columns:minmax(0,1fr) auto}
@@ -75,7 +75,8 @@ svg .overlay{pointer-events:none}svg [data-cell],svg [data-choice],svg [data-map
 .hint-hit{stroke:transparent;stroke-width:26;cursor:pointer;pointer-events:stroke}
 .hint-hit:focus-visible{stroke:#b1521066;outline:none}
 .outline-edge,.outline-error{fill:none;stroke-width:2.8;stroke-linecap:round}.outline-edge{stroke:var(--ink)}.outline-error{stroke:var(--red);stroke-width:3.5}
-.cube-division{stroke:#537479;stroke-width:1.45;fill:none;stroke-linecap:butt;pointer-events:none}
+#mainSvg .estimated-depth{stroke:#803da3}
+.cube-division{vector-effect:non-scaling-stroke;stroke:#537479;stroke-width:1.45;fill:none;stroke-linecap:butt;pointer-events:none}
 .lesson-stroke{fill:none;stroke:#547889;stroke-width:1.9;stroke-linecap:round}.lesson-tick{stroke:#849ca1;stroke-width:1.25}
 .lesson-measure-tick{stroke:#754222;stroke-width:1.65}.lesson-mark{fill:#557e83}
 .current-guide{fill:none;stroke:#a96530;stroke-width:2}.lesson-measure-label{font-weight:650;fill:#235765;paint-order:stroke;stroke:white;stroke-width:5;stroke-linejoin:round}
@@ -84,31 +85,235 @@ svg .overlay{pointer-events:none}svg [data-cell],svg [data-choice],svg [data-map
 #work[data-verdict="correct"] .pane-head{background:#17623b;color:white;border-color:#10482b}
 #work[data-verdict] .pane-head h2{font-size:clamp(21px,2.6vw,42px);font-weight:750;line-height:1.15}
 #work[data-verdict] .pane-head .unit,#work[data-verdict] .pane-head button{color:inherit}
+
+.mast nav{gap:6px;align-items:center}
+.mast nav button{height:46px;padding-inline:clamp(15px,2vw,36px);border-radius:7px;font-size:clamp(16px,1.45vw,23px);font-weight:700}
+.mast nav button.on,.mast nav button.on:hover{background:#b9ebe2;color:#123b42}
+.mast nav .on:after{display:none}
+.brand h1{font-size:clamp(18px,1.4vw,24px)}
+#panes{--ref:30fr;--task:70fr}
+#app[data-mode=editor] #panes{--ref:63fr;--task:37fr}
+#app.work-open #panes,#app[data-mode=quiz] #panes{grid-template-columns:minmax(0,1fr)}
+#app.work-open #reference,#app[data-mode=quiz] :is(#reference,#mobileRef,#expandWork){display:none}
+#app:is([data-mode=profile],[data-mode=copy],[data-mode=orbit]) #workUnit:empty{display:none}
+.pane-head{min-height:50px;padding-block:2px;gap:8px}
+.pane-head h2{flex:0 1 auto}
+#status,#status.step{font-size:clamp(14px,1.1vw,20px);line-height:1.2;letter-spacing:normal;overflow:visible}
+.pane-head .icon{margin-left:auto}
+.snap-ring{fill:#c4f8e755;stroke:#086c70;stroke-width:2.5;pointer-events:none}
+.readout,.hint-info{font-size:clamp(16px,1.45vw,24px);line-height:1.2;letter-spacing:normal}
+#app{grid-template-rows:auto minmax(0,1fr)}
+.subbar{justify-content:flex-start;gap:10px}
+#choice:empty,.tool-group:empty,.unit:empty,.local-bar:empty{display:none}
+#choice select{width:auto;max-width:min(34vw,380px)}
+#panes{padding:clamp(6px,.65vw,14px);gap:clamp(6px,.65vw,14px)}
+#app[data-mode=first] #panes{--ref:30fr;--task:70fr}
+#refSvg,#mainSvg{display:block}
+.pane-head{flex-wrap:nowrap;min-height:56px}
+#work .pane-head{min-height:64px}
+.pane-head :is(h2,.unit){margin:0}
+.pane-head .unit{font-variant-numeric:tabular-nums}
+#status,#status.step{max-height:none;overflow:visible;font-size:clamp(14px,1.14vw,21px);line-height:1.22;color:var(--muted)}
+#status.good{color:#08603e}#status.error{color:#97324b}
+#status:empty{display:none}
+#refTitle,#workTitle{font-size:clamp(16px,1.25vw,25px)}
+#work[data-verdict] .pane-head #status{color:inherit}
+#work[data-verdict] .pane-head h2{font-size:clamp(17px,1.5vw,28px)}
+.local-bar{display:flex;align-items:center;align-content:center;flex-wrap:wrap;gap:6px 14px;position:relative;padding:7px 10px;background:#f7faf9;border-top:1px solid var(--line)}
+.tool-group,#workTools,#commands{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-start;gap:5px;margin:0;padding:0;background:transparent;border:0}
+.tool-group button,.tool-group select{font-size:clamp(14px,.98vw,19px);min-height:44px}
+#commands button,#workTools button{padding-inline:clamp(8px,.8vw,17px)}
+.local-bar .unit{margin:0}.local-bar .readout{border:0;padding:0;font-size:clamp(14px,1.1vw,21px);color:#3d5b65}
+.tool-group .subtle,.local-bar .subtle{background:transparent;border-color:transparent;color:#425e65;text-decoration:underline;text-underline-offset:3px}
+.options{position:relative}
+.options>summary{min-height:44px;padding:8px 10px;display:flex;gap:6px;align-items:center;cursor:pointer;border:1px solid #b6c8ca;border-radius:7px;background:white;font-size:clamp(14px,.98vw,19px);font-weight:620}
+.options>summary::after{content:"⌄"} .options>summary::-webkit-details-marker{display:none}
+.option-items{position:absolute;z-index:4;left:0;bottom:calc(100% + 5px);display:grid;gap:4px;min-width:max-content;max-height:50dvh;overflow-y:auto;padding:6px;border:1px solid var(--line);border-radius:8px;background:white;box-shadow:0 3px 15px #112f4026}
+.option-items button{justify-content:flex-start}
+.learning-sheet{width:100%;max-width:1760px;align-self:safe center;justify-self:center;min-width:0;background:white;border:1px solid #c4d2d3;border-radius:12px;box-shadow:0 2px 7px #153a4610}
+#app:is([data-mode=intro],[data-mode=examples]) #panes{display:grid;grid-template-columns:minmax(0,1fr);overflow:auto;padding:clamp(8px,2vh,28px) clamp(8px,2vw,36px)}
+#app:is([data-mode=intro],[data-mode=examples]) :is(#reference,#work){display:none}
+.sheet-head{padding:clamp(12px,1.35vw,25px) clamp(14px,2vw,34px);border-bottom:1px solid #dbe6e4}
+.sheet-head h2{margin:0;font-size:clamp(21px,2vw,36px);letter-spacing:-.035em}
+.sheet-head p{color:var(--muted);margin:5px 0 0}
+.intro-stage{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(190px,1fr);align-items:center}
+.intro-picture{display:grid;place-items:center;height:clamp(230px,40vh,560px);background:#f4f9f7}
+#introSvg{width:100%;height:100%;display:block}
+.intro-caption{padding:clamp(15px,2.8vw,46px)}
+#sceneCount{color:#43716f;font-weight:650;font-size:clamp(14px,1.1vw,20px)}
+.intro-caption h3{margin:8px 0;font-size:clamp(22px,2.5vw,42px);letter-spacing:-.035em;line-height:1.1}
+.intro-caption p{font-size:clamp(16px,1.46vw,26px);line-height:1.45;margin:0;max-width:40ch;color:#34535e}
+.intro-dock{padding:10px clamp(12px,1.45vw,24px) 14px;border-top:1px solid var(--line)}
+.scene-track{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.scene-track button{border-color:transparent;background:transparent;color:var(--muted)}
+.scene-track button[aria-current=step]{background:#dceee9;border-color:#8abdb5;color:#134f50}
+.intro-dock .local-bar{border:0;padding:6px 0 0;background:transparent}
+#libraryPanel{max-width:1180px}#lessonLibrary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,32px);padding:clamp(14px,1.8vw,30px)}
+.lesson-set h3{margin:0 0 10px;font-size:clamp(16px,1.4vw,23px)}
+.lesson-set button{display:flex;width:100%;align-items:center;justify-content:flex-start;gap:10px;text-align:left;margin:5px 0;padding:5px 9px;border-color:#d4dfde}
+.lesson-set svg{width:62px;height:49px;stroke:none;fill:none}
+.lesson-set .edge{stroke-width:2}.lesson-set .visible-edge{vector-effect:non-scaling-stroke;stroke-width:1.7}
+#app[data-mode=axes] #refTitle,#app:is([data-mode=learn],[data-mode=first]) #refTitle{white-space:normal}
+@media(max-width:1000px){.local-bar{gap:4px 8px;padding:4px 6px}.tool-group,#workTools,#commands{gap:4px}.subbar{gap:6px}}
+@media(max-width:760px){
+  .subbar{gap:2px}#choice{flex:1 1 100%}#choice select{width:100%;max-width:100%;font-size:14px}
+  #modes{width:100%}#modes button{line-height:1.15;padding-inline:3px}
+  #refBar,#workBar{width:100%}.local-bar{gap:4px 8px}
+  .tool-group,#workTools,#commands{gap:3px}.tool-group button,#workTools button,#commands button,.tool-group select{font-size:13px;padding-inline:7px}.tool-group select{padding-right:12px}
+  .pane-head{gap:6px;padding:3px 6px}#work .pane-head{min-height:74px}
+  #workTitle,#refTitle{font-size:16px;line-height:1.1}#status,#status.step{font-size:13px;line-height:1.22}
+  .pane-head h2{max-width:35%}.unit{font-size:12px}
+  .intro-stage{grid-template-columns:1fr}
+  .intro-picture{height:clamp(175px,31dvh,300px)}
+  .intro-caption{padding:12px 14px;min-height:132px}.intro-caption h3{font-size:21px;margin:3px 0}.intro-caption p{font-size:15px;line-height:1.35}
+  .intro-dock{padding:5px 8px 8px}.scene-track{gap:0}.scene-track button,.intro-dock .local-bar button{font-size:13px;padding-inline:7px}
+  .intro-dock .local-bar{padding-top:2px;gap:2px 8px}
+  #lessonLibrary{grid-template-columns:1fr}.lesson-set button svg{width:54px;height:42px}
+  #app[data-mode=editor].ref-open #reference .pane-head{min-height:64px}
+}
+@media(max-height:560px){#app #panes{overflow:auto}.pane{min-height:335px}.learning-sheet{align-self:start}.intro-picture{height:205px}}
+@media(min-width:761px) and (max-height:560px){body{height:auto;min-height:100dvh}.surface{min-height:200px}}
+@media(prefers-reduced-motion:no-preference){.replay .current-line{animation:draw-step .6s ease-out}@keyframes draw-step{from{opacity:.05;stroke-width:1}to{opacity:1}}}
+@media(max-width:760px){
+  #workTitle{flex:0 1 auto}#status,#status.step{flex:1 1 0%}
+  #work .pane-head{min-height:60px}#app.work-open .subbar,#app.work-open #mobileRef{display:none}
+  #app.work-open{grid-template-rows:minmax(0,1fr)}
+  #app:is([data-mode=profile],[data-mode=copy],[data-mode=orbit]) #workBar{gap:4px}
+  #app:is([data-mode=profile],[data-mode=copy],[data-mode=orbit]) #workBar .tool-group{display:contents}
+  #workBar .compact-icon .button-label{display:none}#workBar .compact-icon{width:44px}
+  #workBar .compact-icon svg{width:18px}.swatch{width:13px}
+  #app:is([data-mode=learn],[data-mode=first],[data-mode=axes]) #workBar .tool-group{display:contents}
+}
+@media(max-height:640px) and (max-width:760px){
+  #introPanel{display:flex;flex-direction:column}.intro-stage{order:2}.intro-dock{order:1}
+}
+body.window-view .mast{display:flex;min-height:44px;padding:0 10px}
+body.window-view .mast :is(.brand,nav,#homework,#help),body.window-view .subbar{display:none}
+body.window-view .utility{margin:0;align-items:center;gap:12px}
+body.window-view #fullscreen{width:auto;font-size:15px}body.window-view #app{grid-template-rows:minmax(0,1fr)}
+#windowView{font-size:15px}
+#app.preparing #panes{display:grid;grid-template-columns:minmax(0,1fr);overflow:auto;align-items:safe center;justify-items:center}
+#posePanel{width:100%;max-width:1580px;min-width:0;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pose-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 18px;padding:clamp(10px,1.6vw,24px);border-bottom:1px solid var(--line)}
+.pose-head h2{margin:0;font-size:clamp(20px,2vw,34px);letter-spacing:-.03em}
+#poseName,.plan-caption span{color:var(--muted);font-size:clamp(14px,1.15vw,20px)}
+.pose-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(340px,1fr)}
+.pose-stage{min-height:300px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 48% 44%,#fcfffd,#edf5f1);display:grid;grid-template-rows:minmax(0,1fr) auto}
+.pose-art{grid-row:1;position:relative;min-height:0;min-width:0}
+#poseSample{display:block;width:100%;height:100%;min-height:0;position:absolute;inset:0;grid-row:1}
+.pose-accept{grid-row:2;justify-self:center;display:grid;justify-items:center;gap:6px;padding:10px 12px clamp(14px,2.2vw,32px);z-index:1}
+#confirmPose{min-height:52px;min-width:200px;font-size:clamp(18px,1.5vw,25px);padding:10px 26px;box-shadow:0 3px 10px #0e444525}
+#posePaper{margin:0;color:#833b18;font-size:clamp(14px,1vw,17px);text-align:center}
+.pose-options{padding:clamp(13px,1.65vw,28px);display:grid;gap:clamp(12px,1.5vh,22px);align-content:center;border-left:1px solid var(--line)}
+.pose-options h3{margin:0 0 7px;font-size:clamp(17px,1.25vw,23px)}
+#poseFaces{display:grid;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}
+#poseFaces button{display:flex;flex-direction:column;gap:1px;padding:5px 4px;font-size:clamp(13px,1vw,17px);min-height:50px}
+#poseFaces button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--teal)}
+#poseFaces svg{display:block;width:100%;height:clamp(32px,5.5vh,70px);stroke:none}
+#poseFaces line,#poseFront line{vector-effect:non-scaling-stroke;stroke-width:1.6}
+#poseSample .edge{vector-effect:non-scaling-stroke;stroke-width:2.7}
+#poseFront{display:block;width:100%;height:clamp(74px,15vh,200px)}
+.pose-plan{background:#f6f8f8;border-radius:8px;padding:9px 12px}
+.plan-caption{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.pose-roll{display:flex;gap:5px;flex-wrap:wrap}.pose-roll button{font-size:clamp(14px,1vw,18px);min-height:46px;padding:7px 10px}
+#mainSvg.orbit{cursor:grab}#mainSvg.orbit:active{cursor:grabbing}
+@media(max-width:760px){
+  #app.preparing #panes{align-items:start}.pose-layout{grid-template-columns:minmax(0,1fr)}
+  .pose-head{padding:8px 12px}.pose-head h2{font-size:19px}.pose-stage{min-height:0;height:clamp(156px,26dvh,255px)}
+  .pose-accept{padding:2px 8px 8px}#confirmPose{min-height:44px}
+  .pose-options{border-left:0;border-top:1px solid var(--line);padding:9px 12px;gap:9px}
+  #poseFaces{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#poseFaces svg{height:24px}
+  .pose-options h3{font-size:16px;margin-bottom:4px}.pose-plan{display:grid;grid-template-columns:minmax(100px,1fr) 1.2fr;align-items:center;padding:5px 12px}
+  .plan-caption{display:block}.plan-caption span{font-size:13px}#poseFront{height:58px}
+  .pose-roll{gap:3px}.pose-roll button{min-height:44px;font-size:13px;padding:6px;flex:auto}
+}
 </style>
 </head>
 <body>
 <header class="mast">
   <div class="brand"><svg viewBox="0 0 36 38" aria-hidden="true"><path d="M18 2 33 10.6v16.8L18 36 3 27.4V10.6Z M3 10.6 18 19l15-8.4 M18 19v17" fill="none" stroke="currentColor" stroke-width="2"/><path d="m10.6 6.3 15 8.5v8.5" fill="none" stroke="#6ed0bf" stroke-width="2"/></svg><h1>Izometrična projekcija</h1></div>
   <nav id="areas" aria-label="Glavne dejavnosti"><button data-area="learn">Nauči se</button><button data-area="draw">Riši</button><button data-area="create">Ustvari</button></nav>
-  <div class="utility"><button id="homework" title="Domača naloga" aria-label="Domača naloga"></button><button id="help" title="Navodila za to dejavnost" aria-label="Navodila za to dejavnost">?</button><button id="fullscreen" title="Cel zaslon" aria-label="Cel zaslon"></button></div>
+  <div class="utility"><span id="windowView" role="status" hidden>Povečan prikaz v oknu</span><button id="homework" title="Domača naloga" aria-label="Domača naloga"></button><button id="help" title="Navodila za to dejavnost" aria-label="Navodila za to dejavnost">?</button><button id="fullscreen" title="Cel zaslon" aria-label="Cel zaslon"></button></div>
 </header>
 <main id="app">
   <div class="subbar"><nav id="modes" aria-label="Vrsta dejavnosti"></nav><div id="choice"></div></div>
-  <div id="panes">
-    <section class="pane" id="reference">
+<div id="panes">
+    <section class="learning-sheet" id="introPanel" aria-labelledby="introTitle" hidden>
+      <header class="sheet-head"><h2 id="introTitle">Kako nastane izometrična risba?</h2></header>
+      <div class="intro-stage">
+        <div class="intro-picture"><svg id="introSvg" viewBox="25 0 490 300" role="img" aria-labelledby="sceneTitle sceneCaption"></svg></div>
+        <div class="intro-caption" aria-live="polite" aria-atomic="true">
+          <span id="sceneCount"></span><h3 id="sceneTitle"></h3><p id="sceneCaption"></p>
+        </div>
+      </div>
+      <div class="intro-dock">
+        <div class="scene-track" id="sceneTrack" role="group" aria-label="Izberi pogled"></div>
+        <div class="local-bar">
+          <div class="tool-group" id="introMedia" role="group" aria-label="Predvajanje uvoda"></div>
+          <div class="tool-group" id="introContinue" role="group" aria-label="Nadaljevanje učenja"></div>
+        </div>
+      </div>
+    </section>
+    <section class="learning-sheet" id="libraryPanel" aria-labelledby="libraryTitle" hidden>
+      <header class="sheet-head"><h2 id="libraryTitle">Dodatni vodeni primeri</h2><p>Izberi predmet za risanje po korakih.</p></header>
+      <div id="lessonLibrary"></div>
+    </section>
+    <section id="posePanel" aria-labelledby="poseHeading" hidden>
+      <header class="pose-head"><h2 id="poseHeading">Postavi telo za risanje</h2><span id="poseName"></span></header>
+      <div class="pose-layout">
+        <div class="pose-stage" id="poseStage">
+          <div class="pose-art"><svg id="poseSample" viewBox="0 0 520 360" role="img" aria-label="Telo v izbrani legi"></svg></div>
+          <div class="pose-accept">
+            <p id="posePaper" role="status" hidden></p>
+            <label id="largerSheet" hidden><input id="allowLargePaper" type="checkbox"> Rišem na večji list</label>
+            <button type="button" class="primary" id="confirmPose" data-action="confirm-pose">Riši v tej legi</button>
+          </div>
+        </div>
+        <div class="pose-options">
+          <div id="facePicker"><h3 id="pickHeading">Izberi naris</h3><div id="poseFaces" role="group" aria-labelledby="pickHeading"></div></div>
+          <div class="pose-plan">
+            <div class="plan-caption"><h3>Naris</h3><span id="poseDirection" role="status"></span></div>
+            <svg id="poseFront" viewBox="0 0 250 108" role="img" aria-label="Naris v izbrani legi"></svg>
+          </div>
+          <div id="rollPicker"><h3 id="rollHeading">Kaj bo zgoraj?</h3>
+            <div class="pose-roll" role="group" aria-labelledby="rollHeading">
+              <button type="button" data-action="roll-left">↶ Levo 90°</button>
+              <button type="button" data-action="roll-over">Obrni na glavo 180°</button>
+              <button type="button" data-action="roll-right">Desno 90° ↷</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pane" id="reference" aria-labelledby="refTitle">
       <header class="pane-head"><h2 id="refTitle"></h2><span class="unit" id="refUnit"></span><button class="icon" id="expandRef" title="Povečaj predlogo" aria-label="Povečaj predlogo"></button></header>
       <div class="surface" id="refSurface"><svg id="refSvg" role="img" aria-label="Predloga"></svg></div>
-      <div class="pane-tools" id="refTools"></div><div class="readout" id="refReadout"></div>
+      <div class="local-bar" id="refBar"><div class="tool-group" id="refTools" role="group" aria-label="Orodja predloge"></div><div class="tool-group" id="refCommands" role="group" aria-label="Ukazi za naris"></div><div class="readout" id="refReadout"></div></div>
     </section>
-    <section class="pane" id="work">
-      <header class="pane-head"><h2 id="workTitle"></h2><span class="unit" id="workUnit"></span><button id="mobileRef">Predloga</button></header>
+    <section class="pane" id="work" aria-labelledby="workTitle">
+      <header class="pane-head"><h2 id="workTitle"></h2><div id="status" role="status" aria-live="polite"></div><span class="unit" id="workUnit"></span><button id="expandWork" class="icon" aria-label="Povečaj delovno površino" title="Povečaj delovno površino"></button><button id="mobileRef">Predloga</button></header>
       <div class="surface" id="workSurface"><svg id="mainSvg" aria-describedby="status" aria-label="Delovna površina" tabindex="0"></svg></div>
-      <div class="pane-tools" id="workTools"></div>
+      <div class="local-bar" id="workBar"><div class="tool-group" id="workTools" role="group" aria-label="Orodja delovne površine"></div><div class="tool-group" id="commands" role="group" aria-label="Dejanja na delovni površini"></div></div>
     </section>
   </div>
-  <footer><div id="status" role="status" aria-live="polite"></div><div id="commands"></div></footer>
 </main>
 <dialog id="panelDialog"><form method="dialog" class="dialog-head"><h2 id="dialogTitle"></h2><button aria-label="Zapri">✕</button></form><div id="dialogBody"></div></dialog>
+<script id="smoothModels" type="application/json">
+[
+{"format":"tehnikamodel","version":2,"modelName":"Dva zamaknjena stolpa","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":3,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":2,"y":1,"z":0,"type":"full"},{"x":3,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":1,"y":2,"z":0,"type":"full"},{"x":2,"y":2,"z":0,"type":"full"},{"x":3,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":1,"y":3,"z":0,"type":"full"},{"x":2,"y":3,"z":0,"type":"full"},{"x":3,"y":3,"z":0,"type":"full"},{"x":0,"y":4,"z":0,"type":"full"},{"x":1,"y":4,"z":0,"type":"full"},{"x":2,"y":4,"z":0,"type":"full"},{"x":3,"y":4,"z":0,"type":"full"},{"x":0,"y":0,"z":1,"type":"full"},{"x":1,"y":0,"z":1,"type":"full"},{"x":0,"y":1,"z":1,"type":"full"},{"x":1,"y":1,"z":1,"type":"full"},{"x":2,"y":3,"z":1,"type":"full"},{"x":3,"y":3,"z":1,"type":"full"},{"x":2,"y":4,"z":1,"type":"full"},{"x":3,"y":4,"z":1,"type":"full"},{"x":0,"y":0,"z":2,"type":"full"},{"x":1,"y":0,"z":2,"type":"full"},{"x":0,"y":1,"z":2,"type":"full"},{"x":1,"y":1,"z":2,"type":"full"},{"x":0,"y":0,"z":3,"type":"full"},{"x":1,"y":0,"z":3,"type":"full"},{"x":0,"y":1,"z":3,"type":"full"},{"x":1,"y":1,"z":3,"type":"full"}],"initialView":{"front":[0,-1,0],"up":[0,0,1]}},
+{"format":"tehnikamodel","version":2,"modelName":"Ena stopnica","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":3,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":2,"y":1,"z":0,"type":"full"},{"x":3,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":1,"y":2,"z":0,"type":"full"},{"x":2,"y":2,"z":0,"type":"full"},{"x":3,"y":2,"z":0,"type":"full"},{"x":0,"y":0,"z":1,"type":"full"},{"x":1,"y":0,"z":1,"type":"full"},{"x":0,"y":1,"z":1,"type":"full"},{"x":1,"y":1,"z":1,"type":"full"},{"x":0,"y":2,"z":1,"type":"full"},{"x":1,"y":2,"z":1,"type":"full"}],"initialView":{"front":[0,-1,0],"up":[0,0,1]}},
+{"format":"tehnikamodel","version":2,"modelName":"Enojni portal","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":3,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":3,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":3,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":3,"y":3,"z":0,"type":"full"},{"x":0,"y":4,"z":0,"type":"full"},{"x":3,"y":4,"z":0,"type":"full"},{"x":0,"y":0,"z":1,"type":"full"},{"x":3,"y":0,"z":1,"type":"full"},{"x":0,"y":1,"z":1,"type":"full"},{"x":3,"y":1,"z":1,"type":"full"},{"x":0,"y":2,"z":1,"type":"full"},{"x":3,"y":2,"z":1,"type":"full"},{"x":0,"y":3,"z":1,"type":"full"},{"x":3,"y":3,"z":1,"type":"full"},{"x":0,"y":4,"z":1,"type":"full"},{"x":3,"y":4,"z":1,"type":"full"},{"x":0,"y":0,"z":2,"type":"full"},{"x":1,"y":0,"z":2,"type":"full"},{"x":2,"y":0,"z":2,"type":"full"},{"x":3,"y":0,"z":2,"type":"full"},{"x":0,"y":1,"z":2,"type":"full"},{"x":1,"y":1,"z":2,"type":"full"},{"x":2,"y":1,"z":2,"type":"full"},{"x":3,"y":1,"z":2,"type":"full"},{"x":0,"y":2,"z":2,"type":"full"},{"x":1,"y":2,"z":2,"type":"full"},{"x":2,"y":2,"z":2,"type":"full"},{"x":3,"y":2,"z":2,"type":"full"},{"x":0,"y":3,"z":2,"type":"full"},{"x":1,"y":3,"z":2,"type":"full"},{"x":2,"y":3,"z":2,"type":"full"},{"x":3,"y":3,"z":2,"type":"full"},{"x":0,"y":4,"z":2,"type":"full"},{"x":1,"y":4,"z":2,"type":"full"},{"x":2,"y":4,"z":2,"type":"full"},{"x":3,"y":4,"z":2,"type":"full"}],"initialView":{"front":[0,1,0],"up":[0,0,-1]}},
+{"format":"tehnikamodel","version":2,"modelName":"Klančina s podestom","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":2,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":1,"y":2,"z":0,"type":"full"},{"x":2,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":1,"y":3,"z":0,"type":"full"},{"x":2,"y":3,"z":0,"type":"full"},{"x":0,"y":4,"z":0,"type":"full"},{"x":1,"y":4,"z":0,"type":"full"},{"x":2,"y":4,"z":0,"type":"full"},{"x":0,"y":0,"z":1,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":1,"y":0,"z":1,"type":"full"},{"x":2,"y":0,"z":1,"type":"full"},{"x":0,"y":1,"z":1,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":1,"y":1,"z":1,"type":"full"},{"x":2,"y":1,"z":1,"type":"full"},{"x":0,"y":2,"z":1,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":1,"y":2,"z":1,"type":"full"},{"x":2,"y":2,"z":1,"type":"full"},{"x":0,"y":3,"z":1,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":1,"y":3,"z":1,"type":"full"},{"x":2,"y":3,"z":1,"type":"full"},{"x":0,"y":4,"z":1,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":1,"y":4,"z":1,"type":"full"},{"x":2,"y":4,"z":1,"type":"full"},{"x":1,"y":0,"z":2,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":2,"y":0,"z":2,"type":"full"},{"x":1,"y":1,"z":2,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":2,"y":1,"z":2,"type":"full"},{"x":1,"y":2,"z":2,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":2,"y":2,"z":2,"type":"full"},{"x":1,"y":3,"z":2,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":2,"y":3,"z":2,"type":"full"},{"x":1,"y":4,"z":2,"type":"cut","cutPlane":"xz","cutTri":"a"},{"x":2,"y":4,"z":2,"type":"full"}],"initialView":{"front":[0,-1,0],"up":[0,0,1]}},
+{"format":"tehnikamodel","version":2,"modelName":"Nizek kvader","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":1,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":1,"y":3,"z":0,"type":"full"},{"x":0,"y":4,"z":0,"type":"full"},{"x":1,"y":4,"z":0,"type":"full"}],"initialView":{"front":[0,1,0],"up":[0,0,1]}},
+{"format":"tehnikamodel","version":2,"modelName":"Nizek okvir","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":3,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":3,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":3,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":3,"y":3,"z":0,"type":"full"},{"x":0,"y":4,"z":0,"type":"full"},{"x":1,"y":4,"z":0,"type":"full"},{"x":2,"y":4,"z":0,"type":"full"},{"x":3,"y":4,"z":0,"type":"full"}],"initialView":{"front":[0,0,1],"up":[0,-1,0]}},
+{"format":"tehnikamodel","version":2,"modelName":"Nosilec z dvema ploščama","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":3,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":2,"y":1,"z":0,"type":"full"},{"x":3,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":1,"y":2,"z":0,"type":"full"},{"x":2,"y":2,"z":0,"type":"full"},{"x":3,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":1,"y":3,"z":0,"type":"full"},{"x":2,"y":3,"z":0,"type":"full"},{"x":3,"y":3,"z":0,"type":"full"},{"x":0,"y":4,"z":0,"type":"full"},{"x":1,"y":4,"z":0,"type":"full"},{"x":2,"y":4,"z":0,"type":"full"},{"x":3,"y":4,"z":0,"type":"full"},{"x":1,"y":1,"z":1,"type":"full"},{"x":2,"y":1,"z":1,"type":"full"},{"x":1,"y":2,"z":1,"type":"full"},{"x":2,"y":2,"z":1,"type":"full"},{"x":1,"y":3,"z":1,"type":"full"},{"x":2,"y":3,"z":1,"type":"full"},{"x":1,"y":1,"z":2,"type":"full"},{"x":2,"y":1,"z":2,"type":"full"},{"x":1,"y":2,"z":2,"type":"full"},{"x":2,"y":2,"z":2,"type":"full"},{"x":1,"y":3,"z":2,"type":"full"},{"x":2,"y":3,"z":2,"type":"full"},{"x":0,"y":0,"z":3,"type":"full"},{"x":1,"y":0,"z":3,"type":"full"},{"x":2,"y":0,"z":3,"type":"full"},{"x":3,"y":0,"z":3,"type":"full"},{"x":0,"y":1,"z":3,"type":"full"},{"x":1,"y":1,"z":3,"type":"full"},{"x":2,"y":1,"z":3,"type":"full"},{"x":3,"y":1,"z":3,"type":"full"},{"x":0,"y":2,"z":3,"type":"full"},{"x":1,"y":2,"z":3,"type":"full"},{"x":2,"y":2,"z":3,"type":"full"},{"x":3,"y":2,"z":3,"type":"full"},{"x":0,"y":3,"z":3,"type":"full"},{"x":1,"y":3,"z":3,"type":"full"},{"x":2,"y":3,"z":3,"type":"full"},{"x":3,"y":3,"z":3,"type":"full"},{"x":0,"y":4,"z":3,"type":"full"},{"x":1,"y":4,"z":3,"type":"full"},{"x":2,"y":4,"z":3,"type":"full"},{"x":3,"y":4,"z":3,"type":"full"}],"initialView":{"front":[-1,0,0],"up":[0,0,1]}},
+{"format":"tehnikamodel","version":2,"modelName":"Odprte vilice","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":3,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":3,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":3,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":3,"y":3,"z":0,"type":"full"},{"x":0,"y":4,"z":0,"type":"full"},{"x":3,"y":4,"z":0,"type":"full"},{"x":0,"y":0,"z":1,"type":"full"},{"x":1,"y":0,"z":1,"type":"full"},{"x":2,"y":0,"z":1,"type":"full"},{"x":3,"y":0,"z":1,"type":"full"},{"x":0,"y":1,"z":1,"type":"full"},{"x":3,"y":1,"z":1,"type":"full"},{"x":0,"y":2,"z":1,"type":"full"},{"x":3,"y":2,"z":1,"type":"full"},{"x":0,"y":3,"z":1,"type":"full"},{"x":3,"y":3,"z":1,"type":"full"},{"x":0,"y":4,"z":1,"type":"full"},{"x":3,"y":4,"z":1,"type":"full"}],"initialView":{"front":[0,1,0],"up":[0,0,1]}},
+{"format":"tehnikamodel","version":2,"modelName":"Ploščica v obliki L","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":2,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"}],"initialView":{"front":[0,0,1],"up":[0,-1,0]}},
+{"format":"tehnikamodel","version":2,"modelName":"Poševen vogal v tlorisu","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":3,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":2,"y":1,"z":0,"type":"full"},{"x":3,"y":1,"z":0,"type":"cut","cutPlane":"xy","cutTri":"b"},{"x":0,"y":2,"z":0,"type":"full"},{"x":1,"y":2,"z":0,"type":"full"},{"x":2,"y":2,"z":0,"type":"cut","cutPlane":"xy","cutTri":"b"},{"x":0,"y":0,"z":1,"type":"full"},{"x":1,"y":0,"z":1,"type":"full"},{"x":2,"y":0,"z":1,"type":"full"},{"x":3,"y":0,"z":1,"type":"full"},{"x":0,"y":1,"z":1,"type":"full"},{"x":1,"y":1,"z":1,"type":"full"},{"x":2,"y":1,"z":1,"type":"full"},{"x":3,"y":1,"z":1,"type":"cut","cutPlane":"xy","cutTri":"b"},{"x":0,"y":2,"z":1,"type":"full"},{"x":1,"y":2,"z":1,"type":"full"},{"x":2,"y":2,"z":1,"type":"cut","cutPlane":"xy","cutTri":"b"}],"initialView":{"front":[0,0,1],"up":[0,1,0]}},
+{"format":"tehnikamodel","version":2,"modelName":"Prisekan zgornji rob","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":2,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":1,"y":2,"z":0,"type":"full"},{"x":2,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":1,"y":3,"z":0,"type":"full"},{"x":2,"y":3,"z":0,"type":"full"},{"x":0,"y":0,"z":1,"type":"full"},{"x":1,"y":0,"z":1,"type":"full"},{"x":2,"y":0,"z":1,"type":"cut","cutPlane":"xz","cutTri":"b"},{"x":0,"y":1,"z":1,"type":"full"},{"x":1,"y":1,"z":1,"type":"full"},{"x":2,"y":1,"z":1,"type":"cut","cutPlane":"xz","cutTri":"b"},{"x":0,"y":2,"z":1,"type":"full"},{"x":1,"y":2,"z":1,"type":"full"},{"x":2,"y":2,"z":1,"type":"cut","cutPlane":"xz","cutTri":"b"},{"x":0,"y":3,"z":1,"type":"full"},{"x":1,"y":3,"z":1,"type":"full"},{"x":2,"y":3,"z":1,"type":"cut","cutPlane":"xz","cutTri":"b"}],"initialView":{"front":[0,1,0],"up":[0,0,1]}},
+{"format":"tehnikamodel","version":2,"modelName":"Vogalni izrez","mode":"advanced","surface":"smooth","drawingCellSizeMm":10,"cellSizeMm":5,"gridSize":[10,10,10],"cells":[{"x":0,"y":0,"z":0,"type":"full"},{"x":1,"y":0,"z":0,"type":"full"},{"x":2,"y":0,"z":0,"type":"full"},{"x":0,"y":1,"z":0,"type":"full"},{"x":1,"y":1,"z":0,"type":"full"},{"x":2,"y":1,"z":0,"type":"full"},{"x":0,"y":2,"z":0,"type":"full"},{"x":1,"y":2,"z":0,"type":"full"},{"x":2,"y":2,"z":0,"type":"full"},{"x":0,"y":3,"z":0,"type":"full"},{"x":1,"y":3,"z":0,"type":"full"},{"x":2,"y":3,"z":0,"type":"full"},{"x":0,"y":4,"z":0,"type":"full"},{"x":1,"y":4,"z":0,"type":"full"},{"x":2,"y":4,"z":0,"type":"full"},{"x":0,"y":0,"z":1,"type":"full"},{"x":1,"y":0,"z":1,"type":"full"},{"x":2,"y":0,"z":1,"type":"full"},{"x":0,"y":1,"z":1,"type":"full"},{"x":1,"y":1,"z":1,"type":"full"},{"x":2,"y":1,"z":1,"type":"full"},{"x":0,"y":2,"z":1,"type":"full"},{"x":1,"y":2,"z":1,"type":"full"},{"x":2,"y":2,"z":1,"type":"full"},{"x":0,"y":3,"z":1,"type":"full"},{"x":1,"y":3,"z":1,"type":"full"},{"x":0,"y":4,"z":1,"type":"full"},{"x":1,"y":4,"z":1,"type":"full"}],"initialView":{"front":[1,0,0],"up":[0,0,1]}}
+]
+</script>
 <script>
 (() => {
 "use strict";
@@ -117,11 +322,11 @@ const COS30=Math.cos(Math.PI/6), SIN30=.5, VIEW=[1,1,1];
 const C={ink:"#172e3c",accent:"#086c70",warm:"#a95413",guide:"#82999e",construction:"#7197a3"};
 const $=id=>document.getElementById(id);
 const mainSvg=$("mainSvg"),refSvg=$("refSvg"),app=$("app");
-const route={mode:"axes",id:"demo",pose:0};
+const route={mode:"intro",id:"",pose:0,depthMm:null,poseConfirmed:false,fixedPose:false};
 const state={axisStep:0,axisMode:"demo",axisChoice:null,axisChoiceVariant:0,axisChoiceCorrect:0,axisMap:{x:null,y:null,z:null},lessonId:"cuboid",lessonStep:0,lessonGrid:true};
-let axisTimer=null, refExpanded=false, message="", messageType="";
-const modeNames={axes:"Osi",learn:"Vodeni primeri",quiz:"Vrste črt",profile:"Iz kotiranega narisa",copy:"Po izometrični predlogi",orbit:"Po vrtljivem telesu",assemble:"Sestavi po predlogi",free:"Moj model",editor:"Moj naris"};
-const areas={learn:["axes","learn","quiz"],draw:["profile","copy","orbit"],create:["assemble","free","editor"]};
+let stepTimer=null, refExpanded=false, workExpanded=false, message="", messageType="";
+const modeNames={intro:"Uvod",first:"Prvi kvader",examples:"Vodeni primeri",axes:"Osi",learn:"Vodeni primeri",quiz:"Vrste črt",profile:"Iz kotiranega narisa",copy:"Po izometrični predlogi",orbit:"Po vrtljivem telesu",assemble:"Sestavi po predlogi",free:"Moj model",editor:"Moj naris"};
+const areas={learn:["intro","axes","first","examples","learn","quiz"],draw:["profile","copy","orbit"],create:["assemble","free","editor"]};
 function areaOf(mode){return Object.keys(areas).find(area=>areas[area].includes(mode))}
 function isDrawing(){return areas.draw.includes(route.mode)}
 function isBuilding(){return ["assemble","free"].includes(route.mode)}
@@ -172,6 +377,7 @@ function button(parent,text,action,opts={}){
   if(opts.sample)b.append(htmlEl("span",{class:"swatch "+opts.sample,"aria-hidden":"true"}));
   b.append(document.createTextNode(text));
   if(opts.primary)b.classList.add("primary");
+  if(opts.compact){b.setAttribute("aria-label",text);b.title=text;b.classList.add("compact-icon");b.lastChild.replaceWith(htmlEl("span",{class:"button-label"},text))}
   if(opts.on!==undefined)b.setAttribute("aria-pressed",String(!!opts.on));
   if(opts.disabled)b.disabled=true;
   if(opts.title)b.title=opts.title;
@@ -189,6 +395,8 @@ function select(parent,items,value,id,label){
   n.value=String(value);parent.append(n);return n;
 }
 function openDialog(title){
+  if(route.mode==="intro"&&film.playing){pauseIntro();updateIntro()}
+  if(stepTimer){stopPlay();controls()}
   const dialog=$("panelDialog");$("dialogTitle").textContent=title;
   const body=$("dialogBody");body.className="fields";body.replaceChildren();
   if(!dialog.open)dialog.showModal();return body;
@@ -440,6 +648,7 @@ function projectedEdgeKey3(a,b){
   return A<B?`${A}|${B}`:`${B}|${A}`;
 }
 const lessons=[
+  {id:"starter",title:"Prvi kvader",model:makeModel("Prvi kvader 30 × 20 × 10 mm",boxCells(3,2,1))},
   {id:"cuboid",title:"1 · KVADER",model:MODEL_CUBOID,focus:"osnovna ploskev, višina, vzporednice in končni robovi",guided:true,approaches:["box"]},
   {id:"stairs",title:"2 · STOPNIČASTO TELO",model:MODEL_STAIRS,focus:"največje mere telesa, pomožna konstrukcija in postopno oblikovanje stopnic",guided:true,approaches:["box","profile"]},
   {id:"l",title:"3 · L-TELO",model:MODEL_L,focus:"največje mere telesa, pomožna konstrukcija in odvzem dela telesa",guided:true,approaches:["box","profile"]},
@@ -692,29 +901,12 @@ function fitShape(shape,box,zoom=.92){
 
 
 const axisDemoSteps=[
-  {title:"Vodoravna pomožna črta",desc:"Najprej skozi izhodišče narišemo vodoravno pomožno črto."},
-  {title:"Os z je navpična",desc:"Narišemo os z pravokotno na vodoravnico. Na njej odmerjamo višino."},
-  {title:"Os x pod 30°",desc:"Os x narišemo 30° glede na vodoravnico. Na njej odmerjamo dolžino."},
-  {title:"Os y pod 30°",desc:"Na drugi strani narišemo os y, prav tako 30° glede na vodoravnico. Na njej odmerjamo širino."},
-  {title:"x, y in z",desc:"x pomeni dolžino, y širino, z višino. To povezavo bomo uporabljali pri vseh naslednjih telesih."}
+  move("Označi izhodišče O","Skozi O potegni tanko vodoravno pomožno črto."),
+  move("Nariši navpično os z","Iz O potegni navpičnico navzgor. Na kvadru v tej smeri odmeriš višino 10 mm."),
+  move("Nariši os x","Na levi strani od vodoravnice odmeri 30° navzdol. Ta smer na kvadru predstavlja dolžino 30 mm."),
+  move("Nariši os y","Na desni strani odmeri 30° navzdol. V tej smeri odmeriš globino 20 mm."),
+  move("Poveži osi z robovi","x pomeni dolžino, y globino in z višino. Zdaj imaš vse tri smeri za prvi kvader.")
 ];
-function renderAxisDemo(){
-  clear(mainSvg);
-  const o=[500,382],L=220,zL=205,s=state.axisStep;
-  line2(mainSvg,[215,o[1]],[785,o[1]],{class:"guide-line"});
-  el("circle",{cx:o[0],cy:o[1],r:4,fill:C.ink},mainSvg);text2(mainSvg,o[0]+8,o[1]+18,"O","tech-small","start");
-  if(s>=1){line2(mainSvg,o,[o[0],o[1]-zL],{class:"axis-line"});text2(mainSvg,o[0]+8,o[1]-zL+7,"z","tech-label","start");drawRightAngle(mainSvg,o[0],o[1],20)}
-  if(s>=2){const x=[o[0]-COS30*L,o[1]+SIN30*L];line2(mainSvg,o,x,{class:"axis-line"});text2(mainSvg,x[0]-8,x[1]+4,"x","tech-label","end");drawArc(mainSvg,o[0],o[1],72,150,180,"30°")}
-  if(s>=3){const y=[o[0]+COS30*L,o[1]+SIN30*L];line2(mainSvg,o,y,{class:"axis-line"});text2(mainSvg,y[0]+8,y[1]+4,"y","tech-label","start");drawArc(mainSvg,o[0],o[1],72,0,30,"30°")}
-  if(s>=4){
-    text2(mainSvg,185,590,"x = dolžina","tech-label");
-    text2(mainSvg,500,590,"z = višina","tech-label");
-    text2(mainSvg,815,590,"y = širina","tech-label");
-  }
-
-
-  
-}
 function angleEndpoint(o,r,deg){const a=deg*Math.PI/180;return[o[0]+r*Math.cos(a),o[1]+r*Math.sin(a)]}
 // Polna izometrična "papirna" mreža za samostojno risanje.
 // Vse tri družine črt so poravnane z istim izometričnim merilom kot model;
@@ -903,8 +1095,10 @@ function drawCircleConstruction(svg,step,{origin=[500,250],scale=60,preview=fals
 }
 function renderCircleLesson(){
   clear(mainSvg);
-  if(state.lessonStep===0||state.lessonGrid)drawIsometricPaperGrid(mainSvg,[500,250],60);
-  if(state.lessonStep>0)drawCircleConstruction(mainSvg,state.lessonStep-1);
+  const index=replayFrom??state.lessonStep;
+  if(state.lessonGrid)drawIsometricPaperGrid(mainSvg,[500,250],60);
+  if(index>0)drawCircleConstruction(mainSvg,index-1);
+  if(index===0)drawCirclePoint(mainSvg,circleConstructionGeometry().T1,"T₁",true);
 }
 
 
@@ -956,7 +1150,7 @@ const DRAW_EXERCISES=[
 
 const PROFILE_GRID_MM = 10;
 const PROFILE_GROUPS = ["Stopnice in zamiki", "Poševnine", "Utori in kombinacije"];
-const PROFILE_EXERCISES = [
+const originalProfiles = [
   {id:"profile-box", title:"Kvader", visibleOnly:true,
     profile:[[0,0],[50,0],[50,30],[0,30]], heightDims:[[2,"right"]]},
   {id:"profile-side-step", title:"Ena bočna stopnica", visibleOnly:true,
@@ -1018,7 +1212,7 @@ function buildProfileShape(ex){
   });
   const front=ex.profile.map(p=>point(p,ex.depthMm));
   const max=[width,ex.depthMm,height];
-  return {faces:faces.concat(sides),front,sides,vertices:[...front,...ex.profile.map(p=>point(p,0))],
+  return {faces:faces.concat(sides),front,sides,anchor:profileStart(ex.profile).onGrid,vertices:[...front,...ex.profile.map(p=>point(p,0))],
     bounds:{min:[0,0,0],max},span:max,mmSpan:max};
 }
 const ASSEMBLE_N=5;                 // učna mreža: največ 5 × 5 × 5 velikih kock
@@ -1895,18 +2089,7 @@ function assembleDrawOverallDimensions(svg,ex,shape,fit,ctx){
 }
 
 
-const edgeQuizShape = buildProfileShape({profile:[[0,0],[50,0],[50,40],[0,40]],depthMm:30});
-const edgeQuestions = [
-  {a:[0,30,40], b:[50,30,40], kind:"visible", explanation:"To je zgornji rob sprednje ploskve. Narišemo ga s polno črto."},
-  {a:[0,0,0], b:[50,0,0], kind:"hidden", explanation:"Ta rob leži na dnu zadnje ploskve. Telo ga zakriva, zato ga narišemo črtkano."},
-  {a:[50,0,40], b:[50,30,40], kind:"visible", explanation:"Tu se stikata leva in zgornja ploskev. Rob vidimo in ga narišemo s polno črto."},
-  {a:[0,0,0], b:[0,0,40], kind:"hidden", explanation:"Navpični rob zadaj desno poteka za telesom. Narišemo ga črtkano."}
-];
-let edgeQuestion = 0, edgeAnswered = false, edgeQuizMessage = "";
-
-
-
-
+let edgeQuestions=[],edgeQuestion=0,edgeAnswered=false,edgeQuizMessage="";
 // Project each occluding triangle once. Bounding boxes reject most depth queries.
 function occlusionTest(shape,origin,scale){
   const triangles=[];
@@ -1958,12 +2141,13 @@ function transformedShape(base,rows,unit=1,align=true){
     gridSource:unit===1?base:null,cubeGrid:!!base.cubeGrid,source:base,surfaceTransform:coordinates,normalTransform:n=>matPoint(rows,n)};
 }
 function pickAnchor(shape){
+  const origin=shape.vertices.find(p=>p.every(v=>Math.abs(v)<1e-7));
+  if(origin)return origin;
   if(shape.front)return shape.front[0];
   // Lowest front-left corner, chosen among physical vertices of the body.
   return shape.vertices.reduce((a,b)=>b[2]<a[2]||
     (b[2]===a[2]&&(b[1]>a[1]||(b[1]===a[1]&&b[0]>a[0])))?b:a);
 }
-const faceNames=["Desno","Levo","Spredaj","Zadaj","Zgoraj","Spodaj"];
 const faceDirections=[[-1,0,0],[1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]];
 const poses=[];
 for(const bottom of [5,4,0,1,2,3]){
@@ -2123,9 +2307,10 @@ function paintBody(svg,shape,fit,{hidden=false,paper=null,showCells=false,orbiti
 }
 function markPoint(svg,p,fit,label){
   const [x,y]=isoProject(p,fit.origin,fit.scale),size=Number.parseFloat(svg.style.getPropertyValue("--label-px"))||unitFont();
-  const b=svg.viewBox.baseVal,left=x>b.x+size*1.3,below=y<b.y+b.height-size*1.1;
+  const b=svg.viewBox.baseVal,font=Math.max(14,Math.min(size*.75,36,b.width*.07,b.height*.09));
+  const right=label==="A = O"||x<b.x+font*1.3,above=label==="A = O"||y>b.y+b.height-font*1.1;
   el("circle",{cx:x,cy:y,r:4.8,class:"start",stroke:"white","stroke-width":1.3},svg);
-  text2(svg,x+(left?-8:8),y+(below?size*.86:-8),label,"start-label",left?"end":"start");
+  text2(svg,x+(right?8:-8),y+(above?-8:font*.86),label,"start-label",right?"start":"end").style.fontSize=font+"px";
 }
 function solidFit(shape,w,h,margin=.12){
   return fitShape(shape,{x1:w*margin,y1:h*margin,x2:w*(1-margin),y2:h*(1-margin)},.96);
@@ -2156,11 +2341,18 @@ function paperGrid(svg,group,fit,w,h,mode){
     }
   }
 }
-function paperAxes(svg,group,axes,fit){
+function paperAxes(svg,group,axes,fit,ticks=false){
   const size=Number.parseFloat(svg.style.getPropertyValue("--label-px"))||unitFont();
   axes.forEach((p,i)=>{
     line3(group,[0,0,0],p,fit.origin,fit.scale,"axis-line");
     const q=isoProject(p,fit.origin,fit.scale);
+    if(ticks){
+      const [dx,dy]=norm2(sub2(q,fit.origin)),normal=[-dy*3,dx*3];
+      for(let mm=10;mm<p[i];mm+=10){
+        const at=pointLerp(fit.origin,q,mm/p[i]);
+        line2(group,sub2(at,normal),addScreen(at,normal),{class:"lesson-tick"});
+      }
+    }
     text2(svg,q[0]+(i===0?-6:5),q[1]+(i===2?-4:size*.65),["x","y","z"][i],"axis-label",i===0?"end":"start");
   });
 }
@@ -2168,7 +2360,56 @@ function paperAxes(svg,group,axes,fit){
 
 
 
-// The first vertex is the origin A even when the author drew the outline clockwise.
+// Preserve the first editing vertex when normalizing winding for triangulation.
+function profileStart(points){
+  const right=Math.max(...points.map(p=>p[0]));
+  // A physical corner on the construction plane. The bottom-right vertex, if present, maps to O.
+  const start=points.reduce((a,b)=>b[1]<a[1]||b[1]===a[1]&&b[0]>a[0]?b:a);
+  return {onPlan:start,onGrid:[right-start[0],0,start[1]]};
+}
+function profileStartHint(ex){
+  const {onPlan:a,onGrid:p}=profileStart(ex.profile);
+  if(p[0]>0)return "A leži "+p[0]+" mm od O v smeri osi x.";
+  const index=ex.profile.indexOf(a),n=ex.profile.length;
+  const next=[ex.profile[(index+n-1)%n],ex.profile[(index+1)%n]].find(b=>b[1]===a[1]&&b[0]<a[0]);
+  return next?"Začni v A pri O. Po osi x odmeri "+(a[0]-next[0])+" mm.":"Začni v A pri O in prenesi obris v ravnino x–z.";
+}
+const paperChecks=new WeakMap();
+function paperFit(shape){
+  if(paperChecks.has(shape))return paperChecks.get(shape);
+  // Millimetres relative to O in either field of the portrait A4 worksheet.
+  const points=shape.vertices.map(p=>isoProject(p,[0,0],1)),eps=1e-6;
+  const reasons=[];
+  if(shape.bounds.max[0]>100+eps)reasons.push("Dolžina presega 100 mm.");
+  if(shape.bounds.max[1]>50+eps)reasons.push("Globina presega 50 mm.");
+  if(points.some(([x])=>x< -138-eps||x>56+eps))reasons.push("Risba sega čez stranski rob mreže.");
+  if(points.some(([,y])=>y< -60-eps))reasons.push("Risba sega nad zgornji rob mreže.");
+  if(points.some(([,y])=>y>79+eps))reasons.push("Risba sega pod spodnji rob mreže.");
+  paperChecks.set(shape,reasons);return reasons;
+}
+function paperButton(parent,shape){
+  const fits=!paperFit(shape).length;
+  const b=button(parent,fits?"List A4":"Za večji list","paper-info",{title:"Preveri mere na delovnem listu A4"});
+  b.dataset.paperFit=fits?"yes":"no";
+}
+function paperShape(){
+  if(route.mode==="editor")return editedShape(editorExercise());
+  if(isLesson())return getLessonShape(state.lessonId);
+  return poseShape(currentDraw(),route.mode==="orbit"?route.pose:0);
+}
+function paperDialog(){
+  const reasons=paperFit(paperShape());
+  const body=openDialog("Delovni list A4");
+  body.append(htmlEl("p",{},reasons.length?"Za ta predmet uporabi večjo mrežo ali drugo merilo.":"Ta predmet lahko v merilu 1 : 1 narišeš v eno polje lista."));
+  for(const reason of reasons)body.append(htmlEl("p",{},reason));
+  body.append(htmlEl("p",{},"Polje je predvideno za dolžino do 100 mm in globino do 50 mm. Neposredno nad O je prostora za 60 mm višine. Pri odmaknjenem oglišču je odločilna njegova lega na mreži."));
+}
+function drawStart(svg,shape,fit){
+  const p=shape.anchor,atOrigin=p.every(v=>Math.abs(v)<1e-7);
+  if(!atOrigin&&len2(projectDrawingPoint(p))>1e-6)markPoint(svg,[0,0,0],fit,"O");
+  markPoint(svg,p,fit,atOrigin?"A = O":"A");
+}
+
 function normalizeProfile(points){
   const minX=Math.min(...points.map(p=>p[0])),minZ=Math.min(...points.map(p=>p[1]));
   const ring=points.map(([x,z])=>[x-minX,z-minZ]);
@@ -2189,7 +2430,6 @@ function profileProblem(points,closed=true){
   for(let i=0;i<count;i++){
     const j=(i+1)%n,a=points[i],b=points[j],length=Math.hypot(...sub2(a,b));
     if(!length)return {edge:i,msg:"Rob "+(i+1)+" ima dolžino nič. Premakni ali izbriši oglišče."};
-    if(Math.abs(length/10-Math.round(length/10))>1e-8)return {edge:i,msg:"Rob "+(i+1)+" meri "+length.toLocaleString("sl",{maximumFractionDigits:1})+" mm. Izberi večkratnik 10 mm."};
     for(let k=i+1;k<count;k++){
       const l=(k+1)%n;
       if(k===j||l===i)continue;
@@ -2216,11 +2456,17 @@ function dimensionsFor(ex){
   for(let i=1;i<zs.length-1;i++)dims.push({id:"z"+i,dir:"right",a:zPoint(zs[i-1],false),b:zPoint(zs[i],false),val:zs[i]-zs[i-1]});
   return dims;
 }
+function slopeGuides(parent,a,b){
+  if(a[0]===b[0]||a[1]===b[1])return;
+  const corner=[b[0],a[1]];
+  const group=el("g",{"data-slope-guides":"","pointer-events":"none"},parent);
+  for(const [p,q] of [[a,corner],[corner,b]])line2(group,p,q,{class:"construction-guide"});
+}
 function profileDiagram(svg,ex,{editable=false,help=false}={}){
   clear(svg);const {w,h}=viewport(svg);
   if(w<3||h<3)return;
   const pts=ex.profile,width=Math.max(...pts.map(p=>p[0])),height=Math.max(...pts.map(p=>p[1]));
-  const font=unitFont(),dims=dimensionsFor(ex),pad=8,offsets=ex.offsets||{};
+  const font=Math.min(unitFont(),w*.068,h*.095),dims=dimensionsFor(ex),pad=8,offsets=ex.offsets||{};
   svg.style.setProperty("--label-px",font+"px");
   const numWidth=v=>String(v).length*font*.61+7;
   const left=pad+numWidth(height)+font*.8;
@@ -2280,7 +2526,9 @@ function profileDiagram(svg,ex,{editable=false,help=false}={}){
     const active=state.helpEdge;
     if(active!==null){
       const a=pts[active],b=pts[(active+1)%pts.length];
-      line2(svg,[x(a[0]),y(a[1])],[x(b[0]),y(b[1])],{class:"hint-edge"});
+      const start=[x(a[0]),y(a[1])],end=[x(b[0]),y(b[1])];
+      slopeGuides(svg,start,end);
+      line2(svg,start,end,{class:"hint-edge"});
       for(const p of [a,b])el("circle",{cx:x(p[0]),cy:y(p[1]),r:6,class:"hint-dot"},svg);
     }
     pts.forEach((a,i)=>{
@@ -2289,8 +2537,9 @@ function profileDiagram(svg,ex,{editable=false,help=false}={}){
         role:"button",tabindex:0,"aria-pressed":i===active,"aria-label":"Rob "+(i+1)+", vodoravno "+dx+" mm, navpično "+dz+" mm"});
     });
   }
-  const a=pts[0];el("circle",{cx:x(a[0]),cy:y(a[1]),r:4.5,class:"start"},svg);
-  text2(svg,x(a[0])+6,y(a[1])-7,"A","start-label","start");
+  const a=profileStart(pts).onPlan;el("circle",{cx:x(a[0]),cy:y(a[1]),r:4.5,class:"start"},svg);
+  const atRight=a[0]===width;
+  text2(svg,x(a[0])+(atRight?-6:6),y(a[1])-7,"A","start-label",atRight?"end":"start").style.fontSize=(font*.82)+"px";
 }
 
 
@@ -2298,8 +2547,8 @@ function profileDiagram(svg,ex,{editable=false,help=false}={}){
 
 function paintProfileHint(paper,shape,fit){
   const [width,depth,height]=shape.span;
-  const startCorner=[width,0,0];
-  const plane=[[0,0,0],startCorner,[width,0,height],[0,0,height]];
+  const startCorner=shape.anchor;
+  const plane=[[0,0,0],[width,0,0],[width,0,height],[0,0,height]];
   const hint=el("g",{"data-profile-aid":"plane"},paper);
   el("polygon",{points:polyPoints(plane,fit.origin,fit.scale),fill:"#11827c","fill-opacity":.07,
     stroke:"#508a86","stroke-width":1.2,"stroke-dasharray":"5 5"},hint);
@@ -2307,7 +2556,7 @@ function paintProfileHint(paper,shape,fit){
 
 
   const start=isoProject(startCorner,fit.origin,fit.scale);
-  const end=isoProject([width,depth,0],fit.origin,fit.scale);
+  const end=isoProject(add(startCorner,[0,depth,0]),fit.origin,fit.scale);
   const direction=sub2(end,start),length=len2(direction);
   if(!length)return;
   const [ux,uy]=direction.map(component=>component/length);
@@ -2317,7 +2566,7 @@ function paintProfileHint(paper,shape,fit){
   line2(arrow,start,end,ink);
   const tickHalf=Math.min(4,fit.scale*PROFILE_GRID_MM*.35);
   for(let offset=0;offset<=depth;offset+=PROFILE_GRID_MM){
-    const point=isoProject([width,offset,0],fit.origin,fit.scale);
+    const point=isoProject(add(startCorner,[0,offset,0]),fit.origin,fit.scale);
     line2(arrow,point.map((value,i)=>value-perpendicular[i]*tickHalf),
       point.map((value,i)=>value+perpendicular[i]*tickHalf),{stroke:ink.stroke,"stroke-width":1.8});
   }
@@ -2345,7 +2594,7 @@ function chooseHint(target){
 
 
 
-// Outlines use grid coordinates (one interval is 10 mm). Entries follow the boundary from A.
+// Outlines follow the boundary in 10 mm grid coordinates.
 const profileFamilies = ["Stopnice in zamiki", "Poševnine", "Utori in kombinacije"];
 const profileAdditions = [
   ["dolga-nastopa","Neenaka nastopa",[[0,0],[9,0],[9,1],[8,1],[8,3],[3,3],[3,5],[0,5]]],
@@ -2368,10 +2617,53 @@ const profileAdditions = [
   ["nasprotni-polici","Polici z nasprotnima poševninama",[[0,0],[13,0],[13,6],[11,6],[8,2],[6,2],[2,5],[0,5]]]
 ];
 for(const [i,[slug,title,points]] of profileAdditions.entries()){
-  PROFILE_EXERCISES.push({id:"profile-"+slug,title,profile:points.map(p=>p.map(n=>n*10)),kind:"profile",
+  originalProfiles.push({id:"profile-"+slug,title,profile:points.map(p=>p.map(n=>n*10)),kind:"profile",
     number:13+i,depthMm:30,visibleOnly:false,group:profileFamilies[Math.floor(i/6)]});
 }
 
+
+// The original IDs identify worksheets already shared with pupils. New catalogue
+// entries have their own IDs so a revised outline never replaces a saved drawing.
+const worksheetProfiles = [
+  // ID, default depth, suggested depth range, outline on the 10 mm front grid.
+  ["box",20,10,30,[[0,0],[3,0],[3,2],[0,2]]],
+  ["side-step",50,20,50,[[0,0],[4,0],[4,1],[2,1],[2,3],[0,3]]],
+  ["step",30,20,50,[[0,0],[5,0],[5,1],[4,1],[4,3],[2,3],[2,1],[0,1]]],
+  ["stairs",30,20,40,[[0,0],[6,0],[6,1],[4,1],[4,2],[2,2],[2,4],[0,4]]],
+  ["wedge",40,20,50,[[0,0],[4,0],[0,3]]],
+  ["ramp",40,20,50,[[0,0],[4,0],[4,1],[3,1],[1,3],[0,3]]],
+  ["long-ramp",30,20,40,[[0,0],[6,0],[6,1],[2,4],[0,4]]],
+  ["left-ramp",40,20,50,[[0,0],[5,0],[5,3],[3,3],[0,1]]],
+  ["groove",50,20,50,[[0,0],[5,0],[5,3],[4,3],[4,1],[2,1],[2,3],[0,3]]],
+  ["side-notch",40,20,50,[[0,0],[5,0],[5,1],[3,1],[3,2],[5,2],[5,4],[0,4]]],
+  ["v-groove",30,20,40,[[0,0],[6,0],[6,4],[5,4],[3,1],[1,4],[0,4]]],
+  ["peak",20,10,40,[[0,0],[6,0],[6,1],[4,4],[2,2],[0,2]]],
+  ["dolga-nastopa",40,20,50,[[0,0],[6,0],[6,1],[5,1],[5,2],[2,2],[2,4],[0,4]]],
+  ["neenaka-vrhova",30,20,50,[[0,0],[5,0],[5,3],[4,3],[4,1],[2,1],[2,4],[0,4]]],
+  ["vmesni-spust",30,10,40,[[0,0],[7,0],[7,1],[6,1],[6,3],[4,3],[4,2],[2,2],[2,4],[0,4]]],
+  ["zamaknjena-utora",20,10,40,[[0,0],[1,0],[1,1],[3,1],[3,0],[7,0],[7,4],[6,4],[6,2],[4,2],[4,4],[0,4]]],
+  ["stranska-polica",40,20,50,[[0,0],[4,0],[4,1],[2,1],[2,3],[5,3],[5,4],[0,4]]],
+  ["neenaki-nogi",50,20,50,[[0,0],[1,0],[1,2],[3,2],[3,0],[5,0],[5,3],[0,3]]],
+  ["dvokapnica",40,20,50,[[0,0],[5,0],[5,1],[2,4],[0,1]]],
+  ["zamaknjen-trapez",30,20,40,[[0,0],[6,0],[6,1],[4,3],[2,3],[0,2]]],
+  ["dolgo-pobocje",20,10,40,[[0,0],[7,0],[7,1],[3,4],[2,4],[0,3]]],
+  ["spodnji-vogal",40,20,50,[[0,0],[3,0],[5,2],[5,4],[0,4]]],
+  ["klin-s-policama",30,20,40,[[0,0],[6,0],[6,1],[5,1],[3,4],[3,1],[0,1]]],
+  ["prehod-s-stopnico",30,20,40,[[0,0],[6,0],[6,2],[5,2],[5,1],[4,1],[2,4],[0,4]]],
+  ["trapezni-utor",40,20,50,[[0,0],[6,0],[6,4],[5,4],[4,2],[2,2],[1,4],[0,4]]],
+  ["utor-z-ramo",30,10,40,[[0,0],[7,0],[7,2],[6,2],[6,4],[5,4],[3,2],[1,4],[0,4]]],
+  ["posevni-zob",40,20,50,[[0,0],[6,0],[6,1],[5,1],[5,4],[4,4],[2,1],[0,1]]],
+  ["dvojni-zob",20,10,30,[[0,0],[8,0],[8,2],[7,2],[7,5],[5,3],[3,3],[1,5],[1,2],[0,2]]],
+  ["zareza-pod-vrhom",30,10,40,[[0,0],[7,0],[7,1],[5,1],[5,2],[7,2],[7,3],[4,5],[0,5]]],
+  ["nasprotni-polici",20,10,30,[[0,0],[8,0],[8,5],[7,5],[5,2],[3,2],[1,4],[0,4]]]
+];
+const originalById=new Map(originalProfiles.map(ex=>[ex.id,ex]));
+const PROFILE_EXERCISES=worksheetProfiles.map(([slug,depthMm,minDepth,maxDepth,outline])=>{
+  const original=originalById.get("profile-"+slug);
+  return {id:original.id+"-a4",title:original.title,number:original.number,group:original.group,
+    kind:"profile",visibleOnly:!!original.visibleOnly,notchWidth:original.notchWidth,
+    profile:outline.map(([u,z])=>[10*u,10*z]),depthMm,minDepth,maxDepth};
+});
 
 // Rows run from the rear of the body towards its front. A digit gives the height in cubes.
 const heightGroups=["Različni tlorisi","Spremembe po globini","Utori in izrezi","Sestavljena telesa"];
@@ -2435,8 +2727,8 @@ for(const body of copySelections){
 
 
 // Catalogue objects own geometry. Views and attempts refer to stable catalogue IDs.
-const customBodies=new Map(),baseGeometry=new Map(), posedGeometry=new Map(), drawingData=new WeakMap();
-const profiles=new Map(PROFILE_EXERCISES.map(ex=>[ex.id,ex]));
+const customBodies=new Map(),baseGeometry=new WeakMap(), posedGeometry=new WeakMap(), drawingData=new WeakMap();
+const profiles=new Map([...originalById,...PROFILE_EXERCISES.map(ex=>[ex.id,ex])]);
 const copies=new Map(DRAW_EXERCISES.map(ex=>[ex.id,ex]));
 const assemblies=new Map(ASSEMBLE_EXERCISES.map(ex=>[ex.id,ex]));
 const bodies=new Map([
@@ -2444,28 +2736,49 @@ const bodies=new Map([
   ...lessons.filter(l=>l.model).map(l=>["lesson-"+l.id,{id:"lesson-"+l.id,title:shortTitle(l),model:l.model}]),
   ...assemblies,...spatialBodies.map(ex=>[ex.id,ex])
 ]);
-const camera={yaw:0,tilt:0,dimensions:false,cells:true};
+for(const ex of copySelections.filter(ex=>ex.profile)){
+  const original=originalById.get(ex.id.slice(0,-3));
+  copies.set(original.id,original);
+}
+const camera={yaw:0,tilt:0,dimensions:false,cells:true},solutionCamera={yaw:0,tilt:0};
 const referencePrefs={
   copy:{cells:true,hidden:true,dimensions:true,slope:0},
   learn:{cells:true,hidden:false,dimensions:true,slope:0}
 };
 let currentFit=null, referenceFit=null, inputMessage="";
+const depthVariants=new WeakMap(),worksheetDepths=new WeakMap();
+function atDepth(ex,depthMm){
+  if(depthMm===ex.depthMm)return ex;
+  if(!depthVariants.has(ex))depthVariants.set(ex,new Map());
+  const variants=depthVariants.get(ex);
+  if(!variants.has(depthMm))variants.set(depthMm,{...ex,depthMm});
+  return variants.get(depthMm);
+}
+function availableDepths(ex){
+  if(!worksheetDepths.has(ex)){
+    const values=[10,20,30,40,50].filter(mm=>mm>=(ex.minDepth||10)&&mm<=(ex.maxDepth||50)&&
+      !paperFit(getBase(atDepth(ex,mm))).length);
+    worksheetDepths.set(ex,values);
+  }
+  return worksheetDepths.get(ex);
+}
 function currentDraw(){
-  if(route.mode==="profile")return profiles.get(route.id);
+  if(route.mode==="profile")return atDepth(profiles.get(route.id),route.depthMm);
   if(route.mode==="copy")return copies.get(route.id);
   return bodies.get(route.id);
 }
 function getBase(ex){
-  if(baseGeometry.has(ex.id))return baseGeometry.get(ex.id);
+  if(baseGeometry.has(ex))return baseGeometry.get(ex);
   let shape;
-  if(ex.profile)shape=buildProfileShape(ex);
+  if(ex.kind==="prism")shape=importedPrismShape(ex);
+  else if(ex.profile)shape=buildProfileShape(ex);
   else if(ex.heights)shape=cubeShape(cubesFromHeights(ex.heights));
   else if(ex.cubes instanceof Array)shape=cubeShape(ex.cubes);
   else{
     const cells=teachingCubes(ex.model);
     shape=cells?cubeShape(cells):transformedShape(modelShape(ex.model),identity3(),ex.model.cellSizeMm);
   }
-  shape.anchor=shape.anchor||pickAnchor(shape);baseGeometry.set(ex.id,shape);return shape;
+  shape.anchor=shape.anchor||pickAnchor(shape);baseGeometry.set(ex,shape);return shape;
 }
 function teachingCubes(model){
   if(!model||model.cells.some(c=>c.type!=="full"))return null;
@@ -2478,22 +2791,15 @@ function teachingCubes(model){
   }
   return [...blocks.values()].every(b=>b.n===factor**3)?[...blocks.values()].map(b=>b.cell):null;
 }
-function cameraRotation(){
-  return compose(rotatedAround(norm([-1,1,0]),camera.tilt),rotatedAround([0,0,1],camera.yaw));
-}
-function nearestPose(){
-  const target=compose(cameraRotation(),poses[route.pose].rows);
-  let best=route.pose,score=-Infinity;
-  poses.forEach((p,i)=>{
-    const match=p.rows.reduce((sum,row,j)=>sum+dot(row,target[j]),0);
-    if(match>score+1e-9){score=match;best=i}
-  });return best;
+function cameraRotation(view=camera){
+  return compose(rotatedAround(norm([-1,1,0]),view.tilt),rotatedAround([0,0,1],view.yaw));
 }
 function poseShape(ex,pose,base=getBase(ex)){
-  const key=ex.id+"/"+pose+(base===getBase(ex)?"":"/cells");
-  if(!posedGeometry.has(key)){
-    posedGeometry.set(key,pose===0?base:transformedShape(base,poses[pose].rows));
-  }return posedGeometry.get(key);
+  if(pose===0)return base;
+  if(!posedGeometry.has(base))posedGeometry.set(base,new Map());
+  const rotated=posedGeometry.get(base);
+  if(!rotated.has(pose))rotated.set(pose,transformedShape(base,poses[pose].rows));
+  return rotated.get(pose);
 }
 function drawRuntime(){
   const shape=poseShape(currentDraw(),route.mode==="orbit"?route.pose:0);
@@ -2505,6 +2811,7 @@ function drawRuntime(){
   }return drawingData.get(shape);
 }
 function resetDrawing(){
+  drawingReview=null;
   Object.assign(state,{drawLines:[],drawCircleArcs:[],drawHistory:[],drawSelected:null,drawCircleArcClicks:[],
     drawHover:null,drawChain:[],profileHelp:false,helpEdge:null,depthHelp:false,drawLineMode:currentDraw()?.kind==="circle"?"construction":"visible",drawGridMode:"full",drawView:"mine",drawResult:null});
 }
@@ -2549,13 +2856,31 @@ function undoStroke(){
   message="";persistAttempt();render();
 }
 function addLine(a,b){
-  const key=drawProjectedKey(a,b),other=state.drawLines.findIndex(s=>drawProjectedKey(s.a,s.b)===key);
-  if(state.drawLineMode==="delete"){
-    if(other>=0)state.drawLines.splice(other,1);else message="Med izbranima točkama ni črte.";
-  }else{
-    const line={a:[...a],b:[...b],lineMode:state.drawLineMode};
-    if(other>=0)state.drawLines[other]=line;else state.drawLines.push(line);
+  const stroke={a:[...a],b:[...b],lineMode:state.drawLineMode};
+  if(stroke.lineMode==="delete"){
+    const key=drawProjectedKey(a,b);
+    const i=state.drawLines.findIndex(s=>drawProjectedKey(s.a,s.b)===key);
+    if(i>=0)state.drawLines.splice(i,1);
+    else message="Med izbranima točkama ni črte.";
+    return;
   }
+
+  // Compare in the drawing plane; interpolate on the original 3D segment
+  // so that surviving pieces keep their original endpoints and depth.
+  const kept=[],sameType=[];
+  let replacesType=false;
+  for(const old of state.drawLines){
+    const [overlap]=projectedCoverage(old,[stroke]);
+    if(!overlap){kept.push(old);continue}
+    if(old.lineMode===stroke.lineMode)sameType.push(old);
+    else replacesType=true;
+    const [lo,hi]=overlap;
+    if(lo>1e-7)kept.push({...old,b:pointLerp(old.a,old.b,lo)});
+    if(hi<1-1e-7)kept.push({...old,a:pointLerp(old.a,old.b,hi)});
+  }
+  if(!replacesType&&coverageLength(projectedCoverage(stroke,sameType))>=1-1e-7)return;
+  kept.push(stroke);
+  state.drawLines=kept;
 }
 function hitCircle(pos){
   const entries=circlePointEntries().map(e=>({...e,d:Math.hypot(...sub2(e.p,pos))})).sort((a,b)=>a.d-b.d);
@@ -2591,7 +2916,7 @@ function handleDrawingTap(e){
     const id=hitCircle(pos);if(id)circleInput(id);else message="Izberi označeno konstrukcijsko točko.";
   }else{
     const hit=nearestProfilePoint(pos,currentFit);
-    if(!hit){setFeedback("Izberi krajišče bližje presečišču mreže.");return}
+    if(!hit){state.drawHover=null;renderPencilPreview();setFeedback("Izberi točko bližje presečišču mreže.");return}
     traceTo(hit);
   }
   renderDrawingWork();drawControls();showStatus();
@@ -2649,33 +2974,120 @@ function renderPencilPreview(){
     const q=isoProject(a,fit.origin,fit.scale);
     el("circle",{cx:q[0],cy:q[1],r:8,class:"active-end"},marks);
   }
-  if(b&&(!a||projectedPointKey3(a)!==projectedPointKey3(b))){
-    const q=isoProject(b,fit.origin,fit.scale);el("circle",{cx:q[0],cy:q[1],r:4,class:"point-pick"},marks);
+  if(b&&(gesture?.adjustPoint||!a||projectedPointKey3(a)!==projectedPointKey3(b))){
+    const q=isoProject(b,fit.origin,fit.scale);el("circle",{cx:q[0],cy:q[1],r:gesture?.adjustPoint?13:5,class:"snap-ring"},marks);
   }
 }
+// A click fixes a projection, not a depth. Lift only the ink actually drawn,
+// splitting where the projection starts or stops following a physical edge.
+function liftPupilDrawing(shape,lines){
+  const edges=allShapeEdges(shape);
+  const center=avg([shape.bounds.min,shape.bounds.max]);
+  function onEdge(point,edge){
+    const {a,b}=projectedSegment(edge),v=sub2(b,a),d=dot2(v,v);
+    if(d<1e-10)return null;
+    const t=dot2(sub2(point,a),v)/d;
+    if(t< -1e-6||t>1+1e-6||len2(sub2(point,pointLerp(a,b,t)))>1e-5)return null;
+    return pointLerp(edge.a,edge.b,clamp(t,0,1));
+  }
+  function endpoint(point){
+    // The labelled origin is an explicit anchor for a free stroke.
+    if(len2(point)<1e-6)return [0,0,0];
+    const hits=edges.map(edge=>onEdge(point,edge)).filter(Boolean);
+    if(hits.length)return hits.reduce((near,p)=>depth(p)>depth(near)?p:near);
+    const p=profilePaperPoint(point);
+    // Choose the plane through the model centre perpendicular to the viewing ray.
+    return add(p,mul(VIEW,dot(sub(center,p),VIEW)/dot(VIEW,VIEW)));
+  }
+  const pieces=[];
+  for(const line of lines){
+    const overlaps=[];
+    for(const edge of edges){
+      const [range]=projectedCoverage(line,[edge]);
+      if(range)overlaps.push({edge,lo:range[0],hi:range[1]});
+    }
+    const cuts=uniqueSortedTs([0,1,...overlaps.flatMap(o=>[o.lo,o.hi])]);
+    const projected=projectedSegment(line);
+    let previous=null;
+    for(let i=1;i<cuts.length;i++){
+      const lo=cuts[i-1],hi=cuts[i],mid=(lo+hi)/2;
+      const from=pointLerp(projected.a,projected.b,lo),to=pointLerp(projected.a,projected.b,hi);
+      const matches=overlaps.filter(o=>o.lo<=mid&&mid<=o.hi)
+        .map(({edge})=>({a:onEdge(from,edge),b:onEdge(to,edge)}))
+        .filter(s=>s.a&&s.b).sort((u,v)=>depth(v.a)+depth(v.b)-depth(u.a)-depth(u.b));
+      const chosen=matches[0]||{a:endpoint(from),b:endpoint(to)};
+      const estimated=!matches.length||matches.some(s=>len(sub(s.a,chosen.a))+len(sub(s.b,chosen.b))>1e-5);
+      const piece={...chosen,estimated,lineMode:line.lineMode};
+      if(previous&&previous.estimated===estimated&&len(sub(previous.b,piece.a))<1e-5&&
+         len(cross(norm(sub(previous.b,previous.a)),norm(sub(piece.b,piece.a))))<1e-6){
+        previous.b=piece.b;
+      }else{pieces.push(piece);previous=piece}
+    }
+  }
+  return pieces;
+}
+let drawingReview=null;
+function openDrawingReview(){
+  if(!state.drawResult)return;
+  if(currentDraw().kind!=="circle"){
+    const {shape}=drawRuntime();
+    drawingReview=liftPupilDrawing(shape,state.drawLines);
+  }
+  solutionCamera.yaw=solutionCamera.tilt=0;
+  clearSelection();state.drawView="answer";
+}
+function paintDrawingReview(shape,w,h,axes){
+  const matrix=cameraRotation(solutionCamera),rotate=p=>matPoint(matrix,p);
+  const turning=!!(solutionCamera.yaw||solutionCamera.tilt);
+  const transformed=turning?transformedShape(shape,matrix,1,false):shape;
+  const points=[...shape.vertices,...axes,[0,0,0]];
+  for(const s of drawingReview)points.push(s.a,s.b);
+  const pad=Math.min(w*.15,unitFont()*1.45);
+  const fit=fitShape({vertices:points.map(rotate)},{x1:pad,y1:pad,x2:w-pad,y2:h-pad},.97);
+  const paper=el("g",{class:"paper-guides"},mainSvg);
+  if(!turning)paperGrid(mainSvg,paper,fit,w,h,state.drawGridMode);
+  if(state.drawGridMode!=="none")paperAxes(mainSvg,paper,axes.map(rotate),fit);
+  const answer=state.drawView==="answer";
+  const segments=answer?projectedDrawing(transformed).map(s=>({...s,lineMode:s.expectedLineMode})):
+    drawingReview.map(s=>({...s,a:rotate(s.a),b:rotate(s.b)}));
+  maskGuides(mainSvg,paper,segments.filter(s=>s.lineMode==="hidden"),fit);
+  const classes={visible:"draw-user-visible",hidden:"draw-user-hidden",construction:"draw-user-helper"};
+  for(const kind of ["construction","hidden","visible"]){
+    for(const s of segments){
+      if(s.lineMode!==kind)continue;
+      const line=technicalEdge(mainSvg,s,fit,kind,answer?"solution":classes[kind]);
+      if(s.estimated){
+        line.classList.add("estimated-depth");
+        el("title",{},line,"Ocenjena globina poteze");
+      }
+    }
+  }
+  markPoint(mainSvg,[0,0,0],fit,"O");
+}
+
 function renderDrawingWork(){
+  if(preparingPose())return;
   strokeLayers=null;clear(mainSvg);mainSvg.style.setProperty("--label-px",unitFont()+"px");
   if(currentDraw().kind==="circle"){
     svgBox(mainSvg,690,440,155,160);circleLayers(mainSvg,state.drawView==="answer");return;
   }
-  const {shape,finalSegments}=drawRuntime(),{w,h}=viewport(mainSvg);
+  const {shape}=drawRuntime(),{w,h}=viewport(mainSvg);
   if(w<3||h<3)return;
   const {fit,axes}=fitAxes(shape,w,h);currentFit=fit;
-  if(state.drawView==="solid"){
-    paintBody(mainSvg,shape,fit,{showCells:true});markPoint(mainSvg,shape.anchor,fit,"A");return;
+  if(drawingReview){
+    paintDrawingReview(shape,w,h,axes);
+    return;
   }
   const paper=el("g",{class:"paper-guides"},mainSvg);
   paperGrid(mainSvg,paper,fit,w,h,state.drawGridMode);
   if(state.drawGridMode!=="none")paperAxes(mainSvg,paper,axes,fit);
   if(route.mode==="profile"&&state.drawView==="mine"&&state.profileHelp)paintProfileHint(paper,shape,fit);
-  if(state.drawView==="answer"){
-    const hidden=finalSegments.filter(s=>s.expectedLineMode==="hidden");
-    maskGuides(mainSvg,paper,hidden,fit);
-    for(const s of finalSegments)technicalEdge(mainSvg,s,fit,s.expectedLineMode,"solution");
-  }else mineEdges(mainSvg,paper,fit);
+  mineEdges(mainSvg,paper,fit);
+  if(route.mode==="profile")drawStart(mainSvg,shape,fit);
+  else markPoint(mainSvg,[0,0,0],fit,"O");
 }
 function submitDrawing(){
-  clearSelection();state.drawResult=currentDraw().kind==="circle"?drawCheckCircle():drawCheckModel();state.drawView="answer";
+  clearSelection();state.drawResult=currentDraw().kind==="circle"?drawCheckCircle():drawCheckModel();state.drawView="mine";
   message="";persistAttempt();render();
 }
 function resultText(){
@@ -2713,7 +3125,7 @@ function referenceGeometry(ex){
   const slopes=shape.cubeGrid?[]:allShapeEdges(shape).filter(({a,b})=>
     a[1]===shape.bounds.max[1]&&b[1]===a[1]&&a[0]!==b[0]&&a[2]!==b[2]
   ).sort((a,b)=>(b.a[0]+b.b[0])-(a.a[0]+a.b[0]));
-  const result={shape,anchor:base.anchor,slopes};
+  const result={shape,slopes};
   referenceCache.set(ex,result);return result;
 }
 function referenceControls(parent,ex,prefs){
@@ -2745,17 +3157,17 @@ function paintSlopeMeasures(svg,shape,fit,slope,w,h,font,labels){
   }
 }
 function paintMeasuredReference(ex,prefs,w,h,withAnchor=false){
-  const {shape,anchor,slopes}=referenceGeometry(ex);
+  const {shape,slopes}=referenceGeometry(ex);
   const showMeasures=slopes.length&&prefs.dimensions;
   const font=Math.min(unitFont(),w/8,h/6);
   refSvg.style.setProperty("--label-px",font+"px");
-  const fit=solidFit(shape,w,h,showMeasures ? .23 : .14);
+  const fit=solidFit(withAnchor?{vertices:[...shape.vertices,[0,0,0]]}:shape,w,h,showMeasures ? .23 : .14);
   const annotations=showMeasures?el("g",{"aria-label":"Mere poševnine v mm"}):null;
   const labels=showMeasures?el("g",{"data-measure-values":""}):null;
   if(showMeasures)paintSlopeMeasures(annotations,shape,fit,slopes[clamp(prefs.slope,0,slopes.length-1)],w,h,font,labels);
   paintBody(refSvg,shape,fit,{hidden:prefs.hidden,showCells:prefs.cells,annotations});
   if(labels)refSvg.appendChild(labels);
-  if(withAnchor)markPoint(refSvg,anchor,fit,"A");
+  if(withAnchor)markPoint(refSvg,[0,0,0],fit,"O");
   return fit;
 }
 function renderDrawReference(){
@@ -2769,19 +3181,19 @@ function renderDrawReference(){
     return;
   }
   const base=poseShape(ex,route.pose,referenceGeometry(ex).shape);
-  let shape=base,fit=solidFit(base,w,h,.15);
-  if(route.mode==="orbit"){
-    const matrix=cameraRotation();
-    if(camera.yaw||camera.tilt)shape=transformedShape(base,matrix,1,false);
-    const center=mul(add(base.bounds.min,base.bounds.max),.5);
-    const radius=Math.max(1,...base.vertices.map(p=>len(sub(p,center))));
-    const scale=Math.min(w*.86,h*.86)/(radius*2*Math.sqrt(1.5));
-    const center2=isoProject(matPoint(matrix,center),[0,0],scale);
-    fit={scale,origin:[w/2-center2[0],h/2-center2[1]]};
-  }
-  referenceFit=fit;
-  paintBody(refSvg,shape,fit,{showCells:camera.cells,orbiting:!!(camera.yaw||camera.tilt)});
-  markPoint(refSvg,shape.anchor,fit,"A");
+  referenceFit=paintOrbitView(refSvg,base,camera,w,h,camera.cells);
+}
+function paintOrbitView(svg,base,view,w,h,showCells){
+  const matrix=cameraRotation(view),turning=!!(view.yaw||view.tilt);
+  const shape=turning?transformedShape(base,matrix,1,false):base;
+  const center=mul(add(base.bounds.min,base.bounds.max),.5);
+  const radius=Math.max(1,len(center),...base.vertices.map(p=>len(sub(p,center))));
+  const scale=Math.min(w*.86,h*.86)/(radius*2*Math.sqrt(1.5));
+  const center2=isoProject(matPoint(matrix,center),[0,0],scale);
+  const fit={scale,origin:[w/2-center2[0],h/2-center2[1]]};
+  paintBody(svg,shape,fit,{showCells,orbiting:turning});
+  markPoint(svg,[0,0,0],fit,"O");
+  return fit;
 }
 
 
@@ -2862,7 +3274,7 @@ function paintCubePreview(svg,c,fit,warning,remove){
 }
 function paintHover(){
   mainSvg.querySelector(".overlay")?.remove();
-  const hover=buildHover||(buildCurrent.cursorActive?{cell:buildCurrent.cursor,remove:false}:null);
+  const hover=buildHover||(buildCurrent.cursorActive?{cell:buildCurrent.cursor,remove:buildCurrent.tool==="remove"}:null);
   if(!hover||!buildFit||hover.cell.some(v=>v<0||v>4))return;
   paintCubePreview(el("g",{class:"overlay"},mainSvg),rotateCell(hover.cell,buildCurrent.turn),buildFit,!!buildIssue(hover.cell,hover.remove),hover.remove);
 }
@@ -3038,7 +3450,7 @@ function editorExercise(){
 function editorValid(){return editor.closed&&editor.points.length>=3&&!profileProblem(editor.points)}
 function editedShape(ex){
   const key=geometryKey([ex.profile,ex.depthMm]);
-  if(editorGeometryKey!==key){editorGeometry=buildProfileShape(ex);editorGeometry.anchor=editorGeometry.front[0];editorGeometryKey=key}
+  if(editorGeometryKey!==key){editorGeometry=buildProfileShape(ex);editorGeometryKey=key}
   return editorGeometry;
 }
 function drawEditorOutline(svg,points,closed,problem){
@@ -3065,7 +3477,7 @@ function renderEditorGrid(){
     const g=el("g",{"data-vertex":i},refSvg);
     el("circle",{cx:x(u),cy:y(z),r:15,fill:"transparent"},g);
     el("circle",{cx:x(u),cy:y(z),r:editor.selected===i?7:5,class:i===0?"start":"point-pick"},g);
-    if(i===0)text2(g,x(u)+8,y(z)-8,"A","start-label","start");
+    if(i===0)text2(g,x(u)+8,y(z)-8,"1","start-label","start");
   });
   refSvg.style.setProperty("--label-px",unitFont()+"px");
 }
@@ -3133,7 +3545,7 @@ function editorParameters(){
 }
 function editorExample(){
   const body=openDialog("Odpri naris za urejanje");
-  const items=[...profiles.values()].map(ex=>[ex.id,ex.title,ex.group||"Moji narisi"]),sel=select(body,items,"profile-ramp","templateChoice","Naris");
+  const items=choices("profile"),sel=select(body,items,"profile-ramp-a4","templateChoice","Naris");
   const b=button(body,"Odpri v urejevalniku","",{primary:true});
   b.onclick=()=>{
     const ex=profiles.get(sel.value);closeDialog();
@@ -3145,7 +3557,7 @@ function editorExample(){
 }
 
 
-// Preview the physical length before committing the next grid point.
+// Locate a new vertex by its horizontal and vertical offsets.
 function previewEditorEdge(e){
   const old=refSvg.querySelector(".profile-guide");
   if(!editorGrid||editor.tool!=="add"||editor.closed||!editor.points.length){old?.remove();return}
@@ -3153,11 +3565,12 @@ function previewEditorEdge(e){
   if(old?.dataset.at===key)return;
   old?.remove();if(p[0]===a[0]&&p[1]===a[1])return;
   const {x0,base,grid}=editorGrid,place=q=>[x0+q[0]*grid/10,base-q[1]*grid/10];
-  const start=place(a),end=place(p),length=Math.hypot(...sub2(p,a)),valid=Math.abs(length/10-Math.round(length/10))<1e-8;
-  const g=el("g",{class:"profile-guide","data-at":key,"pointer-events":"none"},refSvg),color=valid?C.accent:"#ab3247";
+  const start=place(a),end=place(p),[du,dz]=sub2(p,a).map(Math.abs);
+  const g=el("g",{class:"profile-guide","data-at":key,"pointer-events":"none"},refSvg),color=C.accent;
+  slopeGuides(g,start,end);
   line2(g,start,end,{stroke:color,"stroke-width":2});
   el("circle",{cx:end[0],cy:end[1],r:5,fill:color},g);
-  const size=unitFont(),label=length.toLocaleString("sl",{maximumFractionDigits:1})+" mm",box=refSvg.viewBox.baseVal;
+  const size=unitFont(),label=du&&dz?"↔ "+du+" mm · ↕ "+dz+" mm":(du||dz)+" mm",box=refSvg.viewBox.baseVal;
   const margin=Math.min(box.width*.48,label.length*size*.32+4);
   const x=clamp((start[0]+end[0])/2,margin,box.width-margin),y=clamp((start[1]+end[1])/2-10,size,box.height-3);
   const text=text2(g,x,y,label,"dim-text");text.style.fill=color;
@@ -3189,23 +3602,7 @@ function finishPrism(profile,depth){
     move("Poveži prenesena oglišča","Prenesena oglišča poveži po obodu v enakem zaporedju kot na začetnem prerezu.",{edges:chain(end,true)})
   ];
 }
-function cuboidConstruction(){
-  const O=[0,0,0],B=[30,0,0],D=[0,20,0],C=[30,20,0],top=rectangularBase(30,20,20);
-  return [
-    move("Označi izhodišče O","Skozi O nariši vodoravno pomožno črto.",{axisStage:0}),
-    move("Nariši navpično os z","Iz O potegni navpičnico. Na njej boš odmerjal višino.",{axisStage:1}),
-    move("Nariši os x pod kotom 30°","Od levega dela vodoravnice odmeri 30° navzdol.",{axisStage:2}),
-    move("Nariši os y pod kotom 30°","Na desni strani odmeri 30° navzdol.",{axisStage:3}),
-    move("Na osi x odmeri 30 mm","Od O preštej tri razmike po 10 mm in označi B.",{measures:[[O,B]],labels:[[B,"B"]]}),
-    move("Poveži O in B","S tanko neprekinjeno potezo poveži obe odmerjeni krajišči.",{edges:[[O,B]],labels:[[O,"O"],[B,"B"]]}),
-    move("Na osi y odmeri 20 mm","Od O preštej dva razmika do D. Začrtaj drugo stranico osnovne ploskve.",{measures:[[O,D]],edges:[[O,D]],labels:[[D,"D"]]}),
-    move("Skozi B in D nariši vzporednici","Skozi B potegni vzporednico z osjo y, skozi D pa vzporednico z osjo x. Sekata se v C.",{guides:[[B,[30,24,0]],[D,[34,20,0]]],labels:[[C,"C"]]}),
-    move("Skleni osnovno ploskev","Poveži B s C in C z D. Spodnja ploskev je paralelogram.",{edges:[[B,C],[C,D]]}),
-    move("Na osi z odmeri višino 20 mm","Od O odmeri dva razmika navzgor. Enako visoka bodo vsa štiri zgornja oglišča.",{measures:[[O,top[0]]],labels:[[top[0],"O₁"]]}),
-    move("Prenesi višino v vse štiri vogale","Iz vsakega vogala osnovne ploskve nariši navpičnico višine 20 mm.",{edges:rise([O,B,C,D],20)}),
-    move("Skleni zgornjo ploskev","Poveži vrhove s črtami, vzporednimi stranicam spodnje ploskve.",{edges:chain(top,true)})
-  ];
-}
+
 function steppedConstruction(isL){
   const profile=isL?[[0,0],[40,0],[40,10],[10,10],[10,30],[0,30]]:
     [[0,0],[40,0],[40,10],[30,10],[30,20],[10,20],[10,30],[0,30]];
@@ -3235,25 +3632,27 @@ function cutConstruction(){
     move("Odmeri dolžino prereza 40 mm","V ravnini x–z postavi osnovnico dolžine 40 mm.",{measures:[[p[0],p[1]]],edges:[[p[0],p[1]]]}),
     move("Začrtaj višino 20 mm","Na osi z odmeri višino telesa. S tankima vzporednicama poišči zgornji vogal pomožnega pravokotnika.",{measures:[[p[0],p[4]]],guides:[[p[4],corner],[p[1],corner]],edges:[[p[0],p[4]]]}),
     move("Označi krajišči poševnine","Od istega zgornjega vogala odmeri 10 mm po vodoravnem robu in 10 mm navzdol.",{measures:[[corner,p[3]],[corner,p[2]]]}),
-    move("Nariši poševni rez","Poveži odmerjeni krajišči. Doriši ravna dela oboda do poševnine.",{edges:chain(p.slice(1))}),
+    move("Nariši ravna robova","Navpičnico in zgornji rob končaj pri odmerjenih ogliščih.",{edges:[[p[1],p[2]],[p[4],p[3]]],dots:[p[2],p[3]]}),
+    move("Nariši poševni rez","Poveži prosti krajišči navpičnega in zgornjega roba.",{edges:[[p[2],p[3]]]}),
     ...finishPrism(p.map(([x,y,z])=>[x,z]),20)
   ];
 }
-function trapezoidConstruction(){
-  const [x,y,z]=[120,30,60],floor=rectangularBase(x,y);
-  const left=[20,0,60],right=[100,0,60],lowL=[50,0,20],lowR=[70,0,20];
-  const profile=[[0,0],[120,0],[120,60],[100,60],[70,20],[50,20],[20,60],[0,60]];
-  const start=sectionAt(profile,0),end=sectionAt(profile,y);
+function trapezoidConstruction(shape){
+  const [x,y,z]=shape.mmSpan,floor=rectangularBase(x,y);
+  const front=shape.front.map(([u,,h])=>[u,0,h]),back=shape.front;
+  const [baseR,baseL,topL,left,lowL,lowR,right,topR]=front;
+  const aboveL=[lowL[0],0,z],aboveR=[lowR[0],0,z];
   return [
-    move("Odmeri osnovo 120 × 30 mm","Od izhodišča odmeri dolžino na osi x in globino na osi y.",{measures:[[floor[0],floor[1]],[floor[0],floor[3]]]}),
-    move("Skleni osnovno ploskev","Skozi obe oznaki nariši vzporednici in skleni spodnji paralelogram.",{edges:chain(floor,true)}),
-    move("Začrtaj pomožni kvader višine 60 mm","Iz vogalov osnove prenesi višino 60 mm. Zgornja ploskev določa lego obeh ramen.",{measures:[[floor[0],[0,0,z]]],guides:[...rise(floor,z),...chain(rectangularBase(x,y,z),true)]}),
-    move("Od vsakega konca odmeri 20 mm","Na zgornjem robu označi mesti, kjer se začneta poševnini utora.",{measures:[[[0,0,z],left],[[x,0,z],right]],edges:[[[0,0,z],left],[[x,0,z],right]]}),
-    move("Določi prvo spodnje oglišče","Od prvega ramena pojdi 30 mm proti sredini in 40 mm navzdol.",{measures:[[left,[50,0,60]],[[50,0,60],lowL]],guides:[[left,[50,0,60]],[[50,0,60],lowL]]}),
-    move("Določi drugo spodnje oglišče","Od drugega ramena ponovi odmero 30 mm proti sredini in 40 mm navzdol.",{measures:[[right,[70,0,60]],[[70,0,60],lowR]],guides:[[right,[70,0,60]],[[70,0,60],lowR]]}),
-    move("Nariši poševnini in 20 mm široko dno","Poševnini povežeta rameni z dnom. Na obeh koncih skleni še zunanji navpičnici.",{measures:[[lowL,lowR]],edges:[[left,lowL],[lowL,lowR],[lowR,right],[start[1],start[2]],[start[7],start[0]]]}),
-    move("Prenesi robove utora za 30 mm","Iz oglišč ramen in dna prenesi robove vzporedno z osjo y do nasprotne ploskve.",{edges:start.slice(2).map((p,i)=>[p,end[i+2]])}),
-    move("Skleni nasprotni prerez","Na nasprotni strani poveži najprej rameni, nato poševnini in dno. Skleni zunanji obod.",{edges:chain(end.slice(1).concat([end[0]]))})
+    move("Odmeri osnovo "+x+" × "+y+" mm","Od izhodišča odmeri dolžino na osi x in globino na osi y.",{measures:[[floor[0],floor[1]],[floor[0],floor[3]]]}),
+    move("Skleni osnovno ploskev","Skozi oznaki nariši vzporednici in skleni spodnji paralelogram.",{edges:chain(floor,true)}),
+    move("Odmeri višino "+z+" mm","Na obeh koncih osnovnice nariši navpičnici. Njuna vrhova poveži s pomožno črto.",{measures:[[baseL,topL]],edges:[[baseL,topL],[baseR,topR]],guides:[[topL,topR]]}),
+    move("Nariši rameni utora","Od obeh zgornjih vogalov odmeri po "+left[0]+" mm proti sredini.",{measures:[[topL,left],[topR,right]],edges:[[topL,left],[topR,right]]}),
+    move("Poišči spodnji oglišči","Od konca vsakega ramena odmeri še "+(lowL[0]-left[0])+" mm proti sredini in "+(z-lowL[2])+" mm navzdol.",{guides:[[left,aboveL],[aboveL,lowL],[right,aboveR],[aboveR,lowR]],measures:[[left,aboveL],[aboveL,lowL]],dots:[lowL,lowR]}),
+    move("Nariši dno utora","Spodnji oglišči poveži z vodoravnim robom.",{edges:[[lowL,lowR]],measures:[[lowL,lowR]]}),
+    move("Poveži krajišča poševnin","Vsako ramo poveži z bližnjim krajiščem dna.",{edges:[[left,lowL],[right,lowR]]}),
+    move("Prenesi prerez za "+y+" mm","Iz vseh oglišč prenesi globinske robove vzporedno z osjo y.",{edges:front.slice(2).map((p,i)=>[p,back[i+2]])}),
+    move("Skleni nasprotni prerez","Zadaj ponovi navpičnici, rameni in dno.",{edges:[[back[1],back[2]],[back[2],back[3]],[back[4],back[5]],[back[6],back[7]],[back[7],back[0]]]}),
+    move("Poveži še zadnji poševnini","Poveži pripravljena oglišča zadnje ploskve.",{edges:[[back[3],back[4]],[back[5],back[6]]]})
   ];
 }
 function recessConstruction(channel){
@@ -3300,7 +3699,7 @@ function variableStairsConstruction(shape){
 function portalConstruction(){
   const profile=[[0,0],[10,0],[10,20],[30,20],[30,0],[50,0],[50,30],[0,30]],p=sectionAt(profile,0);
   return [
-    move("Označi celotno širino 50 mm","Na osi x odmeri prostor za obe nogi in odprtino.",{measures:[[p[0],p[5]]]}),
+    move("Označi celotno dolžino 50 mm","Na osi x odmeri prostor za obe nogi in odprtino.",{measures:[[p[0],p[5]]]}),
     move("Odmeri obe nogi portala","Od izhodišča odmeri prvo nogo 10 mm, od drugega konca pa drugo nogo 20 mm.",{measures:[[p[0],p[1]],[p[5],p[4]]],edges:[[p[0],p[1]],[p[4],p[5]]]}),
     move("Označi 20 mm široko odprtino","Med notranjima robovoma nog izmeri širino prehoda. Ta del osnovnice ostane odprt.",{measures:[[p[1],p[4]]]}),
     move("Odmeri višino prehoda 20 mm","Višino prenesi na obe notranji strani nog in ju poveži s spodnjim robom preklade.",{measures:[[p[1],p[2]]],edges:chain(p.slice(1,5))}),
@@ -3310,7 +3709,7 @@ function portalConstruction(){
   ];
 }
 const catalogLessons=[
-  ["gradnja-utora","profile-trapezni-utor"],["gradnja-kanala","a31"],
+  ["gradnja-utora","profile-trapezni-utor-a4"],["gradnja-kanala","a31"],
   ["gradnja-razlicnih-stopnic","a26"],["gradnja-portala","most-1"]
 ];
 for(const [id,body] of catalogLessons)lessons.push({id,body,title:bodies.get(body).title,guided:true});
@@ -3320,57 +3719,32 @@ function lessonBody(id){
 }
 function getLessonShape(id){return getBase(lessonBody(id));}
 const lessonBuilders={
-  cuboid:cuboidConstruction,stairs:()=>steppedConstruction(false),l:()=>steppedConstruction(true),
+  starter:cuboidConstruction,cuboid:cuboidConstruction,stairs:()=>steppedConstruction(false),l:()=>steppedConstruction(true),
   slot:()=>recessConstruction(false),cut:cutConstruction,"gradnja-utora":trapezoidConstruction,
   "gradnja-kanala":()=>recessConstruction(true),"gradnja-razlicnih-stopnic":variableStairsConstruction,
   "gradnja-portala":portalConstruction
 };
-const blankLessonStep=move("Prazna mreža","Oglej si predmet in premisli, kje boš začel risati.",{phase:"blank"});
-const lessonStepCache=new Map([["circle",[blankLessonStep,...circleSteps]]]);
+const lessonStepCache=new Map([["circle",[move("Izhodišče romba","Na označeni točki začni prvo stranico romba."),...circleSteps]]]);
 function getLessonSteps(id){
   if(!lessonStepCache.has(id)){
     const steps=lessonBuilders[id](getLessonShape(id));
-    steps.at(-1).assembled=true;
-    steps.push(
-      move("Poudari vidne in črtkaj skrite robove","Vidne robove poudari s polno črto, skrite pa prikaži s črtkano. Kjer se njuni projekciji prekrivata, ima vidni rob prednost.",{phase:"visibility"}),
-      move("Končna izometrična risba","Primerjaj dolžine, lego ploskev in skrite robove z referenčnim telesom.",{phase:"final"})
-    );
-    lessonStepCache.set(id,[blankLessonStep,...steps]);
+    if(!steps.at(-1).phase){
+      steps.at(-1).assembled=true;
+      steps.push(move("Določi vidnost robov","S polno črto označi vidne dele, s črtkano pa zakrite. Vidnost se lahko spremeni tudi sredi poteze.",{phase:"visibility"}));
+    }
+    lessonStepCache.set(id,steps);
   }
   return lessonStepCache.get(id);
 }
-function lessonAxes(paper,fit,axes,stage,w){
-  const O=[0,0,0],origin=fit.origin;
-  const intro=stage!==undefined;
-  if(intro){
-    const half=Math.min(w*.33,fit.scale*32);
-    line2(paper,[origin[0]-half,origin[1]],[origin[0]+half,origin[1]],{class:stage===0?"current-line":"guide-line"});
-  }
-  const font=unitFont();
-  for(const [index,which] of [[2,1],[0,2],[1,3]]){
-    if(intro&&stage<which)continue;
-    const end=isoProject(axes[index],origin,fit.scale);
-    const active=intro&&stage===which;
-    line2(paper,origin,end,{class:active?"current-line":"axis-line"});
-    const name=["x","y","z"][index];
-    text2(mainSvg,end[0]+(index===0?-6:5),end[1]+(index===2?-4:font*.62),name,"axis-label",index===0?"end":"start");
-    if(!intro){
-      const dx=end[0]-origin[0],dy=end[1]-origin[1],length=Math.hypot(dx,dy);
-      const normal=[-dy/length,dx/length];
-      for(let mm=10;mm<axes[index][index];mm+=10){
-        const p=pointLerp(origin,end,mm/axes[index][index]);
-        line2(paper,p.map((v,i)=>v-3*normal[i]),p.map((v,i)=>v+3*normal[i]),{class:"lesson-tick"});
-      }
-    }
-  }
-  if(stage===1)drawRightAngle(paper,...origin,16);
-  if(stage===2||stage===3){
-    const r=Math.min(50,fit.scale*8);
-    if(stage===2)drawArc(paper,...origin,r,150,180,"30°");
-    else drawArc(paper,...origin,r,0,30,"30°");
-  }
-  if(intro)drawPoint3(mainSvg,O,fit.origin,fit.scale,"O",stage===0);
+let replayFrom=null,replayTimer=0;
+function stopReplay(){
+  clearTimeout(replayTimer);replayTimer=0;replayFrom=null;mainSvg.classList.remove("replay");
 }
+function replayStep(){
+  stopReplay();replayFrom=state.lessonStep-1;renderLearning();
+  replayTimer=setTimeout(()=>{stopReplay();mainSvg.classList.add("replay");renderLearning()},reduceMotion.matches?900:650);
+}
+
 function lineCrossesLabel(box,line){
   const [ax,ay,bx,by]=line;
   if(Math.max(ax,bx)<box.x1||Math.min(ax,bx)>box.x2||Math.max(ay,by)<box.y1||Math.min(ay,by)>box.y2)return false;
@@ -3444,25 +3818,25 @@ function lessonMeasures(svg,measures,fit,w,h){
 }
 function constructionLesson(id){
   clear(mainSvg);
-  const steps=getLessonSteps(id),index=state.lessonStep,step=steps[index],shape=getLessonShape(id);
+  const steps=getLessonSteps(id),index=replayFrom??state.lessonStep,step=steps[index]||{},shape=getLessonShape(id);
   const {w,h}=viewport(mainSvg);if(w<3||h<3)return;
   const {fit,axes}=fitAxes(shape,w,h);
   mainSvg.style.setProperty("--label-px",unitFont()+"px");
   const paper=el("g",{class:"paper-guides","data-stage":step.phase||"construction"},mainSvg);
-  if(step.phase==="blank"||state.lessonGrid)paperGrid(mainSvg,paper,fit,w,h,"full");
-  if(step.phase==="blank")return;
-  const final=step.phase==="final",classify=step.phase==="visibility";
-  if(!final)lessonAxes(paper,fit,axes,step.axisStage,w);
+  if(state.lessonGrid)paperGrid(mainSvg,paper,fit,w,h,"full");
+  const classify=step.phase==="visibility";
+  if(!classify)paperAxes(mainSvg,paper,axes,fit,true);
+  if(index<0)return;
   const before=steps.slice(0,index+1);
-  if(!final){
+  if(!classify){
     for(const item of before){
       for(const [a,b] of item.guides||[]){
         line3(paper,a,b,fit.origin,fit.scale,item===step?"current-guide":"construction-guide");
       }
     }
-    if((step.assembled||classify)&&referencePrefs.learn.cells)paintCubeDivisions(paper,shape,fit);
+    if(step.assembled&&referencePrefs.learn.cells)paintCubeDivisions(paper,shape,fit);
   }
-  if(classify||final){
+  if(classify){
     const segments=projectedDrawing(shape);
     maskGuides(mainSvg,paper,segments.filter(s=>s.expectedLineMode==="hidden"),fit);
     for(const kind of ["hidden","visible"]){
@@ -3521,7 +3895,7 @@ function axisExerciseMap(w,h){
   const table=Math.min(w-12,Math.max(575,w*.9)),x0=(w-table)/2,head=table*.10,col=(table-head)/3;
   ["x","y","z"].forEach((axis,i)=>{
     const y=top+i*(row+gap),headLabel=text2(mainSvg,x0+head*.47,y+row*.5+font*.3,axis,"tech-label");headLabel.style.fontSize=font+"px";
-    ["dolžina","širina","višina"].forEach((choice,j)=>{
+    ["dolžina","globina","višina"].forEach((choice,j)=>{
       const x=x0+head+j*col,selected=state.axisMap[axis]===choice,g=el("g",{"data-map-axis":axis,"data-map-choice":choice},mainSvg);
       el("rect",{x,y,width:col-gap,height:row,rx:5,fill:selected?"#dceeea":"#f6f9f8",stroke:selected?C.accent:"#b9cace","stroke-width":selected?2:1},g);
       const type=Math.min(font,col*.195,row*.63);
@@ -3531,40 +3905,318 @@ function axisExerciseMap(w,h){
 }
 
 
+const introScenes=[
+  {name:"Naris",title:"Pogled od spredaj",caption:"Vidiš dolžino 30 mm in višino 10 mm. Globino zakriva sprednja ploskev.",yaw:0,tilt:0,scale:1},
+  {name:"Tloris",title:"Pogled od zgoraj",caption:"Zdaj vidiš isto dolžino. Drugi rob zgornje ploskve pokaže globino 20 mm.",yaw:0,tilt:Math.PI/2,scale:1},
+  {name:"Izometrija",title:"Tri smeri na eni risbi",caption:"Zdaj vidiš tri ploskve. Robovi iste smeri so vzporedni. Dolžino, globino in višino lahko odčitaš na isti risbi.",yaw:Math.PI/4,tilt:Math.asin(1/Math.sqrt(3)),scale:Math.sqrt(1.5)},
+  {name:"Na mreži",title:"Od predmeta do risbe",caption:"Pri risanju brez skrajšanja mere vzdolž osi preneseš v izbranem merilu. Za rob 30 mm na tej mreži preštej tri razmike po 10 mm.",yaw:Math.PI/4,tilt:Math.asin(1/Math.sqrt(3)),scale:Math.sqrt(1.5)}
+];
+const axisInks=["#086c70","#a34d14","#355ca0"];
+const introSpan=5700,introTransition=1100,reduceMotion=matchMedia("(prefers-reduced-motion: reduce)");
+const film={time:0,playing:false,frame:0,stamp:null,scene:-1,painted:"",transport:"",nodes:null};
+function makeIntroPicture(){
+  const svg=$("introSvg"),shape=getLessonShape("starter"),[x,y,z]=shape.span;
+  const base=rectangularBase(x,y),roof=rectangularBase(x,y,z),points=base.concat(roof);
+  const scale=6.65,center=[270,147],offset=isoProject([x/2,y/2,z/2],[0,0],scale);
+  const fit={origin:sub2(center,offset),scale};
+  const grid=el("g",{opacity:0},svg);
+  paperGrid(svg,grid,fit,540,300,"full");
+  const faces=[[1,2,6,5],[2,3,7,6],[4,5,6,7]].map((indices,i)=>({
+    indices,node:el("polygon",{class:["face-x","face-y","face-top"][i],stroke:"#274653","stroke-width":2.4,"stroke-linejoin":"round"},svg)
+  }));
+  const borders=el("g",{},svg);
+  const edges=projectedDrawing(shape);
+  maskGuides(svg,grid,edges.filter(s=>s.expectedLineMode==="hidden"),fit);
+  for(const segment of edges)
+    technicalEdge(borders,segment,fit,segment.expectedLineMode,segment.expectedLineMode==="visible"?"visible-edge":"hidden-edge");
+  const dimensions=[[7,6],[5,6],[2,6]].map(([a,b],i)=>{
+    const node=el("g",{},svg),line=line2(node,[0,0],[0,0],{stroke:axisInks[i],"stroke-width":4,"stroke-linecap":"round"});
+    const ticks=el("g",{stroke:axisInks[i],"stroke-width":2},node);
+    for(let mm=0;mm<=shape.span[i];mm+=10)line2(ticks,[0,0],[0,0]);
+    const label=text2(node,0,0,mmText(shape.span[i]),"tech-label");
+    label.style.cssText="font-size:17px;fill:"+axisInks[i];
+    return {node,line,ticks,label,a,b};
+  });
+  return {svg,points,faces,dimensions,grid,borders,scale,center,span:shape.span};
+}
+function paintIntro(scene,progress){
+  const key=scene+"/"+progress;
+  if(film.painted===key)return;film.painted=key;
+  const art=film.nodes||(film.nodes=makeIntroPicture()),from=introScenes[Math.max(0,scene-1)],to=introScenes[scene];
+  const mix=k=>from[k]+(to[k]-from[k])*progress;
+  const a=mix("yaw"),e=mix("tilt"),scale=art.scale*mix("scale"),ca=Math.cos(a),sa=Math.sin(a),ce=Math.cos(e),se=Math.sin(e);
+  const xy=art.points.map(p=>{
+    const [x,y,z]=p.map((v,i)=>v-art.span[i]/2);
+    return [art.center[0]+(-x*ca+y*sa)*scale,art.center[1]+((x*sa+y*ca)*se-z*ce)*scale];
+  });
+  const towards=[sa*ce,ca*ce,se],paper=scene===3?progress:0;
+  art.grid.setAttribute("opacity",paper);
+  art.borders.setAttribute("opacity",paper);
+  art.faces.forEach(({node,indices},i)=>{
+    node.setAttribute("points",indices.map(j=>xy[j].join(",")).join(" "));
+    node.setAttribute("opacity",towards[i]>.0001?1-paper:0);
+  });
+  art.dimensions.forEach(({node,line,ticks,label,a,b},i)=>{
+    const [ax,ay]=xy[a],[bx,by]=xy[b],dx=bx-ax,dy=by-ay,L=Math.hypot(dx,dy);
+    const opacity=clamp((L-15)/25,0,1)*(i===0?1:1-paper);
+    node.setAttribute("opacity",opacity);
+    if(!opacity)return;
+    line.setAttribute("x1",ax);line.setAttribute("y1",ay);line.setAttribute("x2",bx);line.setAttribute("y2",by);
+    const nx=-dy/L,ny=dx/L;
+    Array.from(ticks.children).forEach((tick,j,all)=>{
+      const t=j/(all.length-1),cx=ax+t*dx,cy=ay+t*dy;
+      tick.setAttribute("x1",cx-4*nx);tick.setAttribute("y1",cy-4*ny);
+      tick.setAttribute("x2",cx+4*nx);tick.setAttribute("y2",cy+4*ny);
+    });
+    const midX=(ax+bx)/2,midY=(ay+by)/2;
+    if(i===0)label.textContent=paper>.5?"3 × 10 mm":mmText(art.span[0]);
+    // Offset each value from the measured edge, including along oblique views.
+    const sign=(scene===0?-1:1)*ny<0?-1:1;
+    const pos=i===0?[midX+nx*31*sign,midY+ny*31*sign+5]:
+      i===1?[midX-30,midY+20]:[midX+(scene===0?-13:10),midY-2];
+    label.setAttribute("x",pos[0]);label.setAttribute("y",pos[1]);
+    label.setAttribute("text-anchor",i===0?"middle":i===2&&scene!==0?"start":"end");
+  });
+}
+function updateIntro(){
+  const end=introSpan*introScenes.length,n=Math.min(introScenes.length-1,Math.floor(film.time/introSpan));
+  if(n!==film.scene){
+    film.scene=n;const scene=introScenes[n];
+    put("sceneCount","Pogled "+(n+1)+" od "+introScenes.length);put("sceneTitle",scene.title);put("sceneCaption",scene.caption);
+    for(const [i,b] of Array.from($("sceneTrack").children).entries()){
+      if(i===n)b.setAttribute("aria-current","step");else b.removeAttribute("aria-current");
+    }
+  }
+  const t=n===0||reduceMotion.matches?1:clamp((film.time-n*introSpan)/introTransition,0,1);
+  paintIntro(n,t*t*(3-2*t));
+  $("introPanel").dataset.scene=n;
+  const transport=[n,film.playing,film.time>=end].join("/");
+  if(film.transport===transport)return;
+  film.transport=transport;
+  const toggle=$("introMedia").querySelector('[data-action="intro-play"]');
+  toggle.setAttribute("aria-pressed",String(film.playing));
+  toggle.textContent=film.playing?"Premor":film.time>=end?"Predvajaj znova":"Predvajaj";
+  $("introMedia").querySelector('[data-action="intro-prev"]').disabled=n===0;
+  $("introMedia").querySelector('[data-action="intro-next"]').disabled=n===introScenes.length-1;
+  $("introContinue").querySelector('[data-action="intro-axes"]').textContent=n===introScenes.length-1?"Kako narišem osi?":"Preskoči uvod";
+}
+function pauseIntro(){
+  cancelAnimationFrame(film.frame);film.frame=0;film.playing=false;film.stamp=null;
+}
+function runIntro(){
+  pauseIntro();film.playing=true;
+  const end=introSpan*introScenes.length;
+  if(film.time>=end)film.time=0;
+  function tick(now){
+    if(!film.playing||route.mode!=="intro")return;
+    if(film.stamp!==null)film.time=Math.min(end,film.time+now-film.stamp);
+    film.stamp=now;
+    const previous=film.scene,n=Math.min(introScenes.length-1,Math.floor(film.time/introSpan));
+    if(film.time>=end)pauseIntro();
+    if(previous!==n||film.time-n*introSpan<=introTransition+100||film.painted!==n+"/1"||!film.playing)updateIntro();
+    if(film.playing)film.frame=requestAnimationFrame(tick);
+  }
+  film.frame=requestAnimationFrame(tick);updateIntro();
+}
+function seekIntro(n){
+  pauseIntro();film.time=clamp(n,0,introScenes.length-1)*introSpan+introTransition;
+  updateIntro();
+}
+function openIntro(){
+  if(!$("sceneTrack").childElementCount){
+    introScenes.forEach((scene,i)=>button($("sceneTrack"),scene.name,"scene-"+i));
+    button($("introMedia"),"Nazaj","intro-prev",{icon:"back"});
+    button($("introMedia"),"Predvajaj","intro-play");
+    button($("introMedia"),"Naprej","intro-next",{icon:"next"});
+    button($("introMedia"),"Od začetka","intro-restart",{icon:"repeat"});
+    button($("introContinue"),"Preskoči uvod","intro-axes",{primary:true,title:"Nadaljuj na osi"});
+    button($("introContinue"),"Preskoči na primere","intro-examples",{icon:"next"});
+  }
+  film.time=0;film.scene=-1;
+  if(reduceMotion.matches||document.hidden)updateIntro();else runIntro();
+}
+reduceMotion.addEventListener("change",()=>{if(reduceMotion.matches){if(route.mode==="intro")seekIntro(Math.max(0,film.scene));if(stepTimer){stopPlay();controls()}}});
+document.addEventListener("visibilitychange",()=>{
+  if(document.hidden){
+    if(route.mode==="intro"){pauseIntro();updateIntro()}
+    if(stepTimer){stopPlay();controls()}
+  }
+});
+
+const lessonSets=[
+  {title:"Osnovna telesa",ids:["cuboid","stairs","l"]},
+  {title:"Utori in poševnine",ids:["slot","cut","gradnja-utora","gradnja-kanala"]},
+  {title:"Zahtevnejše konstrukcije",ids:["gradnja-razlicnih-stopnic","gradnja-portala","circle"]}
+];
+function lessonName(id){
+  return id==="cuboid"?"Kvader 30 × 20 × 20 mm":shortTitle(lessons.find(l=>l.id===id));
+}
+function renderLibrary(){
+  const library=$("lessonLibrary");if(library.childElementCount)return;
+  for(const set of lessonSets){
+    const section=htmlEl("section",{class:"lesson-set"});section.append(htmlEl("h3",{},set.title));library.append(section);
+    for(const id of set.ids){
+      const b=button(section,lessonName(id),"example-"+id),svg=el("svg",{viewBox:"0 0 72 56","aria-hidden":"true"});
+      b.prepend(svg);
+      if(id==="circle"){svgBox(svg,540,340,230,130);drawCircleConstruction(svg,17,{origin:[500,220],scale:67,preview:true})}
+      else{const shape=getLessonShape(id);paintBody(svg,shape,solidFit(shape,72,56,.07))}
+    }
+  }
+}
+function isLesson(m=route.mode){return m==="first"||m==="learn"}
+function drawThisLesson(id){
+  if(id==="circle")navigate("copy","circle2");
+  else navigate("orbit",lessonBody(id).id,0);
+}
+function quizFor(id){
+  const segments=projectedDrawing(getLessonShape(id)),visible=segments.filter(s=>s.expectedLineMode==="visible"),hidden=segments.filter(s=>s.expectedLineMode==="hidden");
+  const questions=[],used=new Set();
+  function take(segment,partial=false){
+    if(!segment||used.has(segment.key))return;
+    used.add(segment.key);
+    const kind=segment.expectedLineMode;
+    const explanation=kind==="visible"?"Ta del roba vidiš. Nariši ga s polno črto.":"Ta del roba zakriva ploskev pred njim. Nariši ga s črtkano črto.";
+    questions.push({...segment,kind,explanation:explanation+(partial?" V nadaljevanju iste črte se vidnost spremeni.":"")});
+  }
+  function neighbors(v,h){
+    const a=projectedSegment(v),b=projectedSegment(h);
+    const ab=sub2(a.b,a.a),cd=sub2(b.b,b.a);
+    return Math.abs(cross2(ab,cd))<1e-6&&[a.a,a.b].some(p=>[b.a,b.b].some(q=>len2(sub2(p,q))<1e-6));
+  }
+  for(const v of visible){
+    const h=hidden.find(s=>neighbors(v,s));
+    if(h){take(v,true);take(h,true);break}
+  }
+  for(let i=0;questions.length<4&&i<Math.max(visible.length,hidden.length);i++){
+    if(questions.length<4)take(visible[i]);
+    if(questions.length<4)take(hidden[i]);
+  }
+  return questions;
+}
+function showQuiz(){
+  const q=edgeQuestions[edgeQuestion],shape=getLessonShape(state.lessonId);
+  const {w,h}=viewport(mainSvg);if(!q||w<3||h<3)return;
+  const fit=solidFit(shape,w,h,.18),edges=projectedDrawing(shape);
+  paintFaces(mainSvg,shape,fit);
+  for(const s of edges)if(s.key!==q.key)technicalEdge(mainSvg,s,fit,s.expectedLineMode,"edge");
+  const candidate=line3(mainSvg,q.a,q.b,fit.origin,fit.scale,"",{stroke:"#d59546","stroke-opacity":.45,"stroke-width":10,"stroke-linecap":"round"});
+  candidate.dataset.questionEdge=q.key;
+  if(edgeAnswered)technicalEdge(mainSvg,q,fit,q.kind,"current-line");
+  markPoint(mainSvg,q.a,fit,"A");markPoint(mainSvg,q.b,fit,"B");
+}
+function paintAxisReference(w,h){
+  const shape=getLessonShape("starter"),fit=solidFit(shape,w,h,.21);
+  paintBody(refSvg,shape,fit,{showCells:true});
+  const [x,y,z]=shape.span,corner=[x,y,z],ends=[[0,y,z],[x,0,z],[x,y,0]];
+  const stage=state.axisStep;
+  if(state.axisMode!=="demo")return;
+  ends.forEach((p,i)=>{
+    if(stage!==4&&stage!==[2,3,1][i])return;
+    line3(refSvg,corner,p,fit.origin,fit.scale,"",{stroke:axisInks[i],"stroke-width":4});
+    const xy=isoProject(pointLerp(corner,p,.5),fit.origin,fit.scale);
+    const label=text2(refSvg,xy[0]+(i===1?-6:i===2?8:5),xy[1]+(i===1?-7:17),["x","y","z"][i],"tech-label",i===1?"end":"start");
+    label.style.cssText="font-size:"+Math.min(30,w*.07,h*.1)+"px;fill:"+axisInks[i];
+  });
+}
+function renderAxisDemo(){
+  const {w,h}=viewport(mainSvg);if(w<3||h<3)return;
+  const s=state.axisStep,pad=Math.min(34,w*.10),r=Math.min((w-2*pad)/(2*COS30+0.24),(h-2*pad)/1.72);
+  const o=[w/2,(h+r*.47)/2],font=clamp(r*.14,15,38);
+  mainSvg.style.setProperty("--guide-label",font+"px");
+  line2(mainSvg,[o[0]-r*1.02,o[1]],[o[0]+r*1.02,o[1]],{class:"guide-line"});
+  el("circle",{cx:o[0],cy:o[1],r:4,fill:C.ink},mainSvg);
+  text2(mainSvg,o[0]-6,o[1]-8,"O","tech-label","end");
+  [150,30,-90].forEach((deg,i)=>{
+    if(s<[2,3,1][i])return;
+    const p=angleEndpoint(o,r,deg);
+    line2(mainSvg,o,p,{stroke:axisInks[i],"stroke-width":3,class:"axis-demo-edge"});
+    const label=text2(mainSvg,p[0]+(i===0?-7:7),p[1]+(i===2?4:font*.28),["x","y","z"][i],"tech-label",i===0?"end":"start");
+    label.style.fill=axisInks[i];
+  });
+  if(s>=1)drawRightAngle(mainSvg,...o,r*.08);
+  if(s>=2)drawArc(mainSvg,...o,r*.32,150,180,"30°");
+  if(s>=3)drawArc(mainSvg,...o,r*.32,0,30,"30°");
+}
+function cuboidConstruction(shape){
+  const [x,y,z]=shape.span,floor=rectangularBase(x,y),roof=rectangularBase(x,y,z);
+  const [o,b,c,d]=floor;
+  return [
+    move("Odmeri dolžino","Začni v O. Po osi x preštej "+x/10+" razmike po 10 mm.",{chapter:"Osnovna ploskev",measures:[[o,b]],edges:[[o,b]],labels:[[o,"O"]]}),
+    move("Odmeri globino","Od O odmeri "+y+" mm po osi y. Preštej "+y/10+" razmika na mreži.",{chapter:"Osnovna ploskev",measures:[[o,d]],edges:[[o,d]]}),
+    move("Skleni osnovno ploskev","Skozi krajišči potegni vzporednici z osema x in y. Stakneta se v četrtem oglišču.",{chapter:"Osnovna ploskev",edges:[[b,c],[d,c]]}),
+    move("Dvigni štiri oglišča","Iz vsakega vogala potegni navpičnico, dolgo "+z+" mm.",{chapter:"Višina",measures:[[o,roof[0]]],edges:rise(floor,z)}),
+    move("Poveži zgornja oglišča","Zgornje robove riši vzporedno z robovi osnovne ploskve.",{chapter:"Zgornja ploskev",edges:chain(roof,true)}),
+    move("Določi vidnost robov","Primerjaj risbo s telesom. Trije robovi, ki se stikajo v O, so zakriti. Na končni risbi jih črtkamo.",{chapter:"Vidnost robov",phase:"visibility"})
+  ];
+}
+
 const axisChoices=[["demo","Gradnja koordinatnega sistema"],["choose","Poišči pravilne osi"],["map","Poveži os in razsežnost"]];
-const lastMode={learn:"axes",draw:"profile",create:"assemble"},lastItem={};
-function choices(mode){
+const lastMode={learn:"intro",draw:"profile",create:"assemble"},lastItem={};
+// Only surface historical catalogue entries when a pupil opens one or has work on it.
+const archivedDrafts=new Set();
+function indexArchivedDrafts(){
+  try{
+    for(let i=0;i<localStorage.length;i++){
+      const key=localStorage.key(i);
+      if(!key?.startsWith(PREFIX+"drawing/"))continue;
+      const [,mode,id]=key.slice(PREFIX.length).split("/");
+      if(originalById.has(id)){
+        const draft=loadValue(key.slice(PREFIX.length));
+        if(draft?.lines?.length||draft?.history?.length||draft?.submitted)archivedDrafts.add(mode+"/"+id);
+      }
+    }
+  }catch{/* Storage can be unavailable on a shared device. */}
+}
+function catalogueRows(items,mode,includeId){
+  const rows=[],archive=[];
+  for(const ex of items.values()){
+    if(originalById.has(ex.id)){
+      if(includeId===ex.id||archivedDrafts.has(mode+"/"+ex.id))
+        archive.push([ex.id,ex.title+" · prvotna naloga","Prvotne naloge"]);
+    }else rows.push([ex.id,(ex.number&&mode!=="orbit"?ex.number+". ":"")+ex.title,
+      ex.group||ex.level||(customBodies.has(ex.id)?mode==="profile"?"Moji narisi":"Moja telesa":mode==="copy"?"Osnovne predloge":"Osnovna telesa")]);
+  }
+  return rows.concat(archive);
+}
+function choices(mode,includeId=route.id){
   switch(mode){
     case "axes":return axisChoices;
-    case "learn":return lessons.map(l=>[l.id,shortTitle(l)]);
-    case "profile":return [...profiles.values()].map(ex=>[ex.id,(ex.number?ex.number+". ":"")+ex.title,ex.group||"Moji narisi"]);
-    case "copy":return DRAW_EXERCISES.map(ex=>[ex.id,ex.number+". "+ex.title,ex.group||"Osnovne predloge"]);
-    case "orbit":return [...bodies.values()].map(ex=>[ex.id,ex.title,ex.group||ex.level||(customBodies.has(ex.id)?"Moja telesa":"Osnovna telesa")]);
+    case "learn":return lessonSets.flatMap(g=>g.ids.map(id=>[id,lessonName(id),g.title]));
+    case "quiz":return lessons.filter(l=>l.id!=="circle").map(l=>[l.id,lessonName(l.id)]);
+    case "profile":return catalogueRows(profiles,mode,includeId);
+    case "copy":return catalogueRows(copies,mode,includeId);
+    case "orbit":{
+      const rows=catalogueRows(bodies,mode,includeId);
+      return rows.filter(row=>row[2]==="Predmeti").sort((a,b)=>a[1].localeCompare(b[1],"sl")).concat(rows.filter(row=>row[2]!=="Predmeti"));
+    }
     case "assemble":return ASSEMBLE_EXERCISES.map(ex=>[ex.id,ex.number+". "+ex.title,ex.group||ex.level]);
     default:return [];
   }
 }
 function defaults(mode){
-  return {axes:"demo",learn:"cuboid",profile:"profile-box",copy:"stairs-shift",orbit:"a01",assemble:"a01"}[mode]||"";
+  return {axes:"demo",learn:"cuboid",quiz:"starter",profile:"profile-box-a4",copy:"stairs-shift",orbit:"telo-ena-stopnica",assemble:"a01"}[mode]||"";
 }
 function put(id,t){$(id).textContent=t||""}
 function updateNav(){
   const area=areaOf(route.mode);
   for(const b of $("areas").children){const on=b.dataset.area===area;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)}
   const modes=$("modes");modes.replaceChildren();
-  for(const m of areas[area])button(modes,modeNames[m],"mode-"+m,{on:m===route.mode});
+  const stage=route.mode==="learn"?"examples":route.mode==="quiz"?(state.lessonId==="starter"?"first":"examples"):route.mode;
+  for(const m of (area==="learn"?["intro","axes","first","examples"]:areas[area]))
+    button(modes,modeNames[m],"mode-"+m,{on:m===stage});
   const c=$("choice");c.replaceChildren();const items=choices(route.mode);
-  if(items.length){
+  if(items.length&&route.mode!=="quiz"){
     const sel=select(c,items,route.id,"modelSelect",route.mode==="axes"?"Izberi vajo za osi":"Izberi nalogo ali model");
     sel.onchange=()=>navigate(route.mode,sel.value);
-  }else if(route.mode==="editor")button(c,editor.title,"editor-settings",{icon:"edit"});
-  else if(route.mode==="free")button(c,buildCurrent.name,"name-model",{icon:"edit"});
+  }
 }
 function updateHeaders(){
   const m=route.mode,ex=isDrawing()?currentDraw():null;
-  const refName={axes:"Referenčni predmet",learn:"Referenčni predmet",quiz:"Naloga",profile:"Kotirani naris",copy:"Izometrična predloga",orbit:"Vrtljivo telo",assemble:buildCurrent?.solution?"Število kock v stolpcu":"Kotirani predmet",free:buildCurrent?.cubes.length?"Pogled na model":"Učna kocka",editor:"Obris na mreži"}[m];
-  let workName={axes:"Koordinatni sistem",learn:"Konstrukcija",quiz:"Kateri rob je to?",assemble:"Sestavi telo",free:"Sestavi telo",editor:editor.closed&&!editorValid()?"Sklenjen obris":editor.preview==="plan"?"Kotirani naris":"Predogled telesa"}[m];
-  if(isDrawing())workName={mine:"Moja risba",answer:"Rešitev na mreži",solid:"Senčeno telo"}[state.drawView];
+  const refName={intro:"Uvod",examples:"Primeri",axes:"Isti kvader",first:"Prvi kvader",learn:"Referenčni predmet",quiz:"Naloga",profile:"Kotirani naris",copy:"Izometrična predloga",orbit:"Vrtljivo telo",assemble:buildCurrent?.solution?"Število kock v stolpcu":"Kotirani predmet",free:buildCurrent?.cubes.length?"Pogled na model":"Učna kocka",editor:"Obris na mreži"}[m];
+  let workName={intro:"Animirani uvod",examples:"Vodeni primeri",axes:state.axisMode==="demo"?axisDemoSteps[state.axisStep].title:"Vaja z osmi",first:"Konstrukcija",learn:"Konstrukcija",quiz:"Rob "+(edgeQuestion+1)+" / "+edgeQuestions.length,assemble:"Sestavi telo",free:"Sestavi telo",editor:editor.closed&&!editorValid()?"Sklenjen obris":editor.preview==="plan"?"Kotirani naris":"Predogled telesa"}[m];
+  if(isLesson())workName=getLessonSteps(state.lessonId)[state.lessonStep].title;
+  if(m==="free")workName=buildCurrent.name;
+  if(isDrawing())workName={mine:"Moja risba",answer:"Pravilna rešitev",pupil:"Moja risba"}[state.drawView];
   const work=$("work");
   if(m==="assemble"&&buildVerdict){
     work.dataset.verdict=buildVerdict;
@@ -3574,114 +4226,168 @@ function updateHeaders(){
     put("workTitle",workName);
   }
   put("refTitle",refName);
-  put("refUnit",m==="profile"||m==="assemble"&&!buildCurrent.solution?"Mere v mm":m==="orbit"?(camera.dimensions?"D × Š × V":"Povleci za ogled"):m==="editor"?"Razmik 10 mm":m==="quiz"?(edgeQuestion+1)+" / "+edgeQuestions.length:"");
-  put("workUnit",isDrawing()?(ex.kind==="circle"?"Štiri središča":state.drawView==="solid"?"":"Razmik 10 mm"):isBuilding()?"Kocke: "+buildCurrent.cubes.length:m==="editor"?"Mere v mm":"");
-  if((m==="copy"&&ex.kind!=="circle")||(m==="learn"&&state.lessonId!=="circle")){
+  put("refUnit",m==="profile"||m==="assemble"&&!buildCurrent.solution?"Mere v mm":m==="orbit"?(camera.dimensions?"D × G × V":"Povleci za ogled"):m==="editor"?"Mreža · 10 mm":m==="quiz"?(edgeQuestion+1)+" / "+edgeQuestions.length:"");
+  put("workUnit",isDrawing()?(ex.kind==="circle"?"Štiri središča":""):isBuilding()?"Kocke: "+buildCurrent.cubes.length:m==="editor"?"Mere v mm":"");
+  if((m==="copy"&&ex.kind!=="circle")||(isLesson()&&state.lessonId!=="circle")){
     const body=m==="copy"?ex:lessonBody(state.lessonId);
-    const {shape,slopes}=referenceGeometry(body),prefs=referencePrefs[m];
+    const {shape,slopes}=referenceGeometry(body),prefs=referencePrefs[isLesson()?"learn":m];
     if(prefs.cells)put("refUnit","Rob kocke 10 mm");
     else if(slopes.length&&prefs.dimensions)put("refUnit","Mere v mm");
   }
   let readout="";
-  if(m==="profile")readout="Globina "+ex.depthMm+" mm";
+  if(m==="profile")readout=!availableDepths(profiles.get(route.id)).length?paperFit(getBase(ex)).join(" "):ex.visibleOnly?"Nariši vidne robove.":"";
   if(m==="copy")readout=ex.kind==="circle"?"Ø 40 mm":describeDims(getBase(ex));
   if(m==="orbit")readout=camera.dimensions?describeDims(poseShape(ex,route.pose)):camera.cells?"Rob kocke 10 mm":ex.profile?"Globina narisa "+ex.depthMm+" mm":"";
   if(m==="assemble"||m==="free")readout=m==="free"&&buildCurrent.cubes.length?describeDims(buildModel()):"Rob kocke 10 mm";
-  if(m==="learn")readout=state.lessonId==="circle"?"Ø 40 mm":describeDims(getLessonShape(state.lessonId));
-  if(m==="axes"&&state.axisMode==="demo")readout="Kot osi 30°";
+  if(isLesson())readout=state.lessonId==="circle"?"Ø 40 mm":describeDims(getLessonShape(state.lessonId));
+  if(m==="axes")readout="30 × 20 × 10 mm";
   if(m==="editor")readout="Globina "+editor.depth+" mm";
   put("refReadout",readout);
   refSvg.setAttribute("role",m==="profile"&&state.profileHelp?"group":"img");refSvg.setAttribute("aria-label",refName);mainSvg.setAttribute("aria-label",workName);
+  mainSvg.classList.toggle("orbit",isDrawing()&&drawingReview!==null);
   refSvg.classList.toggle("orbit",m==="orbit");
-  const label=refExpanded?(m==="editor"?"Prikaži predogled":"Nazaj k delu"):"Povečaj predlogo";
+  const head=(refExpanded||m==="editor"&&!workExpanded&&!matchMedia("(max-width:760px)").matches?$("reference"):work).querySelector(".pane-head");
+  if($("status").parentElement!==head)head.insertBefore($("status"),head.children[1]);
+  const small=matchMedia("(max-width:760px)").matches;
+  const unit=$("refUnit"),unitSibling=small&&refExpanded?$("refReadout"):$("expandRef");
+  if(unit.nextElementSibling!==unitSibling)unitSibling.before(unit);
+  const workLabel=workExpanded?(small?"Vrni običajni prikaz":"Pokaži obe površini"):"Povečaj delovno površino";
+  $("expandWork").replaceChildren(icon(workExpanded?"shrink":"fullscreen"));
+  $("expandWork").title=workLabel;$("expandWork").setAttribute("aria-label",workLabel);
+  const label=refExpanded?(m==="editor"?"Prikaži predogled":"Nazaj k delu"):m==="editor"?"Povečaj urejevalnik narisa":"Povečaj predlogo";
   $("expandRef").replaceChildren(icon(refExpanded?"shrink":"fullscreen"));$("expandRef").title=label;$("expandRef").setAttribute("aria-label",label);
-  $("mobileRef").textContent=m==="editor"?"Uredi naris":"Predloga";
+  if(small&&refExpanded)$("expandRef").replaceChildren(icon(m==="editor"?"next":"back"),document.createTextNode(m==="editor"?"Predogled":"Nazaj k delu"));
+  $("mobileRef").textContent=m==="editor"?"Uredi naris":m==="axes"||isLesson()?"Predmet":"Predloga";
+}
+function optionsMenu(parent){
+  const details=htmlEl("details",{class:"options",name:"panel-options"});
+  details.append(htmlEl("summary",{},"Več"));
+  const items=htmlEl("div",{class:"option-items"});
+  details.append(items);parent.append(details);
+  details.addEventListener("toggle",()=>{
+    if(!details.open)return;
+    const bounds=parent.closest(".pane").getBoundingClientRect(),left=details.getBoundingClientRect().left;
+    items.style.left=Math.min(0,bounds.right-8-left-items.offsetWidth)+"px";
+  });
+  return items;
 }
 function drawControls(){
-  const ref=$("refTools"),work=$("workTools"),cmd=$("commands");for(const v of [ref,work,cmd])v.replaceChildren();
+  const ref=$("refTools"),work=$("workTools"),cmd=$("commands");for(const node of [ref,work,cmd])node.replaceChildren();
   const m=route.mode,ex=currentDraw(),circle=ex.kind==="circle";
   if(m==="orbit"){
-    button(ref,"Riši v tej legi","pose",{icon:"rotate",primary:true});
-    button(ref,"Vrni v izbrano lego","camera-home",{disabled:!camera.yaw&&!camera.tilt});
+    if(!route.fixedPose)button(ref,"Spremeni lego","pose",{icon:"rotate"});
+    button(ref,"Vrni v lego naloge","camera-home",{disabled:!camera.yaw&&!camera.tilt});
     button(ref,"Delitve kock","cube-grid",{on:camera.cells});
     button(ref,"Mere","dimensions",{on:camera.dimensions});
-    if(camera.dimensions&&ex.profile)button(ref,"Kotirani naris","orbit-profile");
+    if(camera.dimensions&&ex.profile&&route.pose===0)button(ref,"Kotirani naris","orbit-profile");
   }
   if(m==="copy"&&!circle)referenceControls(ref,ex,referencePrefs.copy);
-  if(m==="profile"&&state.drawView==="mine"){
-    button(ref,"Pomoč pri narisu","profile-help",{on:state.profileHelp});
-    if(state.profileHelp){
-      button(ref,"Smer globine","depth-help",{on:state.depthHelp});
-      const info=htmlEl("output",{class:"hint-info","aria-live":"polite"},hintReadout(ex)||"Izberi rob na narisu.");
-      ref.append(info);
+  if((m==="copy"||m==="orbit")&&!circle&&paperFit(paperShape()).length)paperButton(ref,paperShape());
+  if(m==="profile"){
+    const options=availableDepths(profiles.get(route.id)).map(mm=>[mm,"Globina · "+mm+" mm"]);
+    if(!options.some(([mm])=>mm===ex.depthMm))options.push([ex.depthMm,"Globina · "+ex.depthMm+" mm (večji list)"]);
+    const depth=select(ref,options,ex.depthMm,"profileDepth","Globina telesa");
+    depth.disabled=options.length===1;
+    depth.onchange=()=>{
+      navigate("profile",route.id,0,false,Number(depth.value),true);
+      $("profileDepth").focus({preventScroll:true});
+    };
+    if(state.drawView==="mine"){
+      button(ref,"Pomoč pri narisu","profile-help",{on:state.profileHelp});
+      if(state.profileHelp){
+        button(ref,"Smer globine","depth-help",{on:state.depthHelp});
+        ref.append(htmlEl("output",{class:"hint-info","aria-live":"polite"},hintReadout(ex)||"Izberi rob na narisu."));
+      }
     }
+    paperButton(ref,getBase(ex));
   }
   if(state.drawView==="mine"){
     const names={visible:"Vidni rob",hidden:"Skriti rob",construction:"Pomožna črta",arc:"Lok šestila",delete:"Izbriši"};
-    for(const k of (circle?["construction","arc","delete"]:clipModes)){
-      button(work,names[k],"pen-"+k,{on:state.drawLineMode===k,sample:k==="delete"?null:k,icon:k==="delete"?"trash":null});
-    }
-    if(!circle)button(cmd,"Končaj potezo","end-stroke",{disabled:!state.drawSelected||state.drawLineMode==="delete"});
-    button(cmd,"Razveljavi","undo-stroke",{icon:"undo",disabled:!state.drawHistory.length&&!state.drawSelected&&!state.drawCircleArcClicks.length});
-    button(cmd,"Začni znova","clear-strokes",{disabled:!state.drawLines.length&&!state.drawCircleArcs.length});
-    button(cmd,"Preveri risbo","submit",{primary:true,icon:"check"});
+    for(const k of (circle?["construction","arc","delete"]:clipModes))
+      button(work,names[k],"pen-"+k,{on:state.drawLineMode===k,sample:k==="delete"?null:k,icon:k==="delete"?"trash":null,compact:k==="delete"});
   }else{
-    button(work,"Rešitev na mreži","answer",{on:state.drawView==="answer"});
-    if(!circle)button(work,"Senčeno telo","solid",{on:state.drawView==="solid"});
-    button(cmd,"Moja risba","mine",{primary:true,icon:"back"});
+    button(work,"Pravilna rešitev","answer",{on:state.drawView==="answer"});
+    if(!circle){
+      button(work,"Moja risba","pupil",{on:state.drawView==="pupil"});
+      button(work,"Vrni pogled","review-home",{icon:"repeat"});
+    }
   }
-  if(!circle&&state.drawView!=="solid"){
-    const sel=select(work,[["full","Mreža"],["points","Točke"],["none","Brez mreže"]],state.drawGridMode,"paperSelect","Pomožne črte koordinatnega sistema");
+  if(!circle&&state.drawView==="mine"){
+    const sel=select(work,[["full","Mreža · 10 mm"],["points","Točke · 10 mm"],["none","Brez mreže"]],state.drawGridMode,"paperSelect","Mreža risbe");
     sel.onchange=()=>{state.drawGridMode=sel.value;persistAttempt();renderDrawingWork()};
   }
+  if(state.drawView==="mine"){
+    if(!circle)button(cmd,"Končaj potezo","end-stroke",{disabled:!state.drawSelected||state.drawLineMode==="delete"});
+    button(cmd,"Razveljavi","undo-stroke",{icon:"undo",disabled:!state.drawHistory.length&&!state.drawSelected&&!state.drawCircleArcClicks.length});
+    button(cmd,"Začni od začetka","clear-strokes",{disabled:!state.drawLines.length&&!state.drawCircleArcs.length});
+    button(cmd,"Preveri risbo","submit",{primary:true,icon:"check"});
+    if(state.drawResult)button(cmd,"Pokaži rešitev","answer");
+  }else button(cmd,"Nadaljuj risanje","mine",{primary:true,icon:"back"});
+}
+function stepControls(parent,axis){
+  const steps=axis?axisDemoSteps:getLessonSteps(state.lessonId),index=axis?state.axisStep:state.lessonStep;
+  button(parent,"Nazaj","prev",{disabled:index===0,icon:"back"});
+  const chapter=steps[index].chapter;
+  button(parent,(chapter?chapter+" · ":"Korak ")+(index+1)+" / "+steps.length,"steps",{title:"Izberi korak"});
+  button(parent,index<steps.length-1?"Naprej":axis?"Prvi kvader":route.mode==="first"?"Vodeni primeri":"Izberi drug primer","next",{primary:true,icon:"next"});
+  button(parent,stepTimer?"Premor":"Predvajaj","step-play",{on:!!stepTimer});
+  if(!axis)button(parent,"Ponovi korak","replay",{icon:"repeat"});
 }
 function controls(){
-  const m=route.mode,ref=$("refTools"),work=$("workTools"),cmd=$("commands");
-  [ref,work,cmd].forEach(v=>v.replaceChildren());
+  const m=route.mode,ref=$("refTools"),refCmd=$("refCommands"),work=$("workTools"),cmd=$("commands");
+  [ref,refCmd,work,cmd].forEach(v=>v.replaceChildren());
+  if(preparingPose())return;
   if(isDrawing()){drawControls();return}
   if(m==="axes"){
     if(state.axisMode==="demo"){
-      button(work,(state.axisStep+1)+" / "+axisDemoSteps.length,"steps");
-      button(work,axisTimer?"Ustavi":"Samodejno","axis-play");
-      button(work,"Od začetka","lesson-start");
-      button(cmd,"Nazaj","prev",{disabled:state.axisStep===0,icon:"back"});button(cmd,state.axisStep===4?"Vodeni primer":"Naprej","next",{primary:true,icon:"next"});
+      stepControls(work,true);
+      if(state.axisStep<axisDemoSteps.length-1)button(cmd,"Osi že imam","axis-skip",{title:"Nadaljuj s prvim kvadrom na pripravljeni mreži"});
+      button(optionsMenu(cmd),"Od začetka","lesson-start");
     }else{
-      button(cmd,"Nova naloga","axis-new");button(cmd,"Preveri","axis-check",{primary:true});
+      button(work,"Preveri","axis-check",{primary:true});button(work,"Nova naloga","axis-new");
+      button(cmd,"Prvi kvader","axis-skip",{icon:"next"});
     }
-  }else if(m==="learn"){
-    if(state.lessonId!=="circle")referenceControls(ref,lessonBody(state.lessonId),referencePrefs.learn);
-    const n=getLessonSteps(state.lessonId).length;
-    button(work,"Korak "+state.lessonStep+" / "+(n-1),"steps");
-    button(work,"Mreža","lesson-grid",{on:state.lessonStep===0||state.lessonGrid,disabled:state.lessonStep===0,icon:"grid"});
-    button(work,"Od začetka","lesson-start");
-    button(cmd,"Nazaj","prev",{icon:"back",disabled:!state.lessonStep});
-    button(cmd,"Ponovi korak","replay",{icon:"repeat",disabled:state.lessonStep===0});
-    button(cmd,state.lessonStep===n-1?"Vrste črt":"Naprej","next",{icon:"next",primary:true});
+  }else if(isLesson()){
+    if(state.lessonId!=="circle"){
+      referenceControls(ref,lessonBody(state.lessonId),referencePrefs.learn);
+      const shape=getLessonShape(state.lessonId);
+      if(paperFit(shape).length)paperButton(ref,shape);
+    }
+    stepControls(work,false);
+    button(cmd,"Mreža","lesson-grid",{on:state.lessonGrid,icon:"grid"});
+    const last=state.lessonStep===getLessonSteps(state.lessonId).length-1;
+    const more=optionsMenu(cmd);
+    if(state.lessonId!=="circle")button(last?cmd:more,"Preveri vidnost","lesson-quiz");
+    button(last?cmd:more,"Nariši ta primer","lesson-draw");
+    button(more,"Od začetka","lesson-start");
   }else if(m==="quiz"){
     button(work,"Vidni rob","edge-visible",{sample:"visible",disabled:edgeAnswered});
     button(work,"Skriti rob","edge-hidden",{sample:"hidden",disabled:edgeAnswered});
-    if(edgeAnswered)button(cmd,edgeQuestion===edgeQuestions.length-1?"Odpri naloge":"Naslednji rob","edge-next",{primary:true,icon:"next"});
+    if(edgeAnswered)button(work,edgeQuestion===edgeQuestions.length-1?"Nariši ta primer":"Naslednji rob","edge-next",{primary:true,icon:"next"});
+    button(cmd,"Vodeni primeri","intro-examples");
     if(edgeQuestion===edgeQuestions.length-1&&edgeAnswered)button(cmd,"Ponovi vajo","edge-repeat");
   }else if(isBuilding()){
     if(m==="assemble"){
       button(ref,"Dodatne mere","build-details",{on:buildCurrent.details,disabled:buildCurrent.solution});
       button(ref,"Skriti robovi","build-reference-hidden",{on:buildCurrent.refHidden,disabled:buildCurrent.solution});
       button(ref,buildCurrent.solution?"Predmet":"Rešitev po stolpcih","build-solution",{on:buildCurrent.solution});
-    }else{
-      button(ref,"Odpri predlogo","build-template");button(ref,"Skriti robovi","build-reference-hidden",{on:buildCurrent.refHidden});
-    }
-    button(work,"Dodaj","build-add",{on:buildCurrent.tool==="add",icon:"plus"});button(work,"Odstrani","build-remove",{on:buildCurrent.tool==="remove",icon:"minus"});
-    button(work,"Skriti robovi","build-hidden",{on:buildCurrent.hidden});
+    }else button(ref,"Skriti robovi","build-reference-hidden",{on:buildCurrent.refHidden});
+    button(work,"Dodaj","build-add",{on:buildCurrent.tool==="add",icon:"plus"});
+    button(work,"Odstrani","build-remove",{on:buildCurrent.tool==="remove",icon:"minus"});
+    const n=select(work,[0,1,2,3,4].map(i=>[i,"Plast "+(i+1)]),buildCurrent.layer,"layer","Plast za postavljanje kock");
+    n.onchange=()=>{buildCurrent.layer=Number(n.value);buildCurrent.cursor[2]=buildCurrent.layer;buildCurrent.cursorActive=true;buildHover=null;saveBuild();render();mainSvg.focus({preventScroll:true})};
     button(work,"Obrni levo","build-left",{icon:"rotate"});button(work,"Obrni desno","build-right");
-    {
-      const n=select(work,[0,1,2,3,4].map(i=>[i,"Plast "+(i+1)]),buildCurrent.layer,"layer","Plast za postavljanje kock");
-      n.onchange=()=>{buildCurrent.layer=Number(n.value);buildCurrent.cursor[2]=buildCurrent.layer;buildCurrent.cursorActive=true;buildHover=null;saveBuild();render();mainSvg.focus({preventScroll:true})};
-    }
     button(cmd,"Razveljavi","build-undo",{disabled:!buildCurrent.history.length,icon:"undo"});
-    button(cmd,"Od začetka","build-reset",{disabled:!buildCurrent.cubes.length});
+    button(cmd,"Začni od začetka","build-reset",{disabled:!buildCurrent.cubes.length});
     if(m==="assemble"){
       button(cmd,"Preveri telo","build-check",{primary:true});button(cmd,"Naslednji","build-next",{icon:"next"});
     }else button(cmd,"Riši to telo","use-cubes",{primary:true,disabled:!buildCurrent.cubes.length});
+    const more=optionsMenu(cmd);
+    button(more,"Skriti robovi","build-hidden",{on:buildCurrent.hidden});
+    if(m==="free"){
+      button(more,"Odpri predlogo","build-template");
+      button(more,"Poimenuj model","name-model",{icon:"edit"});
+    }
   }else if(m==="editor"){
     const valid=editorValid();
     button(ref,"Dodaj oglišče","edit-add",{on:editor.tool==="add",disabled:editor.closed});
@@ -3689,11 +4395,13 @@ function controls(){
     button(ref,"Izbriši","edit-delete",{on:editor.tool==="delete",disabled:!editor.points.length});
     if(!editor.closed)button(ref,"Skleni obris","edit-close",{disabled:editor.points.length<3});
     else button(ref,"Odpri obris","edit-open");
-    button(ref,"Večja mreža","edit-grow");button(ref,"Odpri primer","edit-example");
-    if(matchMedia("(max-width:760px)").matches)button(ref,"Predogled","editor-preview-mobile");
+    button(refCmd,"Razveljavi","edit-undo",{icon:"undo",disabled:!editor.history.length});
+    button(refCmd,"Nov naris","edit-reset",{disabled:!editor.points.length});
+    button(refCmd,"Nastavitve narisa","editor-settings",{icon:"edit",title:editor.title});
+    const more=optionsMenu(refCmd);
+    button(more,"Večja mreža","edit-grow");button(more,"Odpri primer","edit-example");
     button(work,"Kotirani naris","edit-plan",{on:editor.preview==="plan"});button(work,"Telo","edit-solid",{on:editor.preview==="solid"});
-    button(cmd,"Razveljavi","edit-undo",{icon:"undo",disabled:!editor.history.length});
-    button(cmd,"Nov naris","edit-reset",{disabled:!editor.points.length});
+    if(valid)paperButton(work,editedShape(editorExercise()));
     button(cmd,"Riši to telo","editor-orbit",{disabled:!valid});button(cmd,"Uporabi kot nalogo","editor-use",{primary:true,disabled:!valid});
   }
 }
@@ -3702,64 +4410,51 @@ function showStatus(){
   let text=message,type=messageType,step=false;
   if(!text){
     if(m==="axes"){
-      if(state.axisMode==="demo"){text=axisDemoSteps[state.axisStep].title;step=true}
+      if(state.axisMode==="demo"){text=axisDemoSteps[state.axisStep].desc;step=true}
       else text=state.axisMode==="choose"?"Izberi pravilno postavljene osi.":"Poveži vsako os z ustrezno razsežnostjo.";
-    }else if(m==="learn"){
-      text=getLessonSteps(state.lessonId)[state.lessonStep].title;step=true;
-    }else if(m==="quiz")text=edgeQuizMessage||"Odloči se, katera črta povezuje A in B.";
+    }else if(isLesson()){
+      text=getLessonSteps(state.lessonId)[state.lessonStep].desc;step=true;
+    }else if(m==="quiz")text=edgeQuizMessage||"Ali je rob med A in B viden ali skrit?";
     else if(isDrawing()){
-      if(state.drawView!=="mine"){text=resultText();type=state.drawResult?.ok?"good":"error"}
+      if(drawingReview)text=state.drawView==="pupil"&&drawingReview.some(s=>s.estimated)?
+        "Povleci za zasuk. Vijolične poteze imajo ocenjeno globino.":"Povleci risbo za ogled z druge strani.";
+      else if(state.drawResult&&!state.drawSelected&&!state.drawCircleArcClicks.length){text=resultText();type=state.drawResult?.ok?"good":"error"}
       else if(currentDraw().kind==="circle")text=state.drawLineMode==="arc"?["Izberi središče šestila.","Izberi prvo krajišče loka.","Izberi drugo krajišče loka."][state.drawCircleArcClicks.length]:"S povezanimi točkami sestavi romb in pomožne premice.";
-      else if(state.drawSelected)text=state.drawLineMode==="delete"?"Izberi drugo krajišče črte za brisanje.":"Izberi naslednje oglišče. Za novo potezo izberi Končaj potezo.";
+      else if(state.drawSelected)text=state.drawLineMode==="delete"?"Izberi drugo krajišče črte za brisanje.":"Izberi naslednje oglišče ali končaj potezo.";
       else if(state.depthHelp&&state.profileHelp)text="V smeri osi y odmeri "+currentDraw().depthMm/PROFILE_GRID_MM+" × "+PROFILE_GRID_MM+" mm globine.";
-      else if(state.profileHelp)text="Začetni obris nariši v ravnini x–z.";
+      else if(state.profileHelp||m==="profile"&&!state.drawLines.length)text=profileStartHint(currentDraw());
       else{
         text=currentDraw().visibleOnly?"Nariši vidne robove.":"Nariši vidne in skrite robove.";
-        if(state.drawLines.length)text+=" Izberi začetek nove poteze.";
+        if(state.drawLines.length)text="Izberi začetek nove poteze.";
       }
-    }else if(isBuilding())text=matchMedia("(pointer: coarse)").matches?"Izberi Dodaj ali Odstrani in se dotakni polja ali kocke.":"WASD premik · Q/E plast · preslednica ali levi klik doda · desni klik odstrani.";
+    }else if(isBuilding())text=buildCurrent.tool==="remove"?"Izberi kocko za odstranitev.":"Izberi polje ali ploskev za novo kocko.";
     else if(m==="editor"){
       const issue=profileProblem(editor.points,editor.closed);
       if(issue){text=(editor.closed?"Obris je sklenjen. ":"")+issue.msg;type="error"}
       else if(editor.selected!==null)text="Izberi novo mesto oglišča.";
       else if(editor.closed)text=editor.preview==="plan"?"Kotirno črto lahko odmakneš z vlečenjem.":"Obris je sklenjen. Iz njega lahko pripraviš nalogo.";
       else if(editor.points.length>1){
-        const n=editor.points.length,L=len2(sub2(editor.points[n-1],editor.points[n-2]));text="Zadnji rob "+Math.round(L)+" mm. Za sklenitev izberi A.";
-      }else text=editor.points.length?"Izberi naslednje oglišče.":"Na mreži izberi prvo oglišče A.";
+        text="Za sklenitev izberi prvo oglišče.";
+      }else text=editor.points.length?"Izberi naslednje oglišče.":"Na mreži izberi prvo oglišče.";
     }
   }
   status.textContent=text;status.className=step?"step":type||"";
 }
 function renderLearning(){
   const m=route.mode;clear(mainSvg);clear(refSvg);
-  if(m==="quiz"){
-    const q=edgeQuestions[edgeQuestion],shape=edgeQuizShape;
-    const {w,h}=viewport(mainSvg);if(w>2&&h>2){
-      const fit=solidFit(shape,w,h,.18),key=projectedEdgeKey3(q.a,q.b);
-      paintFaces(mainSvg,shape,fit);
-      const edges=projectedDrawing(shape),grid=paintCubeDivisions(mainSvg,shape,fit);
-      maskGuides(mainSvg,grid,edges.filter(s=>s.key===key||s.expectedLineMode==="hidden"),fit);
-      for(const s of edges)if(s.key!==key)technicalEdge(mainSvg,s,fit,s.expectedLineMode,"edge");
-      if(edgeAnswered)technicalEdge(mainSvg,q,fit,q.kind,"current-line");
-      markPoint(mainSvg,q.a,fit,"A");markPoint(mainSvg,q.b,fit,"B");
-    }
-    const size=viewport(refSvg);
-    if(size.w>2){
-      const f=Math.min(unitFont(),size.w/9),g=el("g",{},refSvg);
-      ["Poglej oglišči","A in B.","Ali je rob viden","ali skrit?"].forEach((t,i)=>{
-        const n=text2(g,size.w*.1,size.h*.5+f*(i-1.25)*1.2,t,"question","start");n.style.fontSize=f+"px";
-      });
-    }return;
-  }
+  if(m==="intro")return;
+  if(m==="examples"){renderLibrary();return}
+  if(m==="quiz"){showQuiz();return}
   if(m==="axes"){
     state.axisMode=route.id;
-    if(state.axisMode==="demo"){svgBox(mainSvg,960,595,20,57);renderAxisDemo()}
+    if(state.axisMode==="demo")renderAxisDemo();
     else{
       const {w,h}=viewport(mainSvg);
       if(w>3&&h>3)(state.axisMode==="choose"?axisExerciseChoice:axisExerciseMap)(w,h);
     }
     for(const node of mainSvg.querySelectorAll("[data-choice],[data-map-axis]")){
       node.setAttribute("tabindex",0);node.setAttribute("role","button");
+      node.setAttribute("aria-pressed",node.hasAttribute("data-choice")?state.axisChoice===Number(node.dataset.choice):state.axisMap[node.dataset.mapAxis]===node.dataset.mapChoice);
       node.setAttribute("aria-label",node.hasAttribute("data-choice")?"Možnost "+(Number(node.dataset.choice)+1):node.dataset.mapAxis+" "+node.dataset.mapChoice);
     }
   }else{
@@ -3768,23 +4463,21 @@ function renderLearning(){
     else constructionLesson(state.lessonId);
   }
   const factor=mainSvg.getScreenCTM()?.a;
-  if(factor>0){
-    const fullSize=m==="learn"||state.axisMode==="demo";
+  if(factor>0&&m!=="axes"){
+    const fullSize=isLesson();
     mainSvg.style.setProperty("--guide-label",(fullSize?unitFont()/factor:26)+"px");
   }
   const {w,h}=viewport(refSvg);if(w<3||h<3)return;
-  if(m==="learn"&&state.lessonId==="circle"){
+  if(isLesson()&&state.lessonId==="circle"){
     svgBox(refSvg,530,390,235,146);
     drawCircleConstruction(refSvg,17,{origin:[500,220],scale:67,preview:true});
   }else{
-    if(m==="learn")paintMeasuredReference(lessonBody(state.lessonId),referencePrefs.learn,w,h);
-    else{
-      const shape=getBase(bodies.get("lesson-cuboid"));
-      paintBody(refSvg,shape,solidFit(shape,w,h,.13),{showCells:true});
-    }
+    if(isLesson())paintMeasuredReference(lessonBody(state.lessonId),referencePrefs.learn,w,h);
+    else paintAxisReference(w,h);
   }
 }
 function renderSurfaces(){
+  if(preparingPose())return;
   if(isDrawing()){renderDrawReference();renderDrawingWork()}
   else if(isBuilding()){renderBuildReference();renderBuildWork()}
   else if(route.mode==="editor"){renderEditorGrid();renderEditorPreview()}
@@ -3792,9 +4485,19 @@ function renderSurfaces(){
 }
 function render(){
   const active=document.activeElement?.dataset?.action,owner=document.activeElement?.parentElement;
-  app.dataset.mode=route.mode;app.classList.toggle("ref-open",refExpanded);
-  updateNav();updateHeaders();controls();showStatus();renderSurfaces();
-  if(active&&owner?.isConnected)Array.from(owner.querySelectorAll("button")).find(b=>b.dataset.action===active&&!b.disabled)?.focus({preventScroll:true});
+  app.dataset.mode=route.mode;app.classList.toggle("ref-open",refExpanded);app.classList.toggle("work-open",workExpanded);
+  $("introPanel").hidden=route.mode!=="intro";$("libraryPanel").hidden=route.mode!=="examples";
+  const preparing=preparingPose();app.classList.toggle("preparing",preparing);
+  $("posePanel").hidden=!preparing;$("reference").hidden=preparing;$("work").hidden=preparing;
+  updateNav();
+  if(preparing){
+    clear(mainSvg);clear(refSvg);strokeLayers=null;currentFit=null;
+    controls();renderPoseSetup();
+  }else{updateHeaders();controls();showStatus();renderSurfaces()}
+  if(active&&owner){
+    const previous=Array.from(app.querySelectorAll("button")).find(b=>b.dataset.action===active&&!b.disabled&&b.getClientRects().length);
+    previous?.focus({preventScroll:true});
+  }
 }
 
 
@@ -3819,10 +4522,17 @@ function validCubes(cubes){
 }
 function validateDefinition(def){
   if(!def||typeof def.title!=="string"||!def.title.trim()||def.title.length>80)throw Error("Naloga potrebuje ime z največ 80 znaki.");
-  const title=def.title.trim();
+  const title=def.title.trim(),finish=def.smooth===true?{smooth:true}:{};
+  if(def.kind==="prism"){
+    if(!CUT_PLANES.includes(def.plane)||!validDepth(def.thicknessMm)||def.thicknessMm>50||
+      !Array.isArray(def.outline)||def.outline.length>100||def.outline.some(p=>!safePt(p,2)||p.some(n=>n<0||n>50)))throw Error("Mere poševne prizme niso veljavne.");
+    const issue=profileProblem(def.outline);
+    if(issue)throw Error(issue.msg);
+    return {kind:"prism",title,...finish,plane:def.plane,outline:normalizeProfile(def.outline),thicknessMm:def.thicknessMm};
+  }
   if(def.kind==="cubes"){
     if(!validCubes(def.cubes)||!def.cubes.length)throw Error("Razporeditev kock ni veljavna.");
-    return {kind:"cubes",title,cubes:copy(def.cubes).sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2])};
+    return {kind:"cubes",title,...finish,cubes:copy(def.cubes).sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2])};
   }
   if(def.kind!=="profile"||!Array.isArray(def.profile)||def.profile.length>256||def.profile.some(p=>!safePt(p,2)||p.some(v=>Math.abs(v)>2000)))throw Error("Koordinate narisa niso veljavne.");
   const issue=profileProblem(def.profile);
@@ -3847,13 +4557,14 @@ function loadDefinitions(){
   if(Array.isArray(defs))for(const def of defs){try{registerDefinition(def,false)}catch{/* Skip only this damaged definition. */}}
 }
 function exerciseVersion(ex){
-  return geometryKey(ex.profile?[ex.profile,ex.depthMm,!!ex.visibleOnly]:ex.heights||ex.cubes||ex.model?.cells||["four-centre",40]);
+  return geometryKey(ex.kind==="prism"?[ex.plane,ex.outline,ex.thicknessMm]:ex.profile?[ex.profile,ex.depthMm,!!ex.visibleOnly]:ex.heights||ex.cubes||ex.model?.cells||["four-centre",40]);
 }
 function persistAttempt(){
   if(!isDrawing()||!currentAttemptKey)return;
   const value={version:1,lines:state.drawLines,arcs:state.drawCircleArcs,history:state.drawHistory,
-    pen:state.drawLineMode,grid:state.drawGridMode,view:state.drawView,submitted:!!state.drawResult};
+    pen:state.drawLineMode,grid:state.drawGridMode,submitted:!!state.drawResult};
   saveValue(currentAttemptKey,value);
+  if(originalById.has(route.id)&&(value.lines.length||value.history.length||value.submitted))archivedDrafts.add(route.mode+"/"+route.id);
 }
 function validStrokes(lines,arcs,circle){
   const IDs=["A","B","C","D","L","R","T1","T2","T3","T4"];
@@ -3872,7 +4583,6 @@ function restoreAttempt(){
   if(["full","points","none"].includes(d.grid))state.drawGridMode=d.grid;
   if(d.submitted){
     state.drawResult=circle?drawCheckCircle():drawCheckModel();
-    state.drawView=(circle?["mine","answer"]:["mine","answer","solid"]).includes(d.view)?d.view:"mine";
   }
 }
 function saveBuild(){if(buildKey&&buildCurrent)saveValue(buildKey,buildCurrent)}
@@ -3900,46 +4610,69 @@ function restoreEditor(){
   editor.cols=Math.max(12,Math.max(0,...e.points.map(p=>p[0]))/10,clamp(Number(e.cols)||12,12,200));
   editor.rows=Math.max(9,Math.max(0,...e.points.map(p=>p[1]))/10,clamp(Number(e.rows)||9,9,200));
 }
-function canonical(m,id,pose){
-  return "#/"+[areaOf(m),m,id, m==="orbit"?String(pose):""].filter(s=>s!=="").map(encodeURIComponent).join("/");
+function canonical(m,id,pose,depthMm,fixedPose=false){
+  const variant=m==="orbit"?pose:m==="profile"?depthMm:null;
+  return "#/"+[areaOf(m),m,id,variant,m==="orbit"&&fixedPose?"naloga":null].filter(s=>s!==""&&s!=null).map(encodeURIComponent).join("/");
 }
 function parseRoute(){
   try{
     const bits=location.hash.replace(/^#\/?/,"").split("/").map(decodeURIComponent);
-    if(bits[0]&&areas[bits[0]]?.includes(bits[1]))return {mode:bits[1],id:bits[2]||"",pose:Number(bits[3]||0)};
+    if(bits[0]&&areas[bits[0]]?.includes(bits[1]))return {mode:bits[1],id:bits[2]||"",pose:bits[1]==="orbit"&&bits[3]?Number(bits[3]):null,fixedPose:bits[1]==="orbit"&&bits[4]==="naloga",depthMm:bits[1]==="profile"&&bits[3]?Number(bits[3]):null};
   }catch{/* Start at the first activity when the hash cannot be decoded. */}
-  return {mode:"axes",id:"demo",pose:0};
+  return {mode:"intro",id:"",pose:0};
 }
 const poseHistory=loadValue("poses");
 const lastPoses=poseHistory&&typeof poseHistory==="object"&&!Array.isArray(poseHistory)?poseHistory:{};
-function navigate(m,id=null,pose=null,fromURL=false){
-  if(!areaOf(m))m="axes";
-  const items=choices(m);id=id??lastItem[m]??defaults(m);
+function navigate(m,id=null,pose=null,fromURL=false,requestedDepth=null,keepProfileView=false,fixedPose=false){
+  if(!areaOf(m))m="intro";
+  id=id??lastItem[m]??defaults(m);const items=choices(m,id);
+  if(!id&&items.length)id=defaults(m);
   const invalid=items.length&&!items.some(item=>item[0]===id);
   if(invalid)id=defaults(m);
   if(!items.length)id="";
-  if(m==="orbit"&&pose===null)pose=lastPoses[id]??0;
+  if(m==="orbit"&&pose===null)pose=lastPoses[id]??startingPose(id);
   if(m!=="orbit"||!Number.isInteger(pose)||pose<0||pose>=poses.length)pose=0;
   if(started){
     if(isDrawing())persistAttempt();if(isBuilding())saveBuild();
   }
-  if(referencePrefs[m]&&(m!==route.mode||route.id!==id))referencePrefs[m].slope=0;
-  if(m!=="orbit"||route.mode!==m||route.id!==id)camera.cells=true;
-  clearInterval(axisTimer);axisTimer=null;cancelGestures();
-  buildVerdict=null;
-  Object.assign(route,{mode:m,id,pose});state.module=m;started=true;currentAttemptKey="";buildKey="";
-  if(m==="orbit"&&lastPoses[id]!==pose){lastPoses[id]=pose;saveValue("poses",lastPoses)}
+  const profile=m==="profile"?profiles.get(id):null;
+  const depth=profile?(requestedDepth??(!fromURL?loadValue("depth/"+id):null)??profile.depthMm):null;
+  const invalidDepth=profile&&depth!==profile.depthMm&&!availableDepths(profile).includes(depth);
+  const depthMm=invalidDepth?profile.depthMm:depth;
+  const sameProfile=keepProfileView&&started&&m==="profile"&&m===route.mode&&id===route.id&&depthMm!==route.depthMm;
+  const help=state.profileHelp,depthHelp=state.depthHelp,edge=state.helpEdge;
+  const prefs=referencePrefs[isLesson(m)?"learn":m];
+  if(prefs&&(m!==route.mode||route.id!==id))prefs.slope=0;
+  camera.cells=true;
+  if(m==="copy"&&(m!==route.mode||route.id!==id))referencePrefs.copy.cells=true;
+  stopPlay();pauseIntro();stopReplay();cancelGestures();
+  buildVerdict=null;drawingReview=null;
+  proposedPose=pose;$("allowLargePaper").checked=false;
+  Object.assign(route,{mode:m,id,pose,depthMm,poseConfirmed:false,fixedPose:m==="orbit"&&fixedPose&&!invalid});state.module=m;started=true;currentAttemptKey="";buildKey="";
   lastMode[areaOf(m)]=m;lastItem[m]=id;message=invalid?"Izbrana naloga ni shranjena na tej napravi. Lastno nalogo odpri iz datoteke.":"";
-  messageType=invalid?"error":"";refExpanded=m==="editor"&&matchMedia("(max-width:760px)").matches;camera.yaw=camera.tilt=0;camera.dimensions=false;
-  if(m==="learn"){state.lessonId=id;state.lessonStep=0}
-  if(m==="axes")state.axisMode=id;
-  if(isDrawing())restoreAttempt();if(isBuilding())restoreBuild();
-  const hash=canonical(m,id,pose);
+  if(invalidDepth)message="Ta globina ni na voljo. Prikazana je osnovna globina naloge.";
+  messageType=invalid||invalidDepth?"error":"";
+  if(!sameProfile){workExpanded=false;refExpanded=m==="editor"&&matchMedia("(max-width:760px)").matches}
+  camera.yaw=camera.tilt=solutionCamera.yaw=solutionCamera.tilt=0;camera.dimensions=false;
+  if(isLesson(m)){state.lessonId=m==="first"?"starter":id;state.lessonStep=0;state.lessonGrid=true}
+  if(m==="axes"){state.axisMode=id;state.axisStep=0;state.axisChoice=null;state.axisMap={x:null,y:null,z:null}}
+  if(m==="quiz"){state.lessonId=id;edgeQuestions=quizFor(id);edgeQuestion=0;edgeAnswered=false;edgeQuizMessage=""}
+  if(preparingPose())resetDrawing();else if(isDrawing())restoreAttempt();
+  if(isBuilding())restoreBuild();
+  if(profile){
+    saveValue("depth/"+id,depthMm);
+    if(sameProfile){
+      state.profileHelp=help;state.depthHelp=depthHelp;state.helpEdge=edge;
+    }
+  }
+  const hash=canonical(m,id,pose,depthMm,route.fixedPose);
   if(location.hash!==hash){
     try{history[fromURL?"replaceState":"pushState"](null,"",hash)}
     catch{location.hash=hash}
   }
-  closeDialog();render();
+  closeDialog();
+  if((isLesson(m)||m==="axes"&&id==="demo")&&!reduceMotion.matches&&!document.hidden)startStepPlayback();
+  render();if(m==="intro")openIntro();
 }
 function exerciseFile(){
   if(route.mode==="editor"){
@@ -3950,31 +4683,111 @@ function exerciseFile(){
     if(!buildCurrent.cubes.length)throw Error("Najprej dodaj kocko.");
     return {schema:1,format:"tehnika8-izometrija",mode:"orbit",pose:0,definition:validateDefinition({title:buildCurrent.name,kind:"cubes",cubes:buildCurrent.cubes})};
   }
-  const result={schema:1,format:"tehnika8-izometrija",...route};
+  const result={schema:1,format:"tehnika8-izometrija",mode:route.mode,id:route.id,pose:preparingPose()?proposedPose:route.pose};
+  if(route.mode==="orbit")result.fixedPose=true;
+  if(route.mode==="profile")result.depthMm=route.depthMm;
   if(customBodies.has(route.id))result.definition=validateDefinition(customBodies.get(route.id));
   return result;
 }
+// Reconstruct an extruded outline from the same full and triangular cells as the print.
+function cutPrismDefinition(cells,title){
+  const plane=cells.find(c=>c.type==="cut").cutPlane;
+  const {u,v,w}=cutPlaneAxes(plane);
+  const slices=new Map();
+  const unsupported=()=>Error("Za poševno telo izberi prizmo z enakim sklenjenim prerezom po celotni debelini.");
+  for(const cell of cells){
+    if(cell.type==="cut"&&cell.cutPlane!==plane)throw unsupported();
+    const xyz=[cell.x,cell.y,cell.z],layer=xyz[w];
+    if(!slices.has(layer))slices.set(layer,new Map());
+    slices.get(layer).set([xyz[u],xyz[v]].join(","),cell.type==="cut"?cell.cutTri:"full");
+  }
+  const layers=[...slices.keys()].sort((a,b)=>a-b),first=slices.get(layers[0]);
+  for(const [i,layer] of layers.entries()){
+    const slice=slices.get(layer);
+    if(layer!==layers[0]+i||slice.size!==first.size||[...first].some(([key,type])=>slice.get(key)!==type))throw unsupported();
+  }
+  const boundary=new Map();
+  for(const [origin,type] of first){
+    const [x,y]=origin.split(",").map(Number);
+    const polygon=type==="full"?[[0,0],[1,0],[1,1],[0,1]]:CUT_TRI_2D[type];
+    const ring=polygon.map(([a,b])=>[x+a,y+b]);
+    if(orientation(ring[0],ring[1],ring[2])<0)ring.reverse();
+    ring.forEach((a,i)=>{
+      const b=ring[(i+1)%ring.length];
+      if(!boundary.delete(b+"|"+a))boundary.set(a+"|"+b,[a,b]);
+    });
+  }
+  const next=new Map();
+  for(const [a,b] of boundary.values()){
+    if(next.has(a.join(",")))throw unsupported();
+    next.set(a.join(","),b);
+  }
+  const start=boundary.values().next().value[0],outline=[];
+  let p=start;
+  do{
+    outline.push(p);
+    const key=p.join(",");
+    p=next.get(key);next.delete(key);
+    if(!p)throw unsupported();
+  }while(p.join(",")!==start.join(","));
+  if(next.size)throw unsupported();
+  const corners=outline.filter((p,i)=>orientation(outline[(i+outline.length-1)%outline.length],p,outline[(i+1)%outline.length])!==0);
+  return {kind:"prism",title,plane,outline:normalizeProfile(corners.map(p=>p.map(n=>n*10))),thicknessMm:layers.length*10};
+}
+function importedPrismShape(ex){
+  // The front-view builder measures x from the right-hand edge of the drawing.
+  const mirrored=normalizeProfile(ex.outline.map(([x,y])=>[-x,y]));
+  const base=buildProfileShape({profile:mirrored,depthMm:ex.thicknessMm});
+  // Rotate the extrusion to its recorded plane and return it to the positive octant.
+  const rows=ex.plane==="xy"?[[1,0,0],[0,0,1],[0,-1,0]]:
+    ex.plane==="yz"?[[0,-1,0],[1,0,0],[0,0,1]]:identity3();
+  const shape=transformedShape(base,rows);
+  shape.anchor=pickAnchor(shape);
+  return shape;
+}
+function portableDefinition(data){
+  const smooth=data.surface==="smooth",step=smooth?data.drawingCellSizeMm:data.didactic?.drawingCellSizeMm;
+  if(!Array.isArray(data.cells)||!data.cells.length||data.cells.length>125||data.cellSizeMm!==5||step!==10||!validateModel(data).ok)
+    throw Error("Izberi model s korakom 5 mm na odtisu in 10 mm na risbi.");
+  const points=data.cells.map(({x,y,z})=>[x,y,z]),origin=boundsOf(points).min;
+  const cubes=points.map(p=>sub(p,origin));
+  if(!validCubes(cubes))throw Error("Model presega prostor petih učnih kock na os.");
+  const title=smooth?data.modelName:[data.didactic.printCode,data.modelName].filter(Boolean).join(" · ");
+  const def=data.cells.some(c=>c.type==="cut")?cutPrismDefinition(data.cells,title):{title,kind:"cubes",cubes};
+  if(smooth)def.smooth=true;
+  return validateDefinition(def);
+}
 function importExercise(data){
+  if(data?.format==="tehnikamodel"){
+    const def=portableDefinition(data);
+    const id=(def.smooth&&smoothIds.get(JSON.stringify(def)))||registerDefinition(def);
+    navigate("orbit",id,lastPoses[id]??filePose(data.initialView));return id;
+  }
   if(!data||data.schema!==1||data.format!=="tehnika8-izometrija"||!areaOf(data.mode))throw Error("Izberi datoteko naloge za izometrično projekcijo.");
   if(!Number.isInteger(data.pose)||data.pose<0||data.pose>=poses.length)throw Error("Izbrana lega ni veljavna.");
-  let id=data.id;
+  let id=data.id||(data.mode==="quiz"?"starter":""),def=null;
   if(data.definition){
-    const def=validateDefinition(data.definition);
+    def=validateDefinition(data.definition);
     if(!["profile","orbit"].includes(data.mode)||(data.mode==="profile"&&def.kind!=="profile"))throw Error("Vrsta naloge ne ustreza telesu.");
-    id=registerDefinition(def);
   }else{
-    const items=choices(data.mode);
+    const items=choices(data.mode,id);
     if(customBodies.has(id)||items.length&&!items.some(row=>row[0]===id))throw Error("Predloga za to nalogo manjka.");
   }
-  navigate(data.mode,id,data.pose);return id;
+  const profile=data.mode==="profile"?(def||profiles.get(id)):null;
+  const depth=profile?(data.depthMm===undefined?profile.depthMm:data.depthMm):null;
+  if(profile&&depth!==profile.depthMm&&!availableDepths(profile).includes(depth))throw Error("Globina ni na voljo za ta naris.");
+  if(def)id=registerDefinition(def);
+  navigate(data.mode,id,data.pose,false,depth,false,data.fixedPose===true);return id;
 }
 function homeworkDialog(){
   const body=openDialog("Domača naloga"),isCustom=customBodies.has(route.id)||route.mode==="editor"||route.mode==="free";
   if(!isCustom){
-    body.append(htmlEl("p",{},"Povezava odpre izbrano dejavnost, predmet in lego. Pri pouku jo lahko deliš z učenci."));
+    body.append(htmlEl("p",{},"Povezava odpre izbrano dejavnost z merami in lego predmeta. Pri pouku jo lahko deliš z učenci."));
     if(location.protocol==="file:")body.append(htmlEl("p",{},"Datoteka je odprta lokalno. Za drug računalnik prenesi nalogo in jo odpri v isti aplikaciji."));
     else{
-      const url=htmlEl("input",{type:"text",readonly:"","aria-label":"Povezava do naloge"});url.value=location.href;body.append(url);
+      const url=htmlEl("input",{type:"text",readonly:"","aria-label":"Povezava do naloge"});const link=new URL(location.href);
+      if(route.mode==="orbit")link.hash=canonical("orbit",route.id,preparingPose()?proposedPose:route.pose,null,true);
+      url.value=link.href;body.append(url);
       const b=button(body,"Kopiraj povezavo","",{icon:"share"});
       b.onclick=async()=>{try{await navigator.clipboard.writeText(url.value);b.textContent="Povezava je kopirana"}catch{url.select();url.focus()}};
     }
@@ -3983,11 +4796,11 @@ function homeworkDialog(){
   const save=button(body,"Prenesi nalogo","",{primary:true});
   save.onclick=()=>{try{
     const data=exerciseFile(),url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));
-    const a=htmlEl("a",{href:url,download:(data.definition?.title||route.id||"Izometrija").replace(/[^\p{L}\d -]/gu,"")+" - naloga.json"});
+    const a=htmlEl("a",{href:url,download:(data.definition?.title||(route.mode==="orbit"?currentDraw().title:route.id)||"Izometrija").replace(/[^\p{L}\d -]/gu,"")+" - naloga.json"});
     body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);err.textContent="Naloga je pripravljena za prenos.";
   }catch(e){err.textContent=e.message}};
-  const input=htmlEl("input",{type:"file",accept:".json,application/json",hidden:"","aria-label":"Datoteka naloge"});
-  const open=button(body,"Odpri nalogo iz datoteke","");open.onclick=()=>input.click();
+  const input=htmlEl("input",{type:"file",accept:".tehnikamodel,.json,application/json",hidden:"","aria-label":"Datoteka naloge"});
+  const open=button(body,"Odpri nalogo ali .tehnikamodel","");open.onclick=()=>input.click();
   input.onchange=async()=>{try{const f=input.files[0];if(!f)return;importExercise(JSON.parse(await f.text()))}catch(e){err.textContent="Datoteke ni bilo mogoče odpreti. "+e.message;input.value=""}};
   body.append(input,err);
   body.append(htmlEl("p",{},storageWarning?"Lokalno shranjevanje ni na voljo. Risba je shranjena v tej seji.":"Risba se shranjuje v tem brskalniku. Prenesena naloga vsebuje predlogo brez učenčevih potez."));
@@ -4001,64 +4814,134 @@ function helpDialog(){
   let lines;
   if(isDrawing()){
     lines=["Na mreži izberi začetno oglišče in nato po vrsti označi naslednja oglišča. Vsak razmik na osi meri 10 mm.",
-      "Vidni rob nariši s polno, skritega s črtkano črto. Če želiš spremeniti vrsto roba, z drugim orodjem poveži isti krajišči. Obris skleneš z izbiro začetka. Odprto potezo končaš z Esc, s ponovnim dotikom zadnje točke ali z gumbom Končaj potezo. Razveljavi odstrani zadnji rob.",
-      "Z gumbom Preveri risbo prikažeš celotno rešitev v rdeči barvi. Z gumbom Moja risba se vrneš k svoji risbi."];
-    if(m==="profile")lines.unshift("Prenesi kote narisa v ravnino x–z ob oseh. Od tam odmeri globino v pozitivni smeri osi y.");
-    if(m==="orbit")lines.unshift("Telo obrni z vlečenjem. Riši v tej legi predlaga najbližjo izometrično lego. Pred potrditvijo lahko spremeniš spodnjo in sprednjo stran. Poznejši ogled okrog telesa ohrani izbrano lego.");
+      "Vidni rob nariši s polno, skritega s črtkano črto. Če želiš spremeniti vrsto roba, izberi drugo orodje in poveži krajišči dela, ki ga želiš spremeniti. Obris skleneš z izbiro začetka. Odprto potezo končaš z Esc, s ponovnim dotikom zadnje točke ali z gumbom Končaj potezo. Razveljavi povrne stanje pred zadnjo potezo.",
+      "Preveri risbo oceni tvoje poteze. Popraviš jih lahko takoj. Za primerjavo izberi Pokaži rešitev. Z vlečenjem zavrti črtno risbo in pri isti legi preklopi na Moja risba. Z ukazom Nadaljuj risanje se vrneš na mrežo."];
+    if(m==="profile")lines.unshift(profileStartHint(currentDraw())+" O je izhodišče osi, A pa označeno oglišče. Nariši vodoravne in navpične robove. S pomožnimi črtami določi manjkajoča oglišča in poveži krajišči vsake poševnine. Nato prenesi oglišča v smeri osi y in določi vidnost robov.");
+    if(m==="orbit"){
+      if(preparingPose())lines=[route.fixedPose?"Oglej si določeni naris in potrdi lego z gumbom v sliki.":"Izberi sličico za naris. Z gumbi ob narisu lahko telo obrneš tudi na glavo. Ko je postavitev prava, v sliki pritisni »Riši v tej legi«."];
+      else lines.unshift("Predmet lahko med risanjem obračaš za ogled. Z ukazom »Vrni v lego naloge« znova vidiš potrjeno postavitev.");
+    }
     if(currentDraw().kind==="circle")lines=["Iz označenih točk sestavi romb in pomožne premice. Za vsak lok izberi središče šestila in obe krajišči. Pri brisanju izberi krajišči loka ali črte."];
   }else if(isBuilding()){
-    lines=["Z miško pokaži na talno polje ali na ploskev kocke. Levi klik doda kocko, desni klik izbriše zadeto kocko. Na zaslonu na dotik izberi Dodaj ali Odstrani in se dotakni predmeta.",
-      "A premakne kazalec levo navzdol, W levo navzgor v globino. D in S ga premakneta nazaj po istih smereh. Q dvigne kazalec za plast, E ga spusti. S preslednico postaviš eno kocko.",
+    lines=["Izberi Dodaj ali Odstrani, nato klikni oziroma se dotakni polja ali ploskve. Desni klik je bližnjica za odstranitev.",
+      "A premakne kazalec levo navzdol, W levo navzgor v globino. D in S ga premakneta nazaj po istih smereh. Q dvigne kazalec za plast, E ga spusti. S preslednico uporabiš izbrano orodje.",
       m==="free"?"Pri prosti gradnji lahko dodaš previs. Z možnostjo Odpri predlogo dobiš svojo kopijo telesa.":"Kocka potrebuje oporo. S stolpca odstranjuj kocke od zgoraj navzdol. Predmet lahko sestaviš kjer koli na podlagi."];
   }else if(m==="editor"){
-    lines=["Izberi oglišča obrisa po vrsti. Prvo nosi oznako A. Ob ponovni izbiri A se obris sklene. Mreža in vse dolžine robov so v korakih po 10 mm.",
+    lines=["Izberi oglišča obrisa po vrsti. Prvo nosi številko 1. Ko ga ponovno izbereš, se obris sklene. Mreža ima razmik 10 mm. Krajišči poševnine poišči z vodoravnimi in navpičnimi odmiki, nato ju poveži.",
       "Orodje Premakni deluje z vlečenjem ali z izbiro oglišča in novega mesta. Kotirno črto premakneš v predogledu Kotirani naris. Ime naloge, globino in zahtevo za skrite robove spremeniš v nastavitvah narisa."];
-  }else if(m==="learn"){lines=[getLessonSteps(state.lessonId)[state.lessonStep].desc,"Korake izbiraš z Nazaj in Naprej. Števec odpre seznam vseh korakov."]}else if(m==="axes"){
+  }else if(m==="intro"){lines=["Isti kvader si oglej od spredaj, od zgoraj in v izometriji. Pogled lahko ustaviš ali izbereš sam. Nato izberi osi ali vodene primere."]}
+  else if(m==="examples"){lines=["Izberi predmet. Pod konstrukcijo lahko nadaljuješ, ponoviš korak ali odpreš seznam korakov."]}
+  else if(isLesson()){lines=[getLessonSteps(state.lessonId)[state.lessonStep].desc,"Korake izbiraš z Nazaj in Naprej. Števec odpre seznam vseh korakov."]}else if(m==="axes"){
     lines=[state.axisMode==="demo"?axisDemoSteps[state.axisStep].desc:state.axisMode==="choose"?"Poišči navpično os z in obe osi pod kotom 30° glede na vodoravnico.":"Za vsako os izberi ime razsežnosti in preveri povezave."];
-  }else lines=["Oglej si lego oglišč A in B na kvadru. Izberi vrsto črte za rob, ki ju povezuje."];
+  }else lines=["Oglej si krajišči označenega dela roba. Izberi vrsto črte za rob, ki ju povezuje."];
   lines.forEach(t=>body.append(htmlEl("p",{},t)));
 }
 function stepsDialog(){
   const isAxis=route.mode==="axes",steps=isAxis?axisDemoSteps:getLessonSteps(state.lessonId),index=isAxis?state.axisStep:state.lessonStep;
   const body=openDialog("Koraki risanja"),nav=htmlEl("nav",{class:"steps-list","aria-label":"Izberi korak"});body.append(nav);
   steps.forEach((s,i)=>{
-    const b=button(nav,(isAxis?i+1:i)+". "+s.title,"",{on:i===index});b.onclick=()=>{closeDialog();goStep(i)};
+    const b=button(nav,(i+1)+". "+s.title,"",{on:i===index});b.onclick=()=>{closeDialog();goStep(i)};
   });
   nav.children[index]?.scrollIntoView({block:"nearest"});
 }
-function stopPlay(){clearInterval(axisTimer);axisTimer=null}
+function stopPlay(){clearInterval(stepTimer);stepTimer=null}
+function startStepPlayback(){
+  stopPlay();
+  const axis=route.mode==="axes",steps=axis?axisDemoSteps:getLessonSteps(state.lessonId);
+  const index=()=>axis?state.axisStep:state.lessonStep;
+  if(index()===steps.length-1)goStep(0);
+  stepTimer=setInterval(()=>{
+    const next=index()+1;
+    if(next>=steps.length-1)stopPlay();
+    goStep(Math.min(next,steps.length-1));
+  },6000);
+}
 function goStep(i){
   const isAxis=route.mode==="axes",steps=isAxis?axisDemoSteps:getLessonSteps(state.lessonId);
-  if(i>=steps.length){navigate(isAxis?"learn":"quiz");return}
+  stopReplay();
+  if(i>=steps.length){navigate(isAxis?"first":"examples");return}
   const n=clamp(i,0,steps.length-1);
   if(isAxis)state.axisStep=n;else state.lessonStep=n;
   message="";render();
 }
-function selectPose(){
-  const body=openDialog("Izberi lego telesa");
-  body.append(htmlEl("p",{},"Predogled kaže izometrično lego, ki je najbližja tvojemu pogledu. Po želji spremeni spodnjo ali sprednjo stran. Vsaka potrjena lega ima svojo risbo."));
-  const makeLabel=(t)=>{const l=htmlEl("label",{},t);body.append(l);return l};
-  const pose=poses[nearestPose()];
-  const bottom=select(makeLabel("Spodnja stran"),faceNames.map((v,i)=>[i,v]),pose.bottom,"poseBottom","Spodnja stran");
-  const frontLabel=makeLabel("Sprednja stran");
-  let front;
-  const sample=el("svg",{id:"posePreview",viewBox:"0 0 340 190",role:"img","aria-label":"Predogled nove lege"});sample.style.cssText="width:100%;height:min(23vh,195px)";body.append(sample);
-  function index(){return poses.findIndex(p=>p.bottom===Number(bottom.value)&&p.front===Number(front.value))}
-  function preview(){
-    clear(sample);const shape=poseShape(currentDraw(),index());
-    const fit=solidFit(shape,340,190,.15);paintBody(sample,shape,fit,{showCells:true});sample.style.setProperty("--label-px","18px");markPoint(sample,shape.anchor,fit,"A");
+const frontLabels=["Z desne","Z leve","Od spredaj","Od zadaj","Od zgoraj","Od spodaj"];
+const frontOrder=[2,3,1,0,4,5];
+let proposedPose=0, thumbnailBody=null;
+function preparingPose(){return route.mode==="orbit"&&!route.poseConfirmed}
+function poseWith(front,up){
+  return poses.findIndex(p=>p.front===front&&dot(p.rows[2],up)===1);
+}
+function facePose(front){
+  return poseWith(front,front===4?[0,-1,0]:front===5?[0,1,0]:[0,0,1]);
+}
+function rolledPose(index,action){
+  const {front,rows:[x,,z]}=poses[index];
+  return poseWith(front,action==="roll-over"?mul(z,-1):action==="roll-left"?mul(x,-1):x);
+}
+// Align the renderer's view vector with +y. Horizontal in the naris is -x, vertical is +z.
+const frontAxes=[norm([1,-1,0]),norm(VIEW),norm([-1,-1,2])];
+const frontMatrix=frontAxes[0].map((_,i)=>frontAxes.map(axis=>axis[i]));
+const elevationCache=new WeakMap();
+function paintElevation(svg,shape,w,h){
+  if(!elevationCache.has(shape))elevationCache.set(shape,transformedShape(shape,frontMatrix));
+  const view=elevationCache.get(shape);clear(svg);
+  paintBody(svg,view,solidFit(view,w,h,.09));
+}
+const startingSides=new Map([["most-1",[2,4]],["most-3",[3,5]],["a22",[0,5]],["a26",[1,5]]]);
+function filePose(view){
+  if(!safePt(view?.front,3)||!safePt(view?.up,3))return 0;
+  return Math.max(0,poses.findIndex(p=>p.rows[1].every((n,i)=>n===view.front[i])&&p.rows[2].every((n,i)=>n===view.up[i])));
+}
+function startingPose(id){
+  const pair=startingSides.get(id);
+  return pair?poses.findIndex(p=>p.front===pair[0]&&p.bottom===pair[1]):bodies.get(id)?.startPose??0;
+}
+function renderPoseSetup(){
+  const ex=currentDraw(),pose=poses[proposedPose],shape=poseShape(ex,proposedPose);
+  const locked=route.fixedPose;
+  $("facePicker").hidden=locked;$("rollPicker").hidden=locked;
+  $("poseName").textContent=ex.title;
+  $("poseHeading").textContent=locked?"Potrdi lego telesa":"Postavi telo za risanje";
+  const top=faceDirections.findIndex(n=>dot(n,pose.rows[2])===1);
+  const up=["desna stran zgoraj","leva stran zgoraj","sprednja stran zgoraj","zadnja stran zgoraj","pokončno","na glavo"];
+  $("poseDirection").textContent=frontLabels[pose.front]+" · "+up[top];
+  const sample=$("poseSample");clear(sample);
+  const fit=solidFit({vertices:[...shape.vertices,[0,0,0]]},520,360,.12);
+  paintBody(sample,shape,fit,{showCells:true});
+  markPoint(sample,[0,0,0],fit,"O");
+  paintElevation($("poseFront"),shape,250,108);
+  if(!locked){
+    const strip=$("poseFaces");
+    if(thumbnailBody!==ex){
+      strip.replaceChildren();
+      for(const face of frontOrder){
+        const b=button(strip,frontLabels[face],"front-"+face,{on:false});
+        const svg=el("svg",{viewBox:"0 0 90 48","aria-hidden":"true"});b.prepend(svg);
+        paintElevation(svg,poseShape(ex,facePose(face)),90,48);
+      }
+      thumbnailBody=ex;
+    }
+    for(const b of strip.children)b.setAttribute("aria-pressed",String(b.dataset.action==="front-"+pose.front));
   }
-  function frontOptions(){
-    const allowed=poses.filter(p=>p.bottom===Number(bottom.value)).map(p=>[p.front,faceNames[p.front]]);
-    const old=front?Number(front.value):pose.front;if(front)front.remove();
-    front=select(frontLabel,allowed,allowed.some(p=>p[0]===old)?old:allowed[0][0],"poseFront","Sprednja stran");
-    front.onchange=preview;preview();
-  }
-  frontOptions();bottom.onchange=frontOptions;
-  const accept=button(body,"Potrdi lego","",{primary:true});accept.onclick=()=>navigate("orbit",route.id,index());
+  const issues=paperFit(shape),note=$("posePaper");
+  const needsLarger=issues.length>0&&(locked||poses.every((_,i)=>paperFit(poseShape(ex,i)).length));
+  $("largerSheet").hidden=!needsLarger;
+  note.textContent=issues.length?issues.join(" ")+" "+(needsLarger?"Za to telo v tej nalogi potrebuješ večji list.":"Izberi drugo lego za list A4."):"";
+  if(message)note.textContent=[message,note.textContent].filter(Boolean).join(" ");
+  note.hidden=!note.textContent;
+  $("confirmPose").disabled=issues.length>0&&!(needsLarger&&$("allowLargePaper").checked);
+  $("posePanel").dataset.pose=proposedPose;
+}
+function confirmPose(){
+  if(!preparingPose()||$("confirmPose").disabled)return;
+  route.pose=proposedPose;route.poseConfirmed=true;
+  lastPoses[route.id]=route.pose;saveValue("poses",lastPoses);
+  const hash=canonical(route.mode,route.id,route.pose,null,route.fixedPose);
+  if(location.hash!==hash)history.replaceState(null,"",hash);
+  restoreAttempt();render();mainSvg.focus({preventScroll:true});
 }
 function flipReference(){
-  refExpanded=!refExpanded;app.classList.toggle("ref-open",refExpanded);updateHeaders();renderSurfaces();
+  refExpanded=!refExpanded;workExpanded=false;render();
   const key=!refExpanded&&matchMedia("(max-width:760px)").matches?"mobileRef":"expandRef";
   $(key).focus({preventScroll:true});
 }
@@ -4073,13 +4956,34 @@ function clearBuild(){
   buildCurrent.history.push(copy(buildCurrent.cubes));buildCurrent.cubes=[];buildHover=null;message="";saveBuild();render();
 }
 function act(action){
-  if(action.startsWith("mode-")){navigate(action.slice(5));return}
+  if(action.startsWith("scene-")){seekIntro(Number(action.slice(6)));return}
+  if(action.startsWith("example-")){navigate("learn",action.slice(8));return}
+  if(action.startsWith("mode-")){
+    const m=action.slice(5);navigate(m,m==="axes"?"demo":null);return;
+  }
+  if(preparingPose()){
+    if(action==="confirm-pose"){confirmPose();return}
+    if(route.fixedPose)return;
+    if(action.startsWith("front-"))proposedPose=facePose(Number(action.slice(6)));
+    else if(["roll-left","roll-right","roll-over"].includes(action))proposedPose=rolledPose(proposedPose,action);
+    else return;
+    $("allowLargePaper").checked=false;renderPoseSetup();return;
+  }
   if(action.startsWith("pen-")){
     const mode=action.slice(4);
     if(mode!==state.drawLineMode||currentDraw().kind==="circle")clearSelection();
     state.drawLineMode=mode;message="";persistAttempt();render();return;
   }
   switch(action){
+    case "intro-prev":case "intro-next":seekIntro(film.scene+(action==="intro-next"?1:-1));return;
+    case "intro-play":if(film.playing){pauseIntro();updateIntro()}else runIntro();return;
+    case "intro-restart":film.time=0;if(reduceMotion.matches)seekIntro(0);else runIntro();return;
+    case "intro-axes":navigate("axes","demo");return;
+    case "intro-examples":navigate("examples");return;
+    case "axis-skip":navigate("first");return;
+    case "lesson-quiz":navigate("quiz",state.lessonId);return;
+    case "lesson-draw":drawThisLesson(state.lessonId);return;
+    case "paper-info":paperDialog();return;
     case "end-stroke":clearSelection();message="";render();return;
     case "profile-help":state.profileHelp=!state.profileHelp;state.depthHelp=false;state.helpEdge=null;message="";render();return;
     case "depth-help":state.depthHelp=!state.depthHelp;message="";render();return;
@@ -4088,12 +4992,19 @@ function act(action){
     case "undo-stroke":undoStroke();return;
     case "clear-strokes":confirmReset("Začneš risbo znova?",()=>{
       editDrawing(()=>{state.drawLines=[];state.drawCircleArcs=[]});clearSelection();message="";render()});return;
-    case "answer":case "mine":case "solid":state.drawView=action;message="";persistAttempt();render();return;
+    case "answer":
+      if(state.drawView==="mine")openDrawingReview();else state.drawView="answer";
+      message="";render();return;
+    case "pupil":
+      if(drawingReview){state.drawView="pupil";message="";render()}return;
+    case "mine":
+      drawingReview=null;state.drawView="mine";message="";render();return;
     case "reference-cells":case "reference-hidden":case "reference-dimensions":{
-      const prefs=referencePrefs[route.mode],field=action.slice("reference-".length);
+      const prefs=referencePrefs[isLesson()?"learn":route.mode],field=action.slice("reference-".length);
       prefs[field]=!prefs[field];render();return;
     }
-    case "pose":selectPose();return;
+    case "pose":if(route.mode==="orbit"&&!route.fixedPose)navigate("orbit",route.id,route.pose);return;
+    case "review-home":solutionCamera.yaw=solutionCamera.tilt=0;renderDrawingWork();return;
     case "camera-home":camera.yaw=camera.tilt=0;render();return;
     case "dimensions":
       camera.dimensions=!camera.dimensions;
@@ -4101,34 +5012,28 @@ function act(action){
       render();return;
     case "cube-grid":camera.cells=!camera.cells;render();return;
     case "orbit-profile":{
-      const body=openDialog("Kotirani naris izhodiščnega telesa"),ex=route.mode==="learn"?lessonBody(state.lessonId):currentDraw();
+      const body=openDialog("Kotirani naris izhodiščnega telesa"),ex=isLesson()?lessonBody(state.lessonId):currentDraw();
       const svg=el("svg",{id:"largeProfile","aria-label":"Naris pred spremembo lege"},body);svg.style.cssText="width:100%;height:min(52vh,480px)";
       profileDiagram(svg,ex);body.append(htmlEl("p",{},"Globina "+ex.depthMm+" mm · mere v mm"));return;
     }
     case "next":case "prev":stopPlay();goStep((route.mode==="axes"?state.axisStep:state.lessonStep)+(action==="next"?1:-1));return;
-    case "steps":stopPlay();stepsDialog();return;
+    case "steps":stepsDialog();return;
     case "lesson-start":stopPlay();goStep(0);return;
     case "lesson-grid":state.lessonGrid=!state.lessonGrid;render();return;
-    case "replay":mainSvg.classList.remove("replay");renderLearning();if(!mainSvg.querySelector(".current-line,.point-current")){
-      const final=mainSvg.querySelectorAll(".visible-edge,.hidden-edge");for(const edge of final)edge.classList.add("replay-edge");
-      if(!final.length)mainSvg.querySelector(".guide-line")?.classList.add("replay-edge");
-    }
-    mainSvg.getBoundingClientRect();mainSvg.classList.add("replay");return;
-    case "axis-play":
-      if(axisTimer)stopPlay();else{
-        if(state.axisStep===4)state.axisStep=0;
-        axisTimer=setInterval(()=>{if(state.axisStep>=3)stopPlay();goStep(state.axisStep+1)},1400);
-      }render();return;
+    case "replay":stopPlay();controls();replayStep();return;
+    case "step-play":
+      if(stepTimer)stopPlay();else startStepPlayback();
+      render();return;
     case "axis-new":state.axisChoiceVariant++;state.axisChoice=null;state.axisMap={x:null,y:null,z:null};message="";render();return;
     case "axis-check":{
-      const ok=state.axisMode==="choose"?state.axisChoice===state.axisChoiceCorrect:state.axisMap.x==="dolžina"&&state.axisMap.y==="širina"&&state.axisMap.z==="višina";
+      const ok=state.axisMode==="choose"?state.axisChoice===state.axisChoiceCorrect:state.axisMap.x==="dolžina"&&state.axisMap.y==="globina"&&state.axisMap.z==="višina";
       setFeedback(ok?"Pravilno.":"Poskusi še enkrat. Preveri smeri osi.",ok?"good":"error");return;
     }
     case "edge-visible":case "edge-hidden":{
       const q=edgeQuestions[edgeQuestion];edgeAnswered=action==="edge-"+q.kind;
       edgeQuizMessage=edgeAnswered?"Pravilno. "+q.explanation:"Poglej, ali ploskev telesa zakriva ta rob.";message="";render();return;
     }
-    case "edge-next":if(edgeQuestion===edgeQuestions.length-1){navigate("profile");return}edgeQuestion++;edgeAnswered=false;edgeQuizMessage="";render();return;
+    case "edge-next":if(edgeQuestion===edgeQuestions.length-1){drawThisLesson(state.lessonId);return}edgeQuestion++;edgeAnswered=false;edgeQuizMessage="";render();return;
     case "edge-repeat":edgeQuestion=0;edgeAnswered=false;edgeQuizMessage="";render();return;
     case "build-add":case "build-remove":buildCurrent.tool=action.slice(6);break;
     case "build-hidden":buildCurrent.hidden=!buildCurrent.hidden;break;
@@ -4169,44 +5074,89 @@ function act(action){
   if(isBuilding())mainSvg.focus({preventScroll:true});
 }
 document.addEventListener("click",e=>{
+  const openMenu=document.querySelector(".options[open]");
+  if(openMenu&&!e.target.closest(".options"))openMenu.open=false;
   const b=e.target.closest("button");if(!b||b.disabled)return;
-  if(b.dataset.area)navigate(lastMode[b.dataset.area]);
+  if(b.closest(".options"))b.closest(".options").open=false;
+  if(b.dataset.area)navigate(b.dataset.area==="learn"?"intro":lastMode[b.dataset.area]);
   else if(b.dataset.action)act(b.dataset.action);
 });
 $("fullscreen").replaceChildren(icon("fullscreen"));$("homework").replaceChildren(icon("share"));
-$("fullscreen").onclick=async()=>{try{
-  if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();
-}catch{setFeedback("Za celozaslonski prikaz uporabi možnost v meniju brskalnika.")}};
-document.addEventListener("fullscreenchange",()=>{
-  const b=$("fullscreen"),title=document.fullscreenElement?"Zapri celozaslonski prikaz":"Cel zaslon";b.replaceChildren(icon(document.fullscreenElement?"shrink":"fullscreen"));b.title=title;b.setAttribute("aria-label",title);
-});
+function updateScreenButton(){
+  const fallback=document.body.classList.contains("window-view"),full=!!document.fullscreenElement;
+  const button=$("fullscreen"),label=fallback?"Nazaj k zavihkom":full?"Zapri celozaslonski prikaz":"Cel zaslon";
+  button.replaceChildren(icon(fallback||full?"shrink":"fullscreen"));
+  if(fallback)button.append(document.createTextNode(label));
+  button.title=label;button.setAttribute("aria-label",label);$("windowView").hidden=!fallback;
+}
+function leaveWindowView(){
+  document.body.classList.remove("window-view");updateScreenButton();$("fullscreen").focus({preventScroll:true});
+}
+$("fullscreen").onclick=async()=>{
+  if(document.body.classList.contains("window-view")){leaveWindowView();return}
+  if(document.fullscreenElement){await document.exitFullscreen().catch(()=>{});return}
+  try{await document.documentElement.requestFullscreen()}
+  catch{document.body.classList.add("window-view");updateScreenButton()}
+};
+document.addEventListener("fullscreenchange",updateScreenButton);
+$("allowLargePaper").onchange=renderPoseSetup;
 $("homework").onclick=homeworkDialog;$("help").onclick=helpDialog;
+function flipWork(){
+  workExpanded=!workExpanded;refExpanded=false;render();$("expandWork").focus({preventScroll:true});
+}
+$("expandWork").onclick=flipWork;
 $("expandRef").onclick=flipReference;$("mobileRef").onclick=flipReference;
 function axisAnswer(target){
   const option=target.closest("[data-choice],[data-map-axis]");if(!option)return;
+  const active=option===document.activeElement&&option.matches(":focus-visible");
   if(option.hasAttribute("data-choice"))state.axisChoice=Number(option.dataset.choice);
   else state.axisMap[option.dataset.mapAxis]=option.dataset.mapChoice;
   message="";renderLearning();showStatus();
+  if(active){
+    const key=option.getAttribute("aria-label");
+    Array.from(mainSvg.querySelectorAll('[role="button"]')).find(n=>n.getAttribute("aria-label")===key)?.focus();
+  }
 }
 let gesture=null,hoverFrame=0,lastHover=null;
 function cancelGestures(){gesture=null;lastHover=null;buildHover=null;if(hoverFrame)cancelAnimationFrame(hoverFrame);hoverFrame=0}
+function previewContact(e){
+  if(currentDraw().kind==="circle"){
+    const id=hitCircle(eventPoint(mainSvg,e));
+    mainSvg.querySelector(".snap-ring")?.remove();
+    if(id){
+      const [cx,cy]=circlePracticePointById(id);
+      el("circle",{cx,cy,r:14,class:"snap-ring"},mainSvg);
+    }
+  }else if(currentFit){
+    state.drawHover=nearestProfilePoint(eventPoint(mainSvg,e),currentFit);
+    renderPencilPreview();
+  }
+}
 function pointerDown(e){
+  if(preparingPose())return;
   const svg=e.currentTarget;if(gesture||!e.isPrimary||e.button!==0&&!(e.button===2&&isBuilding()&&svg===mainSvg))return;
+  const view=svg===mainSvg&&drawingReview!==null?solutionCamera:camera;
   const dim=e.target.closest("[data-dim]"),vertex=e.target.closest("[data-vertex]");
-  gesture={svg,id:e.pointerId,x:e.clientX,y:e.clientY,moved:false,target:e.target,remove:e.button===2||(e.pointerType==="touch"&&buildCurrent?.tool==="remove"),yaw:camera.yaw,tilt:camera.tilt,
+  gesture={svg,id:e.pointerId,x:e.clientX,y:e.clientY,moved:false,target:e.target,remove:e.button===2||buildCurrent?.tool==="remove",
+    adjustPoint:isDrawing()&&svg===mainSvg&&state.drawView==="mine",yaw:view.yaw,tilt:view.tilt,
     vertex:vertex?Number(vertex.dataset.vertex):null,dim:dim?.dataset.dim,oldOffset:dim?editor.offsets[dim.dataset.dim]||0:0};
   if(e.isTrusted)svg.setPointerCapture?.(e.pointerId);
+  if(gesture.adjustPoint)previewContact(e);
   if(isBuilding()&&svg===mainSvg){mainSvg.focus({preventScroll:true});pointBuildTarget(e,gesture.remove)}
   if(e.button===2)e.preventDefault();
 }
 function pointerMove(e){
+  if(preparingPose())return;
   const svg=e.currentTarget,g=gesture;
   if(g&&(g.id!==e.pointerId||g.svg!==svg))return;
+  if(g?.adjustPoint){previewContact(e);return}
   if(g&&Math.hypot(e.clientX-g.x,e.clientY-g.y)>5)g.moved=true;
-  if(g&&route.mode==="orbit"&&svg===refSvg&&g.moved){
-    camera.yaw=g.yaw+(e.clientX-g.x)*.009;
-    camera.tilt=clamp(g.tilt+(e.clientY-g.y)*.009,-Math.PI,Math.PI);
-    if(!hoverFrame)hoverFrame=requestAnimationFrame(()=>{hoverFrame=0;renderDrawReference()});
+  const rotatingDrawing=isDrawing()&&drawingReview!==null&&svg===mainSvg;
+  if(g&&g.moved&&(rotatingDrawing||route.mode==="orbit"&&svg===refSvg)){
+    const view=rotatingDrawing?solutionCamera:camera;
+    view.yaw=g.yaw+(e.clientX-g.x)*.009;
+    view.tilt=clamp(g.tilt+(e.clientY-g.y)*.009,-Math.PI,Math.PI);
+    if(!hoverFrame)hoverFrame=requestAnimationFrame(()=>{hoverFrame=0;if(rotatingDrawing)renderDrawingWork();else renderDrawReference()});
     return;
   }
   if(g&&route.mode==="editor"&&g.dim&&g.moved&&svg===mainSvg){
@@ -4219,7 +5169,7 @@ function pointerMove(e){
   if(route.mode==="editor"&&svg===refSvg){if(g||e.pointerType!=="touch")previewEditorEdge(e);return}
   if(e.pointerType==="touch"||svg!==mainSvg)return;
   if(isBuilding()){
-    pointBuildTarget(e,g?.remove||false);return;
+    pointBuildTarget(e,g?.remove??(buildCurrent.tool==="remove"));return;
   }
   if(isDrawing()&&state.drawView==="mine"&&currentDraw().kind!=="circle"&&currentFit){
     const hit=nearestProfilePoint(eventPoint(mainSvg,e),currentFit);
@@ -4229,26 +5179,33 @@ function pointerMove(e){
   }
 }
 function pointerUp(e){
+  if(preparingPose())return;
   const g=gesture;if(!g||g.id!==e.pointerId)return;gesture=null;
   if(e.currentTarget.hasPointerCapture?.(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);
-  if(e.type==="pointercancel"){buildHover=null;if(isBuilding())paintHover();if(route.mode==="editor"){refSvg.querySelector(".profile-guide")?.remove();renderEditorPreview()}return}
+  if(e.type==="pointercancel"){if(g.adjustPoint){state.drawHover=null;renderDrawingWork()}buildHover=null;if(isBuilding())paintHover();if(route.mode==="editor"){refSvg.querySelector(".profile-guide")?.remove();renderEditorPreview()}return}
+  if(isDrawing()&&drawingReview!==null&&g.svg===mainSvg)return;
   if(route.mode==="orbit"&&g.svg===refSvg){drawControls();return}
   if(route.mode==="profile"&&g.svg===refSvg){if(!g.moved)chooseHint(g.target);return}
   if(route.mode==="editor"){
     if(g.svg===refSvg&&(!g.moved||editor.tool==="add"||editor.tool==="move"&&g.vertex!==null))editorTap(e,g.moved?g.vertex:null);
     if(g.svg===mainSvg&&g.dim&&g.nextOffset!==undefined)editProfile(()=>{editor.offsets[g.dim]=g.nextOffset});return;
   }
-  if(g.moved||g.svg!==mainSvg)return;
+  if(g.svg!==mainSvg||g.moved&&!g.adjustPoint)return;
+  if(g.adjustPoint){
+    state.drawHover=null;
+    const box=mainSvg.getBoundingClientRect();
+    if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom){renderDrawingWork();return}
+  }
   if(isDrawing())handleDrawingTap(e);
   else if(isBuilding()){
     const target=buildTarget(e,g.remove);
-    if(target&&commitCube(target.cell,target.remove)&&e.pointerType!=="touch")pointBuildTarget(e,false);
+    if(target&&commitCube(target.cell,target.remove)&&e.pointerType!=="touch")pointBuildTarget(e,buildCurrent.tool==="remove");
   }else if(route.mode==="axes")axisAnswer(g.target);
 }
 for(const svg of [refSvg,mainSvg]){
   svg.addEventListener("pointerdown",pointerDown);svg.addEventListener("pointermove",pointerMove);
   svg.addEventListener("pointerup",pointerUp);svg.addEventListener("pointercancel",pointerUp);
-  svg.addEventListener("lostpointercapture",e=>{if(gesture?.id===e.pointerId)cancelGestures()});
+  svg.addEventListener("lostpointercapture",e=>{if(gesture?.id===e.pointerId){const preview=gesture.adjustPoint;cancelGestures();if(preview){state.drawHover=null;renderDrawingWork()}}});
 }
 refSvg.addEventListener("pointerleave",()=>{if(!gesture)refSvg.querySelector(".profile-guide")?.remove()});
 mainSvg.addEventListener("contextmenu",e=>{if(isBuilding())e.preventDefault()});
@@ -4256,16 +5213,21 @@ mainSvg.addEventListener("pointerleave",()=>{if(gesture)return;if(isDrawing()&&s
   if(isBuilding()){buildHover=null;paintHover()}});
 document.addEventListener("keydown",e=>{
   if($("panelDialog").open||e.target.closest?.('input,select,textarea,[contenteditable="true"]'))return;
-  if(e.key==="Escape"){
-    if(refExpanded)flipReference();else if(isDrawing()){clearSelection();render()}return;
+  if(route.mode==="intro"&&!e.target.closest("button,summary")&&["ArrowLeft","ArrowRight"," "].includes(e.key)){
+    e.preventDefault();act(e.key===" "?"intro-play":e.key==="ArrowRight"?"intro-next":"intro-prev");return;
   }
-  if(isDrawing()&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"&&state.drawView==="mine"){e.preventDefault();undoStroke();return}
+  if(e.key==="Escape"){
+    const menu=document.querySelector(".options[open]");if(menu){menu.open=false;menu.querySelector("summary").focus();return}
+    if(document.body.classList.contains("window-view")){leaveWindowView();return}
+    if(refExpanded)flipReference();else if(workExpanded)flipWork();else if(isDrawing()){clearSelection();render()}return;
+  }
+  if(!preparingPose()&&isDrawing()&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"&&state.drawView==="mine"){e.preventDefault();undoStroke();return}
   if(route.mode==="axes"&&["Enter"," "].includes(e.key)&&e.target.closest("[data-choice],[data-map-axis]")){e.preventDefault();axisAnswer(e.target);return}
   if(e.target.closest?.("[data-hint-edge]")&&["Enter"," "].includes(e.key)){
     e.preventDefault();chooseHint(e.target);return;
   }
   if(e.target.closest?.("button"))return;
-  if(route.mode==="learn"||route.mode==="axes"&&state.axisMode==="demo"){
+  if(isLesson()||route.mode==="axes"&&state.axisMode==="demo"){
     if(["ArrowRight","ArrowLeft"].includes(e.key)){e.preventDefault();act(e.key==="ArrowRight"?"next":"prev")}return;
   }
   if(!isBuilding()||refExpanded||e.ctrlKey||e.metaKey||e.altKey)return;
@@ -4274,31 +5236,40 @@ document.addEventListener("keydown",e=>{
   if(dir){e.preventDefault();moveBuildCursor(...dir)}
   else if(e.key===" "){
     e.preventDefault();
-    if(!e.repeat)commitCube(buildHover?.cell||buildCurrent.cursor,false);
+    if(!e.repeat)commitCube(buildHover?.cell||buildCurrent.cursor,buildCurrent.tool==="remove");
   }
 });
-window.addEventListener("hashchange",()=>{const r=parseRoute();if(r.mode!==route.mode||r.id!==route.id||r.pose!==route.pose)navigate(r.mode,r.id,r.pose,true)});
-window.addEventListener("pagehide",()=>{if(isDrawing())persistAttempt();if(isBuilding())saveBuild()});
+window.addEventListener("hashchange",()=>{const r=parseRoute();navigate(r.mode,r.id,r.pose,true,r.depthMm,false,r.fixedPose)});
+window.addEventListener("pageshow",e=>{
+  if(e.persisted&&route.mode==="orbit")navigate("orbit",route.id,route.pose,true,null,false,route.fixedPose);
+});
+window.addEventListener("pagehide",()=>{pauseIntro();stopReplay();stopPlay();if(isDrawing())persistAttempt();if(isBuilding())saveBuild()});
 let resizeFrame=0;
 function resized(){
   if(!started||resizeFrame)return;
   resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;renderSurfaces()});
 }
 new ResizeObserver(resized).observe($("refSurface"));new ResizeObserver(resized).observe($("workSurface"));
-matchMedia("(max-width:760px)").addEventListener("change",()=>{if(started){refExpanded=route.mode==="editor"&&matchMedia("(max-width:760px)").matches;render()}});
+matchMedia("(max-width:760px)").addEventListener("change",()=>{if(started){workExpanded=false;refExpanded=route.mode==="editor"&&matchMedia("(max-width:760px)").matches;render()}});
 function internalSelfCheck(){
   const errors=[];
   if(poses.length!==24||new Set(poses.map(p=>JSON.stringify(p.rows))).size!==24)errors.push("Lege telesa");
   for(const l of lessons)if(!getLessonSteps(l.id).length||l.model&&!validateModel(l.model).ok)errors.push(l.id);
-  for(const ex of PROFILE_EXERCISES)if(profileProblem(ex.profile)||ex.depthMm!==30)errors.push(ex.id);
+  for(const ex of PROFILE_EXERCISES)if(profileProblem(ex.profile)||!availableDepths(ex).includes(ex.depthMm))errors.push(ex.id);
   for(const ex of ASSEMBLE_EXERCISES)if(ex.cubes!==assembleCount(ex.heights)||ex.model&&(!validateModel(ex.model).ok||ex.model.cells.length!==8*ex.cubes))errors.push(ex.id);
   const box=projectedDrawing(getLessonShape("cuboid"));
   if(box.filter(s=>s.expectedLineMode==="hidden").length!==3||CIRCLE_ARC_TARGETS.length!==4||!lessons.every(l=>getLessonSteps(l.id).at(-1)?.title))errors.push("Referenčni primeri");
   return errors;
 }
-loadDefinitions();restoreEditor();
+const smoothIds=new Map();
+for(const data of JSON.parse($("smoothModels").textContent)){
+  const ex=portableDefinition(data),key=JSON.stringify(ex);
+  const id="telo-"+ex.title.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-");
+  smoothIds.set(key,id);bodies.set(id,{...ex,id,group:"Predmeti",startPose:filePose(data.initialView)});
+}
+loadDefinitions();indexArchivedDrafts();restoreEditor();
 window.__ISO_SELF_CHECK__=internalSelfCheck();
-const initial=parseRoute();navigate(initial.mode,initial.id,initial.pose,true);
+const initial=parseRoute();navigate(initial.mode,initial.id,initial.pose,true,initial.depthMm,false,initial.fixedPose);
 if(storageWarning)setFeedback("Lokalno shranjevanje ni na voljo. Risba bo ohranjena v tej seji.");
 
 
