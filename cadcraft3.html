@@ -678,6 +678,7 @@ body.placing-item #game-placement-note{display:block}
 </dialog>
 <dialog id="game-controls-dialog" class="game-dialog" aria-labelledby="game-controls-title">
  <div class="game-dialog-heading"><div><span class="game-eyebrow">MAKE YOURSELF AT HOME</span><h2 id="game-controls-title">Controls &amp; settings</h2></div><button id="game-controls-close" aria-label="Close controls" title="Close controls&#10;Zapri pomoč in nastavitve.">×</button></div>
+ <div class="game-graphics-settings"><label for="game-world-camera" title="Pogled v svetu&#10;Nastavi višino in zorni kot kamere za pogled na velike ali majhne predmete.">Pogled v svetu</label><select id="game-world-camera"><option value="human" selected>Človek</option><option value="dinosaur">Dinozaver</option><option value="mouse">Miš</option><option value="ant">Mravlja</option></select></div>
  <div class="game-control-guide"><div><b>Move around</b><p><kbd>W A S D</kbd> Walk / fly<br><kbd>Right-drag</kbd> Look around<br><kbd data-game-shortcut="flight">F</kbd> Fly / walk<br><kbd>Space</kbd> Jump / fly up<br><kbd>Ctrl</kbd> Fly down<br><kbd>Shift</kbd> Move faster</p></div><div><b>Make something</b><p><kbd data-game-shortcut="newSketch">Q</kbd> New sketch<br><kbd>Click</kbd> Select face<br><kbd>Double-click</kbd> Select body<br><kbd data-game-shortcut="material">M</kbd> Material · <kbd data-game-shortcut="paint">C</kbd> Appearance<br><kbd data-game-shortcut="backpack">B</kbd> Backpack · <kbd data-game-shortcut="slots">1–8</kbd> Place<br><kbd>Esc</kbd> Cancel / close</p></div></div>
  <p class="game-dialog-note">During placement: <b data-game-shortcut="rotate">R</b> rotates 90°, the wheel rotates 5°, and Shift + wheel rotates 1°. Hold <b>Alt</b> to snap. <b>Ctrl+Z / Ctrl+Y</b> undo and redo.</p>
  <div class="game-comfort-settings"><div class="game-volume-row"><label for="game-volume" title="Volume&#10;Nastavi glasnost korakov in postavljanja predmetov.">Volume</label><input id="game-volume" type="range" min="0" max="1" step="0.05" value="0.35" aria-describedby="game-sound-note"><output id="game-volume-value" for="game-volume">35%</output><button id="game-mute" type="button" title="Mute&#10;Začasno izklopi zvok.">Mute</button></div><p id="game-sound-note">Sound starts after your first click.</p><label class="game-motion-setting" title="Reduced motion&#10;Zmanjšaj zibanje in nagibanje kamere."><input id="game-reduced-motion" type="checkbox"> Reduced motion</label></div>
@@ -8892,7 +8893,7 @@ void main(){vec2 depth=fract(vec2(1.0,255.0)*min(vShadowDepth,.9999));depth.x-=d
       add(G.box(.18, 2, .18), [-8, .06, 10], [0, 0, 0], 1, [.95, .70, .29, 1]);
       for(let j=0;j<=4;j++)add(G.box(.48, .045, .24), [-8, .06+j*.5, 10], [0, 0, 0], 1, [.15, .24, .27, 1]);
     }
-    begin(eye, forward){
+    begin(eye, forward, fov=Math.PI/3, near=.03){
       const gl=this.gl,
       c=this.canvas,
       dpr=this.resolutionScale*Math.min(globalThis.devicePixelRatio||1, this.quality==='low'?1:this.quality==='high'?1.5:1.25,Math.sqrt((this.quality==='low'?1100000:2100000)/(Math.max(1,c.clientWidth*c.clientHeight)))),
@@ -8906,7 +8907,7 @@ void main(){vec2 depth=fract(vec2(1.0,255.0)*min(vShadowDepth,.9999));depth.x-=d
       gl.clearColor(.74, .83, .84, 1);
       gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
       gl.useProgram(this.program);
-      this.eye=eye;this.forward=forward;this.aspect=w/Math.max(1,h);this.viewProjection=M.mm(M.perspective(Math.PI/3, this.aspect, .03, 2000), M.view(eye, forward));
+      this.eye=eye;this.forward=forward;this.aspect=w/Math.max(1,h);this.viewProjection=M.mm(M.perspective(fov, this.aspect, near, 2000), M.view(eye, forward));
       gl.uniformMatrix4fv(this.u.ViewProjection, false, new Float32Array(this.viewProjection));
       gl.uniform3fv(this.u.Eye, eye);
       this.time=((globalThis.performance?.now?.()||Date.now())/1000)%6000;
@@ -9046,7 +9047,8 @@ void main(){vec2 depth=fract(vec2(1.0,255.0)*min(vShadowDepth,.9999));depth.x-=d
       this.bindInstances(null,this.attr.instances,this.u.Instanced);
       gl.depthMask(true);
     }
-    render(player, objects, selected, ghost, colouring=false){
+    render(camera, objects, selected, ghost, colouring=false){
+      const eye=camera.eye,direction=camera.direction;
       const started=globalThis.performance?.now?.()||Date.now();
       this.stats.drawCalls=0;this.stats.visibleTriangles=0;this.stats.culled=0;this.stats.instancedObjects=0;
       // A valid Combine preview replaces every source visually. Keep the source
@@ -9055,18 +9057,18 @@ void main(){vec2 depth=fract(vec2(1.0,255.0)*min(vShadowDepth,.9999));depth.x-=d
       const shown=list=>hiddenBodyIds?.size?list.filter(o=>!hiddenBodyIds.has(o.def?.id)):list;
       const index=this.terrain?(this.objectIndex??=new CADSpatial.ObjectIndex()).sync(objects):null;
       if(this.terrain){
-        const extent=[80,96,80],center=player.eye,shadowBounds={min:center.map((v,i)=>v-extent[i]),max:center.map((v,i)=>v+extent[i])};
+        const extent=[80,96,80],center=eye,shadowBounds={min:center.map((v,i)=>v-extent[i]),max:center.map((v,i)=>v+extent[i])};
         this.updateShadows(center,this.quality==='low'||this.detailStep>=1?[]:shown(index.around(shadowBounds)));
       }else {this.stats.realTimeShadows=false;this.stats.shadowMapSize=0;this.stats.shadowDrawCalls=0;this.stats.shadowTriangles=0;this.stats.shadowCpuMs=0;}
-      this.begin(player.eye, player.direction);
+      this.begin(eye, direction, camera.fov, camera.near);
       const visibleObjects=shown(index?index.matching(b=>this.visible(b)):objects);
       if(index)this.stats.culled=objects.length-visibleObjects.length;
       if(this.ground&&!this.terrain){
-        this.ground.matrix[12]=Math.floor(player.eye[0]/256)*256;
-        this.ground.matrix[14]=Math.floor(player.eye[2]/256)*256;
+        this.ground.matrix[12]=Math.floor(eye[0]/256)*256;
+        this.ground.matrix[14]=Math.floor(eye[2]/256)*256;
       }
       if(this.terrain&&this.scenery){
-        const gl=this.gl,scenery=this.scenery.frame(player.eye);
+        const gl=this.gl,scenery=this.scenery.frame(eye);
         gl.disable(gl.DEPTH_TEST);
         for(const e of scenery.background)this.draw(e.mesh,e.matrix,e.color,{surface:e.surface,background:true});
         gl.enable(gl.DEPTH_TEST);gl.depthMask(true);
@@ -9077,7 +9079,7 @@ void main(){vec2 depth=fract(vec2(1.0,255.0)*min(vShadowDepth,.9999));depth.x-=d
       const queue=(mesh,matrix,color,options={})=>{
         if((color[3]??1)<1&&!options.edgesOnly){
           if(color[3]<=0&&!options.edges&&!options.spray)return;
-          const bounds=mesh.bounds,local=bounds?M.mul(M.add(bounds.min,bounds.max),.5):[0,0,0],center=M.point(matrix,local),depth=M.dot(M.sub(center,player.eye),player.direction);
+          const bounds=mesh.bounds,local=bounds?M.mul(M.add(bounds.min,bounds.max),.5):[0,0,0],center=M.point(matrix,local),depth=M.dot(M.sub(center,eye),direction);
           transparentDraws.push({mesh,matrix,color,options:{...options,transparent:color[3]>0||!!options.spray},depth});
         }else opaqueDraws.push({mesh,matrix,color,options});
       };
@@ -9089,7 +9091,7 @@ void main(){vec2 depth=fract(vec2(1.0,255.0)*min(vShadowDepth,.9999));depth.x-=d
         const hasTransparency=transparentObject(o),previewColor=color=>Number.isFinite(o.previewOpacity)?color.slice(0,3).concat(M.clamp(o.previewOpacity,0,1)):color;
         if(o.contactShadow&&!hasTransparency){if(this.terrain)this.drawContactShadow(o.contactShadow,visibleObjects);else if(this.quality!=='low')this.drawShadow(o.contactShadow);}
         const selection=this.selection?.bodyId===o.def.id?this.selection:null;
-        const nearEdges=!this.detailStep||o.world.bounds.min.every((v,i)=>v<=player.eye[i]+28&&o.world.bounds.max[i]>=player.eye[i]-28);
+        const nearEdges=!this.detailStep||o.world.bounds.min.every((v,i)=>v<=eye[i]+28&&o.world.bounds.max[i]>=eye[i]-28);
         const chosen=o.def.id===selected&&selection?.scope!=='face';
         const hover=this.hover?.bodyId===o.def.id?this.hover:null;
         if(selection?.scope==='face'&&selection.faceKey!=null)overlays.push({object:o,selection});
@@ -10313,6 +10315,17 @@ root.OblikaSketchTools={items,groups,icons,svg,hint,toolbarMarkup,mount,sync,sho
               const line=S.addLine(s,a,b,this.construction);
               if(snap.orientation)S.raw(s,snap.orientation,[line]);
               nextStart=closes?null:b;
+              if(closes){
+                const dx=Math.abs(snap.q[0]-origin[0]),dy=Math.abs(snap.q[1]-origin[1]);
+                if(dx*this.zoom<=1&&dy>dx){
+                  S.raw(s,'vertical',[line]);
+                  try{return S.solve(s);}
+                  catch(error){
+                    if(!['solve','geometry'].includes(error.code))throw error;
+                    s.constraints.pop();
+                  }
+                }
+              }
               return S.solve(s);
             });
             if(committed){this.lineSeed=null;this.lineStart=nextStart;appliedSnap=snap.text?snap:seed?.snap;this.draw();}
@@ -11683,16 +11696,16 @@ root.OblikaSketchTools={items,groups,icons,svg,hint,toolbarMarkup,mount,sync,sho
     return Math.hypot(p[0]-a[0]-t*x, p[1]-a[1]-t*y);
   };
   class Gizmos {
-    constructor(canvas, player, viewport=canvas){
+    constructor(canvas, camera, viewport=canvas){
       this.canvas=canvas;
       this.viewport=viewport;
       this.ctx=canvas.getContext('2d');
-      this.player=player;
+      this.camera=camera;
       this.items=[];
       this.hover=null;
     }
     basis(){
-      const f=this.player.direction,
+      const f=this.camera.direction,
       r=M.norm(M.cross(f, [0, 1, 0])),
       u=M.cross(r, f);
       return {
@@ -11708,12 +11721,12 @@ root.OblikaSketchTools={items,groups,icons,svg,hint,toolbarMarkup,mount,sync,sho
         u
       }
       =this.basis(),
-      v=M.sub(p, this.player.eye),
+      v=M.sub(p, this.camera.eye),
       z=M.dot(v, f),
       w=this.viewport.clientWidth,
       h=this.viewport.clientHeight;
-      if(z<=.03)return null;
-      const scale=h/(2*Math.tan(Math.PI/6)*z);
+      if(z<=this.camera.near)return null;
+      const scale=h/(2*Math.tan(this.camera.fov/2)*z);
       return [w/2+M.dot(v, r)*scale, h/2-M.dot(v, u)*scale, z];
     }
     ray(p){
@@ -11727,9 +11740,9 @@ root.OblikaSketchTools={items,groups,icons,svg,hint,toolbarMarkup,mount,sync,sho
       // Use the visible world viewport, not the hidden overlay's zero dimensions.
       h=this.viewport.clientHeight,
       w=this.viewport.clientWidth,
-      t=Math.tan(Math.PI/6);
+      t=Math.tan(this.camera.fov/2);
       return {
-        o:this.player.eye,
+        o:this.camera.eye,
         d:M.norm(M.add(f, M.add(M.mul(r, (p[0]-w/2)*2*t/h), M.mul(u, (h/2-p[1])*2*t/h))))
       };
     }
@@ -17415,6 +17428,44 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
   let placementCursorReady=false,confirmingDraft=false,profileRepair=null,paperSketchTitle='';
   let pointerOverWorld=false,cursor=null,hoverHit=null,historyOpen=false,placementRecovery=null,selectedSurface=null,planePlacement=null,hoverDirty=true,hoverStamp=null,pendingPlaneAnchor=null;
   const playInput={active:false,pending:false,fallback:false,reason:'',generation:0};
+  const worldCameraKey='cadcraft.world-camera';
+  const worldCameraModes={
+    human:{height:null,fov:Math.PI/3,near:.03},
+    dinosaur:{height:5,fov:68*Math.PI/180,near:.03},
+    mouse:{height:.14,fov:40*Math.PI/180,near:.007},
+    ant:{height:.055,fov:34*Math.PI/180,near:.002}
+  };
+  let worldCameraMode='human';
+  // A close preview can temporarily lower a tall camera without moving the
+  // player underground or saving an offset in the project.
+  const focusEyeHeights=new WeakMap();
+  const worldCamera={
+    get eye(){
+      const height=focusEyeHeights.get(draft)??worldCameraModes[worldCameraMode].height;
+      if(height==null)return player.eye;
+      const [x,y,z]=player.position;
+      return [x,y+height,z];
+    },
+    get direction(){return player.direction;},
+    get fov(){return worldCameraModes[worldCameraMode].fov;},
+    get near(){return worldCameraModes[worldCameraMode].near;}
+  };
+  function bindWorldCamera(){
+    const select=$('game-world-camera');
+    try{
+      const saved=localStorage.getItem(worldCameraKey);
+      if(Object.hasOwn(worldCameraModes,saved))worldCameraMode=saved;
+    }catch(_){/* The camera can still be changed for this session. */}
+    select.value=worldCameraMode;
+    select.addEventListener('change',()=>{
+      if(!Object.hasOwn(worldCameraModes,select.value))return;
+      worldCameraMode=select.value;
+      focusEyeHeights.delete(draft);
+      hoverDirty=true;
+      try{localStorage.setItem(worldCameraKey,worldCameraMode);}catch(_){/* The selected camera stays active for this session. */}
+      queueWorldFrame();
+    });
+  }
   const keys=new Set(),
   bindings={
     sketch:'KeyQ',
@@ -17571,14 +17622,14 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
   }
   function edgeScreen(edge){return edgeSegments(edge)[0]?.screen||[null,null];}
   function edgePointVisible(point){
-    const offset=M.sub(point,player.eye),distance=M.len(offset);
+    const eye=worldCamera.eye,offset=M.sub(point,eye),distance=M.len(offset);
     if(distance<1e-8)return false;
     const direction=M.mul(offset,1/distance),tolerance=Math.max(1e-5,distance*1e-7);
     const worlds=edgeEdit.occlusionWorlds||[edgeEdit.sourceWorld,...currentObjects().filter(o=>o.body.id!==edgeEdit.source.id).map(o=>o.world)];
     for(const world of worlds){
-      if(!M.rayBox(player.eye,direction,world.bounds,distance))continue;
+      if(!M.rayBox(eye,direction,world.bounds,distance))continue;
       for(const triangle of world.triangles){
-        if(M.rayTriangle(player.eye,direction,...triangle,distance-tolerance))return false;
+        if(M.rayTriangle(eye,direction,...triangle,distance-tolerance))return false;
       }
     }
     return true;
@@ -17596,7 +17647,7 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
         const fraction=(t/b[2])/((1-t)/a[2]+t/b[2]);
         const world=M.add(segment.wa,M.mul(M.sub(segment.wb,segment.wa),fraction));
         if(!edgePointVisible(world))continue;
-        const candidateDepth=M.len(M.sub(world,player.eye));
+        const candidateDepth=M.len(M.sub(world,worldCamera.eye));
         if(screenDistance<distance-.1||candidateDepth<depth){closest=index;distance=screenDistance;depth=candidateDepth;}
       }
     });
@@ -19609,8 +19660,8 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
     const span=selectedArrow();
     if(!span)return;
     const m=ghost.world.matrix,origin=M.point(m,span.origin),end=M.point(m,span.end);
-    const camera=player.direction,eye=player.eye;
-    const z=p=>M.dot(M.sub(p,eye),camera),near=.04,za=z(origin),zb=z(end);
+    const direction=worldCamera.direction,eye=worldCamera.eye;
+    const z=p=>M.dot(M.sub(p,eye),direction),near=worldCamera.near*4/3,za=z(origin),zb=z(end);
     if(Math.max(za,zb)<=near)return;
     const clip=(a,b,u,v)=>u>=near?a:M.add(a,M.mul(M.sub(b,a),(near-u)/(v-u)));
     const from=clip(origin,end,za,zb),to=clip(end,origin,zb,za);
@@ -19619,7 +19670,7 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
     const tip=gizmos.arrow(from,to,item,'#ffce41');
     if(!tip)return;
     if(!item.point){
-      item.point=tip;item.screenDir=[0,-1];item.unitsPerPixel=2*zb*Math.tan(Math.PI/6)/gizmos.viewport.clientHeight;
+      item.point=tip;item.screenDir=[0,-1];item.unitsPerPixel=2*zb*Math.tan(worldCamera.fov/2)/gizmos.viewport.clientHeight;
       gizmos.items.push(item);
     }
     if(!span.automatic)gizmos.label(S.format(span.depth*draft.body.transform.scale),[tip[0]+60,tip[1]-24]);
@@ -19885,13 +19936,24 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
     });
   }
   function focus(){
-    if(!ghost)return;
-    const c=M.mul(M.add(ghost.world.bounds.min, ghost.world.bounds.max), .5),
-    size=M.len(M.sub(ghost.world.bounds.max, ghost.world.bounds.min)),
-    eye=M.add(c, [size*.6+.12, size*.35+.08, size*1.2+.25]);
-    player.position=[eye[0], Math.max(0, eye[1]-1.7), eye[2]];
+    if(!ghost||!draft)return;
+    const c=M.mul(M.add(ghost.world.bounds.min,ghost.world.bounds.max),.5);
+    const size=M.len(M.sub(ghost.world.bounds.max,ghost.world.bounds.min));
+    const camera=worldCameraModes[worldCameraMode];
+    const offset=[size*.6+.12,size*.35+.08,size*1.2+.25];
+    const {clientWidth,clientHeight}=gizmos.viewport;
+    const halfFov=Math.atan(Math.min(1,clientWidth/Math.max(1,clientHeight))*Math.tan(camera.fov/2));
+    const distance=M.len(offset);
+    const fitDistance=size*.55/Math.sin(halfFov);
+    const [x,y,z]=M.add(c,fitDistance>distance?M.mul(offset,fitDistance/distance):offset);
+    const cameraHeight=camera.height??player.eye[1]-player.position[1];
+    const ground=game?.terrain?.heightAt(x,z);
+    const feetY=Math.max(y-cameraHeight,.05,Number.isFinite(ground)?ground+.03:0);
+    focusEyeHeights.delete(draft);
+    if(feetY>y-cameraHeight)focusEyeHeights.set(draft,Math.max(0,y-feetY));
+    player.position=[x,feetY,z];
     player.flying=true;
-    const v=M.norm(M.sub(c, player.eye));
+    const v=M.norm(M.sub(c,worldCamera.eye));
     player.yaw=Math.atan2(v[0], -v[2]);
     player.pitch=Math.asin(v[1]);
     checkPlacement();
@@ -20989,7 +21051,7 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
     if(!arenaActive&&!displayGhost&&alignment){const source=objects.find(o=>o.body.id===alignment.bodyId);if(source){const t=alignment.transform;displayGhost={...source,def:{...source.def,...t,color:[.95,.8,.12,.35]},world:OblikaMesh.world(source.mesh,t),invalid:false};}}
     const canHover=pointerOverWorld&&!edgeEdit&&stage==='world'&&!draft&&!planePlacement&&!modal()&&
       (!game?.hud.isEditing?.()||game.hud.isPainting?.());
-    const count=objects.length-(arenaActive?game.fixedObjects().length:0),eye=player.eye,direction=player.direction;
+    const count=objects.length-(arenaActive?game.fixedObjects().length:0),eye=worldCamera.eye,direction=worldCamera.direction;
     if(canHover&&cursor){
       let changed=hoverDirty||!hoverStamp||(arenaActive?hoverStamp.list!==objects:count!==hoverStamp.objects.length)||
         eye.some((v,i)=>v!==hoverStamp.eye[i])||direction.some((v,i)=>v!==hoverStamp.direction[i]);
@@ -21012,14 +21074,14 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
     renderer.setSelection?.(draft||edgeEdit||!bodyId?null:{bodyId,faceKey,scope:faceKey?'face':'body'},stage==='world'&&!draft&&hoverHit?{bodyId:hoverHit.object.body.id,faceKey:hoverHit.faceKey}:null);
     const optionsOpen=arenaActive&&!draft&&!edgeEdit&&!planePlacement&&!displayGhost&&
       ($('game-testing-dialog').open||$('game-controls-dialog').open);
-    const background=optionsOpen?[objects,bodyId,faceKey,...eye,...direction,renderer.canvas.clientWidth,
+    const background=optionsOpen?[objects,bodyId,faceKey,worldCameraMode,...eye,...direction,renderer.canvas.clientWidth,
       renderer.canvas.clientHeight,devicePixelRatio,renderer.quality,renderer.detailStep,renderer.resolutionScale,
       renderer.showEdges,renderer.textureRevision]:null;
     if(!background||!optionsFrame||background.some((value,i)=>value!==optionsFrame[i])){
       let renderedObjects=arenaActive?game.renderObjects(objects,elapsed):objects;
       const sweepTarget=globalThis.CADCraftSweepUI?.targetId;
       if(sweepTarget)renderedObjects=renderedObjects.map(o=>o.body?.id===sweepTarget?{...o,previewOpacity:.22}:o);
-      renderer.render(player, renderedObjects, edgeEdit?null:arenaActive?(game.selectedId||null):selected, displayGhost, true);
+      renderer.render(worldCamera, renderedObjects, edgeEdit?null:arenaActive?(game.selectedId||null):selected, displayGhost, true);
     }
     optionsFrame=background;
     if(arenaActive&&!frozen){renderer.sampleFrame?.(frameElapsed);game.frameStats(frameElapsed,renderer.stats);}
@@ -21053,7 +21115,8 @@ globalThis.OblikaAudioAssets={"format":"ogg-concat-v1","title":"CADCraft CC0 con
   try{
     renderer=new CADRenderer.Renderer($('world'));
     player=new CADPhysics.Player();
-    gizmos=new OblikaGizmos.Gizmos($('handles'), player, $('world'));
+    gizmos=new OblikaGizmos.Gizmos($('handles'), worldCamera, $('world'));
+    bindWorldCamera();
     const build=createBuilder();
     scene=new OblikaSandbox.Scene(build);
     editor=new OblikaEditor.Editor($('sketch-canvas'), paperChanged, openDimension);
